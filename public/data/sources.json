@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:27:46.431995+00:00",
+  "generated_at": "2026-12-03T06:32:51.612754+00:00",
   "sources": [
     {
       "source": "greenhouse",
@@ -7,9 +7,9 @@
       "url": "https://boards-api.greenhouse.io",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-02T06:26:52.102428Z",
-      "last_attempted": "2026-12-02T06:26:52.102428Z",
-      "record_count": 3640,
+      "last_ok": "2026-12-03T06:31:56.281142Z",
+      "last_attempted": "2026-12-03T06:31:56.281142Z",
+      "record_count": 3662,
       "ok": true,
       "errors": [
         "DoorDash (doordash): GET https://boards-api.greenhouse.io/v1/boards/doordash/jobs failed: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/doordash/jobs?content=true'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
@@ -29,9 +29,9 @@
       "url": "https://api.lever.co/v0/postings",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-02T06:27:19.214448Z",
-      "last_attempted": "2026-12-02T06:27:19.214448Z",
-      "record_count": 104,
+      "last_ok": "2026-12-03T06:32:21.737149Z",
+      "last_attempted": "2026-12-03T06:32:21.737149Z",
+      "record_count": 103,
       "ok": true,
       "errors": [
         "Scale AI (scaleai): GET https://api.lever.co/v0/postings/scaleai failed: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/scaleai?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
@@ -46,9 +46,9 @@
       "url": "https://api.ashbyhq.com/posting-api",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-02T06:27:30.030576Z",
-      "last_attempted": "2026-12-02T06:27:30.030576Z",
-      "record_count": 177,
+      "last_ok": "2026-12-03T06:32:41.326202Z",
+      "last_attempted": "2026-12-03T06:32:41.326202Z",
+      "record_count": 175,
       "ok": true,
       "errors": [
         "Replicate (replicate): GET https://api.ashbyhq.com/posting-api/job-board/replicate failed: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/replicate'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
@@ -61,8 +61,8 @@
       "url": "https://techcrunch.com/tag/layoffs/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-02T06:27:33.743854Z",
-      "last_attempted": "2026-12-02T06:27:33.743854Z",
+      "last_ok": "2026-12-03T06:32:45.067984Z",
+      "last_attempted": "2026-12-03T06:32:45.067984Z",
       "record_count": 2,
       "ok": true,
       "errors": []
@@ -73,11 +73,13 @@
       "url": "https://news.google.com/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-02T06:27:34.142177Z",
-      "last_attempted": "2026-12-02T06:27:34.142177Z",
-      "record_count": 27,
+      "last_ok": "2026-12-03T06:32:45.477392Z",
+      "last_attempted": "2026-12-03T06:32:45.477392Z",
+      "record_count": 25,
       "ok": true,
-      "errors": []
+      "errors": [
+        "'retail layoffs': Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=retail+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+      ]
     },
     {
       "source": "state_warn",
@@ -85,8 +87,8 @@
       "url": "https://data.texas.gov/d/8w53-c4f6",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-02T06:27:36.875468Z",
-      "last_attempted": "2026-12-02T06:27:36.875468Z",
+      "last_ok": "2026-12-03T06:32:47.941235Z",
+      "last_attempted": "2026-12-03T06:32:47.941235Z",
       "record_count": 28,
       "ok": true,
       "errors": []
@@ -97,8 +99,8 @@
       "url": "https://techcrunch.com/category/venture/feed/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-02T06:27:43.046362Z",
-      "last_attempted": "2026-12-02T06:27:43.046362Z",
+      "last_ok": "2026-12-03T06:32:48.838947Z",
+      "last_attempted": "2026-12-03T06:32:48.838947Z",
       "record_count": 14,
       "ok": true,
       "errors": []
@@ -109,9 +111,9 @@
       "url": "https://efts.sec.gov/LATEST/search-index",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-02T06:27:43.456583Z",
-      "last_attempted": "2026-12-02T06:27:43.456583Z",
-      "record_count": 115,
+      "last_ok": "2026-12-03T06:32:49.734216Z",
+      "last_attempted": "2026-12-03T06:32:49.734216Z",
+      "record_count": 116,
       "ok": true,
       "errors": []
     },
@@ -121,8 +123,8 @@
       "url": "https://www.bls.gov/oes/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-02T06:27:45.828659Z",
-      "last_attempted": "2026-12-02T06:27:45.828659Z",
+      "last_ok": "2026-12-03T06:32:50.917097Z",
+      "last_attempted": "2026-12-03T06:32:50.917097Z",
       "record_count": 24,
       "ok": true,
       "errors": []
@@ -133,8 +135,8 @@
       "url": "https://www.bls.gov/ces/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-02T06:27:46.136227Z",
-      "last_attempted": "2026-12-02T06:27:46.136227Z",
+      "last_ok": "2026-12-03T06:32:51.326024Z",
+      "last_attempted": "2026-12-03T06:32:51.326024Z",
       "record_count": 48,
       "ok": true,
       "errors": []
@@ -145,8 +147,8 @@
       "url": "https://www.bls.gov/developers/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-02T06:27:46.269841Z",
-      "last_attempted": "2026-12-02T06:27:46.269841Z",
+      "last_ok": "2026-12-03T06:32:51.455686Z",
+      "last_attempted": "2026-12-03T06:32:51.455686Z",
       "record_count": 30,
       "ok": true,
       "errors": []
