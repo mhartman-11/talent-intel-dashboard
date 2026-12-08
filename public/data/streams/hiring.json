@@ -1,24 +1,653 @@
 {
   "stream": "hiring",
-  "generated_at": "2026-12-08T17:50:53.176758+00:00",
-  "total": 3922,
+  "generated_at": "2026-12-08T21:05:34.228636+00:00",
+  "total": 3917,
   "showing": 500,
   "source_counts": {
-    "greenhouse": 3643,
-    "ashby": 176,
-    "lever": 103
+    "greenhouse": 3636,
+    "ashby": 177,
+    "lever": 104
   },
   "sector_counts": {
-    "Technology": 2966,
-    "Finance": 496,
-    "Media": 279,
-    "Healthcare": 172,
+    "Technology": 2957,
+    "Finance": 499,
+    "Media": 284,
+    "Healthcare": 168,
     "CPG": 9
   },
   "events": [
     {
+      "id": "31917fb8c734a811",
+      "ts": "2026-12-08T16:04:15-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5505736008",
+      "type": "posting",
+      "company": {
+        "name": "Anthropic",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Anthropic | Staff+ Software Engineer, Safeguards Model Releases | New York City, NY; San Francisco, CA; Seattle, WA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Staff+ Software Engineer, Safeguards Model Releases",
+        "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "staff"
+      }
+    },
+    {
+      "id": "6b8bd0594d940d1c",
+      "ts": "2026-12-08T16:04:11-05:00",
+      "source": "greenhouse",
+      "source_url": "https://oscarhealth.com/careers/jobs?gh_jid=8303530",
+      "type": "posting",
+      "company": {
+        "name": "Oscar Health",
+        "ticker": null,
+        "industry": null,
+        "sector": "Healthcare",
+        "hq_region": "NY",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Oscar Health | Senior Product Security Engineer I | New York, New York, United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "healthcare",
+        "NY",
+        "Security"
+      ],
+      "extras": {
+        "role": "Senior Product Security Engineer I",
+        "location": "New York, New York, United States",
+        "function": "Security",
+        "soc": "15-1212",
+        "seniority": "senior",
+        "salary_min": 163944.0,
+        "salary_max": 215177.0,
+        "remote": "hybrid"
+      }
+    },
+    {
+      "id": "bf74980b6f49a468",
+      "ts": "2026-12-08T16:04:09-05:00",
+      "source": "greenhouse",
+      "source_url": "https://oscarhealth.com/careers/jobs?gh_jid=8464864",
+      "type": "posting",
+      "company": {
+        "name": "Oscar Health",
+        "ticker": null,
+        "industry": null,
+        "sector": "Healthcare",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Oscar Health | Project Manager | Florida, United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "healthcare"
+      ],
+      "extras": {
+        "role": "Project Manager",
+        "location": "Florida, United States",
+        "seniority": "manager",
+        "salary_min": 100602.0,
+        "salary_max": 132040.0,
+        "remote": "hybrid"
+      }
+    },
+    {
+      "id": "c7106bfaf01969e7",
+      "ts": "2026-12-08T16:04:03-05:00",
+      "source": "greenhouse",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8438345",
+      "type": "posting",
+      "company": {
+        "name": "Stripe",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Stripe | Manager, Recruiting and Interviewing Operations | US-REM",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "People / HR / Recruiting"
+      ],
+      "extras": {
+        "role": "Manager, Recruiting and Interviewing Operations",
+        "location": "US-REM",
+        "function": "People / HR / Recruiting",
+        "soc": "13-1071",
+        "seniority": "manager"
+      }
+    },
+    {
+      "id": "d1004c5fece9c774",
+      "ts": "2026-12-08T16:03:12-05:00",
+      "source": "greenhouse",
+      "source_url": "https://oscarhealth.com/careers/jobs?gh_jid=8410510",
+      "type": "posting",
+      "company": {
+        "name": "Oscar Health",
+        "ticker": null,
+        "industry": null,
+        "sector": "Healthcare",
+        "hq_region": "AZ",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Oscar Health | Project Manager | Tempe, Arizona, United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "healthcare",
+        "AZ"
+      ],
+      "extras": {
+        "role": "Project Manager",
+        "location": "Tempe, Arizona, United States",
+        "seniority": "manager",
+        "salary_min": 100602.0,
+        "salary_max": 132040.0,
+        "remote": "hybrid"
+      }
+    },
+    {
+      "id": "f70eab8d100f1b79",
+      "ts": "2026-12-08T15:59:48-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8265130?t=gh_src=&gh_jid=8265130",
+      "type": "posting",
+      "company": {
+        "name": "Robinhood",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Robinhood | Principal Creative Director, Design Systems | Menlo Park, CA; New York, NY",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance",
+        "CA",
+        "Design"
+      ],
+      "extras": {
+        "role": "Principal Creative Director, Design Systems",
+        "location": "Menlo Park, CA; New York, NY",
+        "function": "Design",
+        "soc": "27-1024",
+        "seniority": "director",
+        "remote": "onsite"
+      }
+    },
+    {
+      "id": "753aee00aac00a8a",
+      "ts": "2026-12-08T15:58:56-05:00",
+      "source": "greenhouse",
+      "source_url": "https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396",
+      "type": "posting",
+      "company": {
+        "name": "Coinbase",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Coinbase | Data Analytics Engineer | Remote - USA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance",
+        "Data / ML"
+      ],
+      "extras": {
+        "role": "Data Analytics Engineer",
+        "location": "Remote - USA",
+        "function": "Data / ML",
+        "soc": "15-2051",
+        "seniority": "mid",
+        "remote": "remote",
+        "stack": [
+          "snowflake",
+          "airflow",
+          "dbt"
+        ]
+      }
+    },
+    {
+      "id": "9556a603b9e9b4b5",
+      "ts": "2026-12-08T20:58:03.172000Z",
+      "source": "ashby",
+      "source_url": "https://jobs.ashbyhq.com/linear/1aa6f672-5917-49aa-b015-70ebff901923",
+      "type": "posting",
+      "company": {
+        "name": "Linear",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Linear | Deal Desk | North America | Operations",
+      "tags": [
+        "hiring",
+        "ashby",
+        "technology"
+      ],
+      "extras": {
+        "role": "Deal Desk",
+        "location": "North America",
+        "department": "Operations",
+        "employment_type": "FullTime",
+        "seniority": "mid",
+        "remote": "remote"
+      }
+    },
+    {
+      "id": "82415b6ebdf7d44a",
+      "ts": "2026-12-08T15:57:50-05:00",
+      "source": "greenhouse",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8464591",
+      "type": "posting",
+      "company": {
+        "name": "Stripe",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Stripe | Product Designer, Design AI | US / Canada",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Design"
+      ],
+      "extras": {
+        "role": "Product Designer, Design AI",
+        "location": "US / Canada",
+        "function": "Design",
+        "soc": "27-1024",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "a60e1e44aff4dfe2",
+      "ts": "2026-12-08T15:57:33-05:00",
+      "source": "greenhouse",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8464634",
+      "type": "posting",
+      "company": {
+        "name": "Stripe",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Stripe | Design Engineer, Design AI | US / Canada",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Design Engineer, Design AI",
+        "location": "US / Canada",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "9d5a3f12f5f54061",
+      "ts": "2026-12-08T15:54:02-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8948573002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Staff Software Engineer, Safety Foundations | San Francisco Bay Area or Remote (U.S.)",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Staff Software Engineer, Safety Foundations",
+        "location": "San Francisco Bay Area or Remote (U.S.)",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "staff"
+      }
+    },
+    {
+      "id": "1053b6ea5e5e2ba0",
+      "ts": "2026-12-08T15:47:24-05:00",
+      "source": "greenhouse",
+      "source_url": "https://www.coinbase.com/careers/positions/8396806?gh_jid=8396806",
+      "type": "posting",
+      "company": {
+        "name": "Coinbase",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Coinbase | Product Manager II, Prime Onchain | Remote - USA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance",
+        "Product"
+      ],
+      "extras": {
+        "role": "Product Manager II, Prime Onchain",
+        "location": "Remote - USA",
+        "function": "Product",
+        "soc": "11-2021",
+        "seniority": "manager",
+        "remote": "remote"
+      }
+    },
+    {
+      "id": "379903f45049fe43",
+      "ts": "2026-12-08T15:41:54-05:00",
+      "source": "greenhouse",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8404118",
+      "type": "posting",
+      "company": {
+        "name": "Stripe",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Stripe | AI Solutions Program Manager, Finance | SF, SEA, NYC, CHI",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "AI Solutions Program Manager, Finance",
+        "location": "SF, SEA, NYC, CHI",
+        "seniority": "manager"
+      }
+    },
+    {
+      "id": "19eb72cd714a852d",
+      "ts": "2026-12-08T15:39:38-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004",
+      "type": "posting",
+      "company": {
+        "name": "Mercury",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Mercury | Software Engineering Intern - Summer 2027 | New York, NY or San Francisco, CA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance",
+        "CA",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Software Engineering Intern - Summer 2027",
+        "location": "New York, NY or San Francisco, CA",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "intern",
+        "stack": [
+          "typescript"
+        ]
+      }
+    },
+    {
+      "id": "bdf659f43797dc6b",
+      "ts": "2026-12-08T20:37:05.345000Z",
+      "source": "ashby",
+      "source_url": "https://jobs.ashbyhq.com/Perplexity/9c47f4ce-0928-419f-b1c2-169a8e399a81",
+      "type": "posting",
+      "company": {
+        "name": "Perplexity AI",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Perplexity AI | Applied AI Architect, Perplexity Computer (London) | London | Sales",
+      "tags": [
+        "hiring",
+        "ashby",
+        "technology"
+      ],
+      "extras": {
+        "role": "Applied AI Architect, Perplexity Computer (London)",
+        "location": "London",
+        "department": "Sales",
+        "employment_type": "FullTime",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "68264cd9d7a82def",
+      "ts": "2026-12-08T15:33:35-05:00",
+      "source": "greenhouse",
+      "source_url": "https://www.coinbase.com/careers/positions/8265721?gh_jid=8265721",
+      "type": "posting",
+      "company": {
+        "name": "Coinbase",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Coinbase | Enterprise Engineer | Remote - USA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance"
+      ],
+      "extras": {
+        "role": "Enterprise Engineer",
+        "location": "Remote - USA",
+        "seniority": "mid",
+        "remote": "remote",
+        "stack": [
+          "snowflake"
+        ]
+      }
+    },
+    {
+      "id": "0cfb9cec868bbd62",
+      "ts": "2026-12-08T15:31:28-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5505078008",
+      "type": "posting",
+      "company": {
+        "name": "Anthropic",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Anthropic | Head of Training and Curriculum | San Francisco, CA | New York City, NY",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "Head of Training and Curriculum",
+        "location": "San Francisco, CA | New York City, NY",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "1cdf3730109fba71",
+      "ts": "2026-12-08T15:23:15-05:00",
+      "source": "greenhouse",
+      "source_url": "https://www.coinbase.com/careers/positions/8414791?gh_jid=8414791",
+      "type": "posting",
+      "company": {
+        "name": "Coinbase",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Coinbase | Senior Software Engineer (Institutional, Financing) | Remote - USA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Senior Software Engineer (Institutional, Financing)",
+        "location": "Remote - USA",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "senior",
+        "remote": "remote"
+      }
+    },
+    {
+      "id": "46d4911450cd9782",
+      "ts": "2026-12-08T15:21:28-05:00",
+      "source": "greenhouse",
+      "source_url": "https://www.coinbase.com/careers/positions/8448323?gh_jid=8448323",
+      "type": "posting",
+      "company": {
+        "name": "Coinbase",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Coinbase | Senior Counsel, Privacy | Remote - USA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance"
+      ],
+      "extras": {
+        "role": "Senior Counsel, Privacy",
+        "location": "Remote - USA",
+        "seniority": "senior",
+        "remote": "remote"
+      }
+    },
+    {
+      "id": "2352a922dfce3fb1",
+      "ts": "2026-12-08T15:18:54-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5500928008",
+      "type": "posting",
+      "company": {
+        "name": "Anthropic",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Anthropic | Global Partner Community & Engagement Lead | New York City, NY; San Francisco, CA; Seattle, WA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "Global Partner Community & Engagement Lead",
+        "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+        "seniority": "lead"
+      }
+    },
+    {
       "id": "513a28ea4a7f4099",
-      "ts": "2026-12-08T12:49:28-05:00",
+      "ts": "2026-12-08T15:17:38-05:00",
       "source": "greenhouse",
       "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5504612008",
       "type": "posting",
@@ -43,6 +672,2175 @@
         "role": "Technical Solutions Specialist, Data Operations",
         "location": "New York City, NY; San Francisco, CA",
         "seniority": "mid"
+      }
+    },
+    {
+      "id": "ba793f926ff38395",
+      "ts": "2026-12-08T15:16:44-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8355591?t=gh_src=&gh_jid=8355591",
+      "type": "posting",
+      "company": {
+        "name": "Robinhood",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Robinhood | Software Engineer, Full Stack, Government Products | Menlo Park, CA; New York, NY",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance",
+        "CA",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Software Engineer, Full Stack, Government Products",
+        "location": "Menlo Park, CA; New York, NY",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "mid",
+        "stack": [
+          "go",
+          "react"
+        ]
+      }
+    },
+    {
+      "id": "45a9d807d514a8a5",
+      "ts": "2026-12-08T15:13:22-05:00",
+      "source": "greenhouse",
+      "source_url": "https://www.coinbase.com/careers/positions/8448773?gh_jid=8448773",
+      "type": "posting",
+      "company": {
+        "name": "Coinbase",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Coinbase | IT Procurement Manager, BPO Hardware | Remote - USA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance"
+      ],
+      "extras": {
+        "role": "IT Procurement Manager, BPO Hardware",
+        "location": "Remote - USA",
+        "seniority": "manager",
+        "remote": "remote"
+      }
+    },
+    {
+      "id": "eabaed7fd65d95b6",
+      "ts": "2026-12-08T15:11:28-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8444915",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Staff People Analytics Engineer | Remote - United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "Data / ML"
+      ],
+      "extras": {
+        "role": "Staff People Analytics Engineer",
+        "location": "Remote - United States",
+        "function": "Data / ML",
+        "soc": "15-2051",
+        "seniority": "staff",
+        "remote": "remote"
+      }
+    },
+    {
+      "id": "4b8406749e80adb9",
+      "ts": "2026-12-08T14:57:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5504262008",
+      "type": "posting",
+      "company": {
+        "name": "Anthropic",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Anthropic | Partner Enablement Manager GSI | San Francisco, CA | New York City, NY",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "Partner Enablement Manager GSI",
+        "location": "San Francisco, CA | New York City, NY",
+        "seniority": "manager",
+        "stack": [
+          "rest"
+        ]
+      }
+    },
+    {
+      "id": "33474b55967093c7",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8945798002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Account Executive, Media & Entertainment | Los Angeles Metropolitan Area or New York City Metropolitan Area",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "Sales"
+      ],
+      "extras": {
+        "role": "Account Executive, Media & Entertainment",
+        "location": "Los Angeles Metropolitan Area or New York City Metropolitan Area",
+        "function": "Sales",
+        "soc": "41-3091",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "86a5b21e0485b3d8",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8927168002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Account Executive, Mobile Gaming & Apps | San Francisco Bay Area, Los Angeles",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "Sales"
+      ],
+      "extras": {
+        "role": "Account Executive, Mobile Gaming & Apps",
+        "location": "San Francisco Bay Area, Los Angeles",
+        "function": "Sales",
+        "soc": "41-3091",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "9924812f0610ae6d",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8917177002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Associate Commercial Counsel | San Francisco Bay Area",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "Associate Commercial Counsel",
+        "location": "San Francisco Bay Area",
+        "seniority": "junior"
+      }
+    },
+    {
+      "id": "37a18981b75dab8c",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8942144002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Data Engineer | San Francisco Bay Area",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "Data / ML"
+      ],
+      "extras": {
+        "role": "Data Engineer",
+        "location": "San Francisco Bay Area",
+        "function": "Data / ML",
+        "soc": "15-2051",
+        "seniority": "mid",
+        "stack": [
+          "python",
+          "bigquery",
+          "dbt"
+        ]
+      }
+    },
+    {
+      "id": "1f6401231cda638c",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8966200002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Director, Global Legal Response Operations | San Francisco Bay Area, New York, Washington, D.C.",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "Engineering Management"
+      ],
+      "extras": {
+        "role": "Director, Global Legal Response Operations",
+        "location": "San Francisco Bay Area, New York, Washington, D.C.",
+        "function": "Engineering Management",
+        "soc": "11-9041",
+        "seniority": "director"
+      }
+    },
+    {
+      "id": "cf315a5cd864af96",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8871293002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Director of User Experience (UX) Research | San Francisco, CA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "Engineering Management"
+      ],
+      "extras": {
+        "role": "Director of User Experience (UX) Research",
+        "location": "San Francisco, CA",
+        "function": "Engineering Management",
+        "soc": "11-9041",
+        "seniority": "director"
+      }
+    },
+    {
+      "id": "992eabdf0339477d",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8761356002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Engineering Manager, Machine Learning - Safety | San Francisco Bay Area or Remote (U.S.)",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "Data / ML"
+      ],
+      "extras": {
+        "role": "Engineering Manager, Machine Learning - Safety",
+        "location": "San Francisco Bay Area or Remote (U.S.)",
+        "function": "Data / ML",
+        "soc": "15-2051",
+        "seniority": "manager"
+      }
+    },
+    {
+      "id": "278716d174fae5e5",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8649856002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Engineering Manager, Platform Security | Remote (West Coast)",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Engineering Management"
+      ],
+      "extras": {
+        "role": "Engineering Manager, Platform Security",
+        "location": "Remote (West Coast)",
+        "function": "Engineering Management",
+        "soc": "11-9041",
+        "seniority": "manager"
+      }
+    },
+    {
+      "id": "feb2b07219766f08",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8935135002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Manager, Sales - Tech & Telco | San Francisco Bay Area, Los Angeles, New York",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "Manager, Sales - Tech & Telco",
+        "location": "San Francisco Bay Area, Los Angeles, New York",
+        "seniority": "manager"
+      }
+    },
+    {
+      "id": "31d205deee5aba9d",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8904389002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Public Affairs Advisor | San Francisco Bay Area",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "Public Affairs Advisor",
+        "location": "San Francisco Bay Area",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "acc1a2c598d311a0",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8703614002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | QA/DevOps Engineer | San Francisco Bay Area or Remote (U.S.)",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "DevOps / SRE"
+      ],
+      "extras": {
+        "role": "QA/DevOps Engineer",
+        "location": "San Francisco Bay Area or Remote (U.S.)",
+        "function": "DevOps / SRE",
+        "soc": "15-1244",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "5898ec46785734f0",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8299493002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Senior Data Engineer, Ads | Remote (U.S.)",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Data / ML"
+      ],
+      "extras": {
+        "role": "Senior Data Engineer, Ads",
+        "location": "Remote (U.S.)",
+        "function": "Data / ML",
+        "soc": "15-2051",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "b2811df8b27fa7a6",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8953922002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Senior Developer Advocate, Gaming Advertising | San Francisco Bay Area",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "Senior Developer Advocate, Gaming Advertising",
+        "location": "San Francisco Bay Area",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "3fa4042fbb03425a",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8970856002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Senior Litigation Counsel | San Francisco Bay Area",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "Senior Litigation Counsel",
+        "location": "San Francisco Bay Area",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "669265e1944ee9c7",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8910013002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Senior Machine Learning Engineer (Growth) | San Francisco Bay Area",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "Data / ML"
+      ],
+      "extras": {
+        "role": "Senior Machine Learning Engineer (Growth)",
+        "location": "San Francisco Bay Area",
+        "function": "Data / ML",
+        "soc": "15-2051",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "c0c0d05a3b3b4109",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8950137002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Senior Manager, Developer Solutions | San Francisco Bay Area or New York Metropolitan Area ",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "Senior Manager, Developer Solutions",
+        "location": "San Francisco Bay Area or New York Metropolitan Area ",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "f653d86e7b1c475a",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8907804002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Senior Manager, Global Indirect Tax | San Francisco Bay Area",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "Senior Manager, Global Indirect Tax",
+        "location": "San Francisco Bay Area",
+        "seniority": "senior",
+        "stack": [
+          "go"
+        ]
+      }
+    },
+    {
+      "id": "85544b700d879a50",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8769799002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Senior Platform Security Engineer | Remote (California, Washington, and Oregon Only)",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Security"
+      ],
+      "extras": {
+        "role": "Senior Platform Security Engineer",
+        "location": "Remote (California, Washington, and Oregon Only)",
+        "function": "Security",
+        "soc": "15-1212",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "e4713aab37f733d5",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8731898002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Senior Product Designer, Consumer Revenue | San Francisco Bay Area",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "Design"
+      ],
+      "extras": {
+        "role": "Senior Product Designer, Consumer Revenue",
+        "location": "San Francisco Bay Area",
+        "function": "Design",
+        "soc": "27-1024",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "09a0ab570019987a",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8731320002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Senior Software Engineer, Consumer Revenue | San Francisco Bay Area",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Senior Software Engineer, Consumer Revenue",
+        "location": "San Francisco Bay Area",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "c0a093045ac5e92c",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8958889002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Senior Software Engineer, Enterprise Platform | San Francisco Bay Area or Remote (West Coast)",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Senior Software Engineer, Enterprise Platform",
+        "location": "San Francisco Bay Area or Remote (West Coast)",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "senior",
+        "stack": [
+          "terraform"
+        ]
+      }
+    },
+    {
+      "id": "b40eac7d1cebeaee",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8933480002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Senior Staff Brand Designer | San Francisco Bay Area",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "Design"
+      ],
+      "extras": {
+        "role": "Senior Staff Brand Designer",
+        "location": "San Francisco Bay Area",
+        "function": "Design",
+        "soc": "27-1024",
+        "seniority": "staff"
+      }
+    },
+    {
+      "id": "06744c4847d85c14",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8691572002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Staff Data Engineer | San Francisco Bay Area",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "Data / ML"
+      ],
+      "extras": {
+        "role": "Staff Data Engineer",
+        "location": "San Francisco Bay Area",
+        "function": "Data / ML",
+        "soc": "15-2051",
+        "seniority": "staff"
+      }
+    },
+    {
+      "id": "0d191a58783104f0",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8652853002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Staff Data Scientist, Causal Inference & Experimentation | San Francisco Bay Area",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "Data / ML"
+      ],
+      "extras": {
+        "role": "Staff Data Scientist, Causal Inference & Experimentation",
+        "location": "San Francisco Bay Area",
+        "function": "Data / ML",
+        "soc": "15-2051",
+        "seniority": "staff"
+      }
+    },
+    {
+      "id": "55aa7cd029528b05",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8942653002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Staff Scaled Abuse Scientist | San Francisco Bay Area",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "Staff Scaled Abuse Scientist",
+        "location": "San Francisco Bay Area",
+        "seniority": "staff"
+      }
+    },
+    {
+      "id": "087beb1fa674bad6",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8802354002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Staff Software Engineer, Machine Learning (Consumer Revenue) | San Francisco Bay Area",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Staff Software Engineer, Machine Learning (Consumer Revenue)",
+        "location": "San Francisco Bay Area",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "staff",
+        "stack": [
+          "python",
+          "pytorch",
+          "tensorflow",
+          "jax"
+        ]
+      }
+    },
+    {
+      "id": "b127290e623ce1cc",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8771034002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Staff Technical Program Manager, Security + IT | San Francisco Bay Area",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "Staff Technical Program Manager, Security + IT",
+        "location": "San Francisco Bay Area",
+        "seniority": "staff"
+      }
+    },
+    {
+      "id": "8db1ef0dd7e7f95e",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8865033002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Strategic Finance Analyst | San Francisco Bay Area",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "Strategic Finance Analyst",
+        "location": "San Francisco Bay Area",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "274eb4b59304fc37",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8652914002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Threat Investigator Team Lead | Remote (U.S.)",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Engineering Management"
+      ],
+      "extras": {
+        "role": "Threat Investigator Team Lead",
+        "location": "Remote (U.S.)",
+        "function": "Engineering Management",
+        "soc": "11-9041",
+        "seniority": "lead",
+        "remote": "remote"
+      }
+    },
+    {
+      "id": "cc96fdf39dcb12ab",
+      "ts": "2026-12-08T14:53:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8911662002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Workplace Ops Program Manager - Lisbon | Lisbon",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Workplace Ops Program Manager - Lisbon",
+        "location": "Lisbon",
+        "seniority": "manager"
+      }
+    },
+    {
+      "id": "d69d0f7a35acbcb6",
+      "ts": "2026-12-08T14:44:34-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8415027",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Senior Product Manager, GTM Automation | Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "CA",
+        "Product"
+      ],
+      "extras": {
+        "role": "Senior Product Manager, GTM Automation",
+        "location": "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",
+        "function": "Product",
+        "soc": "11-2021",
+        "seniority": "senior",
+        "stack": [
+          "go"
+        ]
+      }
+    },
+    {
+      "id": "e030e84a658297be",
+      "ts": "2026-12-08T14:43:53-05:00",
+      "source": "greenhouse",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8448104",
+      "type": "posting",
+      "company": {
+        "name": "Stripe",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Stripe | Product Designer, Revenue | US / Canada",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Design"
+      ],
+      "extras": {
+        "role": "Product Designer, Revenue",
+        "location": "US / Canada",
+        "function": "Design",
+        "soc": "27-1024",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "1662a96bc3388a53",
+      "ts": "2026-12-08T14:37:17-05:00",
+      "source": "greenhouse",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8406995",
+      "type": "posting",
+      "company": {
+        "name": "Stripe",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Stripe | Product Manager, Payment Methods, EMEA | Dublin",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Product"
+      ],
+      "extras": {
+        "role": "Product Manager, Payment Methods, EMEA",
+        "location": "Dublin",
+        "function": "Product",
+        "soc": "11-2021",
+        "seniority": "manager",
+        "remote": "onsite",
+        "stack": [
+          "go"
+        ]
+      }
+    },
+    {
+      "id": "4daabd37ca36402c",
+      "ts": "2026-12-08T14:37:13-05:00",
+      "source": "greenhouse",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8384780",
+      "type": "posting",
+      "company": {
+        "name": "Stripe",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Stripe | Product Manager, Payment Methods, EMEA | London",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Product"
+      ],
+      "extras": {
+        "role": "Product Manager, Payment Methods, EMEA",
+        "location": "London",
+        "function": "Product",
+        "soc": "11-2021",
+        "seniority": "manager",
+        "remote": "onsite",
+        "stack": [
+          "go"
+        ]
+      }
+    },
+    {
+      "id": "98c1cf99a6a723d6",
+      "ts": "2026-12-08T14:36:10-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8970783002",
+      "type": "posting",
+      "company": {
+        "name": "GitLab",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "GitLab | Manager, Solutions Architects LATAM | Remote, Brazil",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Manager, Solutions Architects LATAM",
+        "location": "Remote, Brazil",
+        "seniority": "manager"
+      }
+    },
+    {
+      "id": "ee331653e84d1e17",
+      "ts": "2026-12-08T14:34:26-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8464138?t=gh_src=&gh_jid=8464138",
+      "type": "posting",
+      "company": {
+        "name": "Robinhood",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Robinhood | Senior Performance Marketing Manager, Paid Social | Menlo Park, CA; New York, NY",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance",
+        "CA",
+        "Marketing"
+      ],
+      "extras": {
+        "role": "Senior Performance Marketing Manager, Paid Social",
+        "location": "Menlo Park, CA; New York, NY",
+        "function": "Marketing",
+        "soc": "11-2011",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "8e39af917d433c08",
+      "ts": "2026-12-08T14:30:51-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8463606?t=gh_src=&gh_jid=8463606",
+      "type": "posting",
+      "company": {
+        "name": "Robinhood",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Robinhood | Senior SAP (FPSL) Engineer | Luxembourg, Luxembourg (Bitstamp)",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance"
+      ],
+      "extras": {
+        "role": "Senior SAP (FPSL) Engineer",
+        "location": "Luxembourg, Luxembourg (Bitstamp)",
+        "seniority": "senior",
+        "remote": "remote"
+      }
+    },
+    {
+      "id": "5de36a5ec7304d3e",
+      "ts": "2026-12-08T14:30:47-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8232331?t=gh_src=&gh_jid=8232331",
+      "type": "posting",
+      "company": {
+        "name": "Robinhood",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": "CO",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Robinhood | Customer Experience Manager, Money | Denver, CO; Westlake, TX",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance",
+        "CO",
+        "Customer Success"
+      ],
+      "extras": {
+        "role": "Customer Experience Manager, Money",
+        "location": "Denver, CO; Westlake, TX",
+        "function": "Customer Success",
+        "soc": "13-1161",
+        "seniority": "manager",
+        "remote": "onsite",
+        "stack": [
+          "spark"
+        ]
+      }
+    },
+    {
+      "id": "fe0b7cec53f83869",
+      "ts": "2026-12-08T14:20:59-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/mercury/jobs/6283895004",
+      "type": "posting",
+      "company": {
+        "name": "Mercury",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Mercury | Senior Product Designer - Invoicing | San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance",
+        "CA",
+        "Design"
+      ],
+      "extras": {
+        "role": "Senior Product Designer - Invoicing",
+        "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+        "function": "Design",
+        "soc": "27-1024",
+        "seniority": "senior",
+        "stack": [
+          "rest"
+        ]
+      }
+    },
+    {
+      "id": "cec9d19598194a15",
+      "ts": "2026-12-08T14:20:39-05:00",
+      "source": "greenhouse",
+      "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8402429",
+      "type": "posting",
+      "company": {
+        "name": "Pinterest",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Pinterest | Sr. Software Engineer, Big Data, tvScientific | San Francisco, CA, US; Remote, US",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Sr. Software Engineer, Big Data, tvScientific",
+        "location": "San Francisco, CA, US; Remote, US",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "45c928f25973f7ab",
+      "ts": "2026-12-08T14:16:56-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8232853?t=gh_src=&gh_jid=8232853",
+      "type": "posting",
+      "company": {
+        "name": "Robinhood",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Robinhood | Senior Software Engineer, Prime | London, UK",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Senior Software Engineer, Prime",
+        "location": "London, UK",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "92e7951b44a9c0b9",
+      "ts": "2026-12-08T14:14:22-05:00",
+      "source": "greenhouse",
+      "source_url": "https://www.coinbase.com/careers/positions/8433712?gh_jid=8433712",
+      "type": "posting",
+      "company": {
+        "name": "Coinbase",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Coinbase | Staff Software Engineer, Cash & Stablecoin | Remote - USA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Staff Software Engineer, Cash & Stablecoin",
+        "location": "Remote - USA",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "staff",
+        "remote": "remote"
+      }
+    },
+    {
+      "id": "6af25519ac08f997",
+      "ts": "2026-12-08T14:13:34-05:00",
+      "source": "greenhouse",
+      "source_url": "https://careers.airbnb.com/positions/8263303?gh_jid=8263303",
+      "type": "posting",
+      "company": {
+        "name": "Airbnb",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Airbnb | Software Engineer, Tech Foundations | Brazil",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Software Engineer, Tech Foundations",
+        "location": "Brazil",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "3d2bc5ce4547cf9b",
+      "ts": "2026-12-08T14:11:28-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5505465008",
+      "type": "posting",
+      "company": {
+        "name": "Anthropic",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Anthropic | Staff+ Software Engineer, Multi-Agent Systems | New York City, NY; San Francisco, CA; Seattle, WA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Staff+ Software Engineer, Multi-Agent Systems",
+        "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "staff"
+      }
+    },
+    {
+      "id": "99f32f4d28d9c07e",
+      "ts": "2026-12-08T14:09:47-05:00",
+      "source": "greenhouse",
+      "source_url": "https://instacart.careers/job/?gh_jid=7793089",
+      "type": "posting",
+      "company": {
+        "name": "Instacart",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Instacart | Senior Machine Learning Engineer, Operations Research | United States - Remote",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Data / ML"
+      ],
+      "extras": {
+        "role": "Senior Machine Learning Engineer, Operations Research",
+        "location": "United States - Remote",
+        "function": "Data / ML",
+        "soc": "15-2051",
+        "seniority": "senior",
+        "remote": "remote"
+      }
+    },
+    {
+      "id": "8ff8f439403969fe",
+      "ts": "2026-12-08T14:08:59-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5399162008",
+      "type": "posting",
+      "company": {
+        "name": "Anthropic",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Anthropic | Manufacturing Engineer | Remote-Friendly, United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Manufacturing Engineer",
+        "location": "Remote-Friendly, United States",
+        "seniority": "mid",
+        "stack": [
+          "go"
+        ]
+      }
+    },
+    {
+      "id": "423a2a42d8d780ee",
+      "ts": "2026-12-08T14:07:04-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8244067",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Strategic Finance Senior Manager | Remote - United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media"
+      ],
+      "extras": {
+        "role": "Strategic Finance Senior Manager",
+        "location": "Remote - United States",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "969aa6e665b3c11c",
+      "ts": "2026-12-08T14:02:44-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5498426008",
+      "type": "posting",
+      "company": {
+        "name": "Anthropic",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Anthropic | Internal Mobility Partner | San Francisco, CA | New York City, NY",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "Internal Mobility Partner",
+        "location": "San Francisco, CA | New York City, NY",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "8c6bbc945dc03886",
+      "ts": "2026-12-08T13:58:52-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5413576008",
+      "type": "posting",
+      "company": {
+        "name": "Anthropic",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Anthropic | Product Manager, Safeguards (Account Integrity & Abuse) | San Francisco, CA | New York City, NY",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "Product"
+      ],
+      "extras": {
+        "role": "Product Manager, Safeguards (Account Integrity & Abuse)",
+        "location": "San Francisco, CA | New York City, NY",
+        "function": "Product",
+        "soc": "11-2021",
+        "seniority": "manager"
+      }
+    },
+    {
+      "id": "2a5bc5b73644d5eb",
+      "ts": "2026-12-08T13:50:17-05:00",
+      "source": "greenhouse",
+      "source_url": "https://oscarhealth.com/careers/jobs?gh_jid=8380019",
+      "type": "posting",
+      "company": {
+        "name": "Oscar Health",
+        "ticker": null,
+        "industry": null,
+        "sector": "Healthcare",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Oscar Health | Bilingual Behavioral Health Care Manager | Remote",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "healthcare"
+      ],
+      "extras": {
+        "role": "Bilingual Behavioral Health Care Manager",
+        "location": "Remote",
+        "seniority": "manager",
+        "remote": "remote"
+      }
+    },
+    {
+      "id": "ce212105cf46631f",
+      "ts": "2026-12-08T13:49:17-05:00",
+      "source": "greenhouse",
+      "source_url": "https://oscarhealth.com/careers/jobs?gh_jid=8379997",
+      "type": "posting",
+      "company": {
+        "name": "Oscar Health",
+        "ticker": null,
+        "industry": null,
+        "sector": "Healthcare",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Oscar Health | Behavioral Health Care Manager - VUC (5x8) 11a-7p | Remote",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "healthcare"
+      ],
+      "extras": {
+        "role": "Behavioral Health Care Manager - VUC (5x8) 11a-7p",
+        "location": "Remote",
+        "seniority": "manager",
+        "remote": "remote"
+      }
+    },
+    {
+      "id": "46dcefef3859bc4f",
+      "ts": "2026-12-08T13:47:29-05:00",
+      "source": "greenhouse",
+      "source_url": "https://www.coinbase.com/careers/positions/8167571?gh_jid=8167571",
+      "type": "posting",
+      "company": {
+        "name": "Coinbase",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Coinbase | Staff Software Engineer, Security Platform | Remote - India",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Staff Software Engineer, Security Platform",
+        "location": "Remote - India",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "staff",
+        "remote": "remote"
+      }
+    },
+    {
+      "id": "ceda6e1fcccb11e9",
+      "ts": "2026-12-08T13:43:28-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499889008",
+      "type": "posting",
+      "company": {
+        "name": "Anthropic",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Anthropic | Structural Engineer, Data Center Infrastructure | Remote-Friendly (Travel Required), United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Structural Engineer, Data Center Infrastructure",
+        "location": "Remote-Friendly (Travel Required), United States",
+        "seniority": "mid",
+        "remote": "onsite"
+      }
+    },
+    {
+      "id": "9e71b4f3045c19df",
+      "ts": "2026-12-08T13:42:15-05:00",
+      "source": "greenhouse",
+      "source_url": "https://www.coinbase.com/careers/positions/7812407?gh_jid=7812407",
+      "type": "posting",
+      "company": {
+        "name": "Coinbase",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Coinbase | Senior Software Engineer - Data Platform | Remote - USA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Senior Software Engineer - Data Platform",
+        "location": "Remote - USA",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "senior",
+        "remote": "remote"
+      }
+    },
+    {
+      "id": "1e821dd4786bcb1e",
+      "ts": "2026-12-08T13:41:28-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5468392008",
+      "type": "posting",
+      "company": {
+        "name": "Anthropic",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Anthropic | Data Center Electrical Engineer | Remote-Friendly, United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Data Center Electrical Engineer",
+        "location": "Remote-Friendly, United States",
+        "seniority": "mid",
+        "stack": [
+          "go"
+        ]
+      }
+    },
+    {
+      "id": "ded1484ba4ff0b4c",
+      "ts": "2026-12-08T13:41:07-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8411035?gh_jid=8411035",
+      "type": "posting",
+      "company": {
+        "name": "Cloudflare",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Cloudflare | Senior Customer Engineer - Named, France | Hybrid",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Senior Customer Engineer - Named, France",
+        "location": "Hybrid",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "9f86926ff8709a86",
+      "ts": "2026-12-08T13:38:13-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5447795008",
+      "type": "posting",
+      "company": {
+        "name": "Anthropic",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Anthropic | Data Center Mechanical Engineer | Remote-Friendly (Travel Required), United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Data Center Mechanical Engineer",
+        "location": "Remote-Friendly (Travel Required), United States",
+        "seniority": "mid",
+        "stack": [
+          "go"
+        ]
+      }
+    },
+    {
+      "id": "f98a7974e6971710",
+      "ts": "2026-12-08T13:32:09-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/7272028?gh_jid=7272028",
+      "type": "posting",
+      "company": {
+        "name": "Cloudflare",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Cloudflare | Digital Native  Account Executive, Spain | Hybrid",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Sales"
+      ],
+      "extras": {
+        "role": "Digital Native  Account Executive, Spain",
+        "location": "Hybrid",
+        "function": "Sales",
+        "soc": "41-3091",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "cf0f98f1932c5c38",
+      "ts": "2026-12-08T13:23:11-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8318903",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Senior Android Engineer, Android Platform | Remote - United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Senior Android Engineer, Android Platform",
+        "location": "Remote - United States",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "182c603481bc7856",
+      "ts": "2026-12-08T13:13:46-05:00",
+      "source": "greenhouse",
+      "source_url": "https://oscarhealth.com/careers/jobs?gh_jid=8448647",
+      "type": "posting",
+      "company": {
+        "name": "Oscar Health",
+        "ticker": null,
+        "industry": null,
+        "sector": "Healthcare",
+        "hq_region": "NY",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Oscar Health | Associate, Internal Controls | New York, New York, United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "healthcare",
+        "NY"
+      ],
+      "extras": {
+        "role": "Associate, Internal Controls",
+        "location": "New York, New York, United States",
+        "seniority": "junior",
+        "salary_min": 101844.0,
+        "salary_max": 133670.0,
+        "remote": "hybrid"
+      }
+    },
+    {
+      "id": "20b5daec375aee0c",
+      "ts": "2026-12-08T13:05:15-05:00",
+      "source": "greenhouse",
+      "source_url": "https://www.coinbase.com/careers/positions/8461003?gh_jid=8461003",
+      "type": "posting",
+      "company": {
+        "name": "Coinbase",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Coinbase | Head of First Line Risk | Remote - USA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance"
+      ],
+      "extras": {
+        "role": "Head of First Line Risk",
+        "location": "Remote - USA",
+        "seniority": "mid",
+        "remote": "remote"
+      }
+    },
+    {
+      "id": "08bf43bc09e81a88",
+      "ts": "2026-12-08T13:01:03-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/figma/jobs/6281209004?gh_jid=6281209004",
+      "type": "posting",
+      "company": {
+        "name": "Figma",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Figma | Product Marketing Manager, Expressive Design | San Francisco, CA \u2022 New York, NY \u2022 United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "Marketing"
+      ],
+      "extras": {
+        "role": "Product Marketing Manager, Expressive Design",
+        "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+        "function": "Marketing",
+        "soc": "11-2011",
+        "seniority": "manager",
+        "stack": [
+          "go"
+        ]
+      }
+    },
+    {
+      "id": "3376c619cb8cda96",
+      "ts": "2026-12-08T12:54:40-05:00",
+      "source": "greenhouse",
+      "source_url": "https://oscarhealth.com/careers/jobs?gh_jid=8380148",
+      "type": "posting",
+      "company": {
+        "name": "Oscar Health",
+        "ticker": null,
+        "industry": null,
+        "sector": "Healthcare",
+        "hq_region": "NY",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Oscar Health | Senior Manager, Network Optimization | New York, New York, United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "healthcare",
+        "NY"
+      ],
+      "extras": {
+        "role": "Senior Manager, Network Optimization",
+        "location": "New York, New York, United States",
+        "seniority": "senior",
+        "salary_min": 151976.0,
+        "salary_max": 199468.0,
+        "remote": "hybrid"
+      }
+    },
+    {
+      "id": "a38c8457f97012e3",
+      "ts": "2026-12-08T12:54:24-05:00",
+      "source": "greenhouse",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8419657",
+      "type": "posting",
+      "company": {
+        "name": "Stripe",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Stripe | Software Engineer, Differentiated Onboarding | Dublin",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Software Engineer, Differentiated Onboarding",
+        "location": "Dublin",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "8ec179ff9162ebdd",
+      "ts": "2026-12-08T12:53:22-05:00",
+      "source": "greenhouse",
+      "source_url": "https://oscarhealth.com/careers/jobs?gh_jid=8397478",
+      "type": "posting",
+      "company": {
+        "name": "Oscar Health",
+        "ticker": null,
+        "industry": null,
+        "sector": "Healthcare",
+        "hq_region": "AZ",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Oscar Health | Senior Manager, Network Optimization | Tempe, Arizona, United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "healthcare",
+        "AZ"
+      ],
+      "extras": {
+        "role": "Senior Manager, Network Optimization",
+        "location": "Tempe, Arizona, United States",
+        "seniority": "senior",
+        "salary_min": 138160.0,
+        "salary_max": 181335.0,
+        "remote": "hybrid"
       }
     },
     {
@@ -765,38 +3563,6 @@
         "role": "Manager, Compute Infrastructure Procurement Operations - Equipment Lease Administration",
         "location": "San Francisco, CA; Seattle, WA",
         "seniority": "manager"
-      }
-    },
-    {
-      "id": "ed633f0d41456f3b",
-      "ts": "2026-12-08T11:25:30-05:00",
-      "source": "greenhouse",
-      "source_url": "https://oscarhealth.com/careers/jobs?gh_jid=8458688",
-      "type": "posting",
-      "company": {
-        "name": "Oscar Health",
-        "ticker": null,
-        "industry": null,
-        "sector": "Healthcare",
-        "hq_region": "NY",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Oscar Health | Manager, Member Experience Strategy | New York, New York, United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "healthcare",
-        "NY"
-      ],
-      "extras": {
-        "role": "Manager, Member Experience Strategy",
-        "location": "New York, New York, United States",
-        "seniority": "manager",
-        "salary_min": 117576.0,
-        "salary_max": 154318.0,
-        "remote": "hybrid"
       }
     },
     {
@@ -2616,32 +5382,31 @@
       }
     },
     {
-      "id": "86e8a6bdefcb98a0",
+      "id": "01b28f3f050c76ca",
       "ts": "2026-12-07T21:20:27-05:00",
       "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8243975?gh_jid=8243975",
+      "source_url": "https://careers.airbnb.com/positions/8444340?gh_jid=8444340",
       "type": "posting",
       "company": {
         "name": "Airbnb",
         "ticker": null,
         "industry": null,
         "sector": "Technology",
-        "hq_region": "CA",
+        "hq_region": null,
         "size_band": "unknown"
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Airbnb | Global Initiatives Curator | San Francisco, CA",
+      "raw_text": "Airbnb | Hotels Country Lead | Barcelona, Madrid",
       "tags": [
         "hiring",
         "greenhouse",
-        "technology",
-        "CA"
+        "technology"
       ],
       "extras": {
-        "role": "Global Initiatives Curator",
-        "location": "San Francisco, CA",
-        "seniority": "mid"
+        "role": "Hotels Country Lead",
+        "location": "Barcelona, Madrid",
+        "seniority": "lead"
       }
     },
     {
@@ -2669,34 +5434,6 @@
       "extras": {
         "role": "Hotels Country Lead",
         "location": "Milan, Italy",
-        "seniority": "lead"
-      }
-    },
-    {
-      "id": "01b28f3f050c76ca",
-      "ts": "2026-12-07T21:20:27-05:00",
-      "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8444340?gh_jid=8444340",
-      "type": "posting",
-      "company": {
-        "name": "Airbnb",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Airbnb | Hotels Country Lead | Barcelona, Madrid",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology"
-      ],
-      "extras": {
-        "role": "Hotels Country Lead",
-        "location": "Barcelona, Madrid",
         "seniority": "lead"
       }
     },
@@ -2929,37 +5666,6 @@
       }
     },
     {
-      "id": "d5e7441b64094e4a",
-      "ts": "2026-12-07T21:20:27-05:00",
-      "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/7716341?gh_jid=7716341",
-      "type": "posting",
-      "company": {
-        "name": "Airbnb",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Airbnb | Machine Learning Engineer, Assistance Engineering | China",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Data / ML"
-      ],
-      "extras": {
-        "role": "Machine Learning Engineer, Assistance Engineering",
-        "location": "China",
-        "function": "Data / ML",
-        "soc": "15-2051",
-        "seniority": "mid"
-      }
-    },
-    {
       "id": "eefb917f9535784d",
       "ts": "2026-12-07T21:20:27-05:00",
       "source": "greenhouse",
@@ -2992,6 +5698,37 @@
           "llm",
           "rag"
         ]
+      }
+    },
+    {
+      "id": "d5e7441b64094e4a",
+      "ts": "2026-12-07T21:20:27-05:00",
+      "source": "greenhouse",
+      "source_url": "https://careers.airbnb.com/positions/7716341?gh_jid=7716341",
+      "type": "posting",
+      "company": {
+        "name": "Airbnb",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Airbnb | Machine Learning Engineer, Assistance Engineering | China",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Data / ML"
+      ],
+      "extras": {
+        "role": "Machine Learning Engineer, Assistance Engineering",
+        "location": "China",
+        "function": "Data / ML",
+        "soc": "15-2051",
+        "seniority": "mid"
       }
     },
     {
@@ -3079,10 +5816,10 @@
       }
     },
     {
-      "id": "2e24451e9c26d156",
+      "id": "5318075f813d03db",
       "ts": "2026-12-07T21:20:27-05:00",
       "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8303917?gh_jid=8303917",
+      "source_url": "https://careers.airbnb.com/positions/8303966?gh_jid=8303966",
       "type": "posting",
       "company": {
         "name": "Airbnb",
@@ -3094,7 +5831,7 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Airbnb | Manager, Key Accounts - Hotels | London, United Kingdom",
+      "raw_text": "Airbnb | Manager, Key Accounts - Hotels | Barcelona, Spain",
       "tags": [
         "hiring",
         "greenhouse",
@@ -3102,7 +5839,36 @@
       ],
       "extras": {
         "role": "Manager, Key Accounts - Hotels",
-        "location": "London, United Kingdom",
+        "location": "Barcelona, Spain",
+        "seniority": "manager",
+        "remote": "remote"
+      }
+    },
+    {
+      "id": "796d0b6f8ace3a7b",
+      "ts": "2026-12-07T21:20:27-05:00",
+      "source": "greenhouse",
+      "source_url": "https://careers.airbnb.com/positions/8303971?gh_jid=8303971",
+      "type": "posting",
+      "company": {
+        "name": "Airbnb",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Airbnb | Manager, Key Accounts - Hotels | Dublin, Ireland",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Manager, Key Accounts - Hotels",
+        "location": "Dublin, Ireland",
         "seniority": "manager",
         "remote": "remote"
       }
@@ -3137,10 +5903,10 @@
       }
     },
     {
-      "id": "5318075f813d03db",
+      "id": "4264292c2757a30e",
       "ts": "2026-12-07T21:20:27-05:00",
       "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8303966?gh_jid=8303966",
+      "source_url": "https://careers.airbnb.com/positions/8303967?gh_jid=8303967",
       "type": "posting",
       "company": {
         "name": "Airbnb",
@@ -3152,7 +5918,7 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Airbnb | Manager, Key Accounts - Hotels | Barcelona, Spain",
+      "raw_text": "Airbnb | Manager, Key Accounts - Hotels | Milan, Italy",
       "tags": [
         "hiring",
         "greenhouse",
@@ -3160,7 +5926,7 @@
       ],
       "extras": {
         "role": "Manager, Key Accounts - Hotels",
-        "location": "Barcelona, Spain",
+        "location": "Milan, Italy",
         "seniority": "manager",
         "remote": "remote"
       }
@@ -3195,10 +5961,10 @@
       }
     },
     {
-      "id": "4264292c2757a30e",
+      "id": "2e24451e9c26d156",
       "ts": "2026-12-07T21:20:27-05:00",
       "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8303967?gh_jid=8303967",
+      "source_url": "https://careers.airbnb.com/positions/8303917?gh_jid=8303917",
       "type": "posting",
       "company": {
         "name": "Airbnb",
@@ -3210,7 +5976,7 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Airbnb | Manager, Key Accounts - Hotels | Milan, Italy",
+      "raw_text": "Airbnb | Manager, Key Accounts - Hotels | London, United Kingdom",
       "tags": [
         "hiring",
         "greenhouse",
@@ -3218,36 +5984,7 @@
       ],
       "extras": {
         "role": "Manager, Key Accounts - Hotels",
-        "location": "Milan, Italy",
-        "seniority": "manager",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "796d0b6f8ace3a7b",
-      "ts": "2026-12-07T21:20:27-05:00",
-      "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8303971?gh_jid=8303971",
-      "type": "posting",
-      "company": {
-        "name": "Airbnb",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Airbnb | Manager, Key Accounts - Hotels | Dublin, Ireland",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology"
-      ],
-      "extras": {
-        "role": "Manager, Key Accounts - Hotels",
-        "location": "Dublin, Ireland",
+        "location": "London, United Kingdom",
         "seniority": "manager",
         "remote": "remote"
       }
@@ -3340,35 +6077,6 @@
       }
     },
     {
-      "id": "cfbb3e9860d45f62",
-      "ts": "2026-12-07T21:20:27-05:00",
-      "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8306218?gh_jid=8306218",
-      "type": "posting",
-      "company": {
-        "name": "Airbnb",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Airbnb | Market Associate | Paris, France ",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology"
-      ],
-      "extras": {
-        "role": "Market Associate",
-        "location": "Paris, France ",
-        "seniority": "junior",
-        "remote": "hybrid"
-      }
-    },
-    {
       "id": "3478a032913a1ded",
       "ts": "2026-12-07T21:20:27-05:00",
       "source": "greenhouse",
@@ -3393,6 +6101,35 @@
       "extras": {
         "role": "Market Associate",
         "location": "Barcelona, Spain",
+        "seniority": "junior",
+        "remote": "hybrid"
+      }
+    },
+    {
+      "id": "cfbb3e9860d45f62",
+      "ts": "2026-12-07T21:20:27-05:00",
+      "source": "greenhouse",
+      "source_url": "https://careers.airbnb.com/positions/8306218?gh_jid=8306218",
+      "type": "posting",
+      "company": {
+        "name": "Airbnb",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Airbnb | Market Associate | Paris, France ",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Market Associate",
+        "location": "Paris, France ",
         "seniority": "junior",
         "remote": "hybrid"
       }
@@ -4233,10 +6970,10 @@
       }
     },
     {
-      "id": "29d8e2187769c056",
+      "id": "a075632094c6b6ea",
       "ts": "2026-12-07T21:20:27-05:00",
       "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8431393?gh_jid=8431393",
+      "source_url": "https://careers.airbnb.com/positions/8431335?gh_jid=8431335",
       "type": "posting",
       "company": {
         "name": "Airbnb",
@@ -4265,10 +7002,10 @@
       }
     },
     {
-      "id": "a075632094c6b6ea",
+      "id": "29d8e2187769c056",
       "ts": "2026-12-07T21:20:27-05:00",
       "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8431335?gh_jid=8431335",
+      "source_url": "https://careers.airbnb.com/positions/8431393?gh_jid=8431393",
       "type": "posting",
       "company": {
         "name": "Airbnb",
@@ -4326,37 +7063,6 @@
       }
     },
     {
-      "id": "a7b89f8440f0bca3",
-      "ts": "2026-12-07T21:20:27-05:00",
-      "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8377745?gh_jid=8377745",
-      "type": "posting",
-      "company": {
-        "name": "Airbnb",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Airbnb | Recruiter, Commercial (12-Month Contract) | Tokyo, Japan",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "People / HR / Recruiting"
-      ],
-      "extras": {
-        "role": "Recruiter, Commercial (12-Month Contract)",
-        "location": "Tokyo, Japan",
-        "function": "People / HR / Recruiting",
-        "soc": "13-1071",
-        "seniority": "mid"
-      }
-    },
-    {
       "id": "ea2f48249587845c",
       "ts": "2026-12-07T21:20:27-05:00",
       "source": "greenhouse",
@@ -4382,6 +7088,37 @@
       "extras": {
         "role": "Recruiter, Commercial (12-Month Contract)",
         "location": "Sydney, Australia",
+        "function": "People / HR / Recruiting",
+        "soc": "13-1071",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "a7b89f8440f0bca3",
+      "ts": "2026-12-07T21:20:27-05:00",
+      "source": "greenhouse",
+      "source_url": "https://careers.airbnb.com/positions/8377745?gh_jid=8377745",
+      "type": "posting",
+      "company": {
+        "name": "Airbnb",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Airbnb | Recruiter, Commercial (12-Month Contract) | Tokyo, Japan",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "People / HR / Recruiting"
+      ],
+      "extras": {
+        "role": "Recruiter, Commercial (12-Month Contract)",
+        "location": "Tokyo, Japan",
         "function": "People / HR / Recruiting",
         "soc": "13-1071",
         "seniority": "mid"
@@ -4711,34 +7448,6 @@
       }
     },
     {
-      "id": "efd9ac5a6d7acfa4",
-      "ts": "2026-12-07T21:20:27-05:00",
-      "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8318152?gh_jid=8318152",
-      "type": "posting",
-      "company": {
-        "name": "Airbnb",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Airbnb | Senior Compliance Lead - Cities, EMEA | Dublin, Ireland",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology"
-      ],
-      "extras": {
-        "role": "Senior Compliance Lead - Cities, EMEA",
-        "location": "Dublin, Ireland",
-        "seniority": "senior"
-      }
-    },
-    {
       "id": "ee713fc466786bd4",
       "ts": "2026-12-07T21:20:27-05:00",
       "source": "greenhouse",
@@ -4763,6 +7472,34 @@
       "extras": {
         "role": "Senior Compliance Lead - Cities, EMEA",
         "location": "London, United Kingdom",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "efd9ac5a6d7acfa4",
+      "ts": "2026-12-07T21:20:27-05:00",
+      "source": "greenhouse",
+      "source_url": "https://careers.airbnb.com/positions/8318152?gh_jid=8318152",
+      "type": "posting",
+      "company": {
+        "name": "Airbnb",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Airbnb | Senior Compliance Lead - Cities, EMEA | Dublin, Ireland",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Senior Compliance Lead - Cities, EMEA",
+        "location": "Dublin, Ireland",
         "seniority": "senior"
       }
     },
@@ -5132,34 +7869,6 @@
       }
     },
     {
-      "id": "c201b13bd6374f0c",
-      "ts": "2026-12-07T21:20:27-05:00",
-      "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8383026?gh_jid=8383026",
-      "type": "posting",
-      "company": {
-        "name": "Airbnb",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Airbnb | Senior Key Accounts Manager | Berlin, Germany",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology"
-      ],
-      "extras": {
-        "role": "Senior Key Accounts Manager",
-        "location": "Berlin, Germany",
-        "seniority": "senior"
-      }
-    },
-    {
       "id": "a426d1f41ced8d12",
       "ts": "2026-12-07T21:20:27-05:00",
       "source": "greenhouse",
@@ -5272,6 +7981,34 @@
       }
     },
     {
+      "id": "c201b13bd6374f0c",
+      "ts": "2026-12-07T21:20:27-05:00",
+      "source": "greenhouse",
+      "source_url": "https://careers.airbnb.com/positions/8383026?gh_jid=8383026",
+      "type": "posting",
+      "company": {
+        "name": "Airbnb",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Airbnb | Senior Key Accounts Manager | Berlin, Germany",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Senior Key Accounts Manager",
+        "location": "Berlin, Germany",
+        "seniority": "senior"
+      }
+    },
+    {
       "id": "7ed88458c981c86b",
       "ts": "2026-12-07T21:20:27-05:00",
       "source": "greenhouse",
@@ -5337,10 +8074,10 @@
       }
     },
     {
-      "id": "9f8de563ca550d6c",
+      "id": "1139b62cbf1c4222",
       "ts": "2026-12-07T21:20:27-05:00",
       "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8130355?gh_jid=8130355",
+      "source_url": "https://careers.airbnb.com/positions/8232153?gh_jid=8232153",
       "type": "posting",
       "company": {
         "name": "Airbnb",
@@ -5369,10 +8106,10 @@
       }
     },
     {
-      "id": "1139b62cbf1c4222",
+      "id": "9f8de563ca550d6c",
       "ts": "2026-12-07T21:20:27-05:00",
       "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8232153?gh_jid=8232153",
+      "source_url": "https://careers.airbnb.com/positions/8130355?gh_jid=8130355",
       "type": "posting",
       "company": {
         "name": "Airbnb",
@@ -5541,35 +8278,6 @@
       }
     },
     {
-      "id": "6a875dc2658fbf9b",
-      "ts": "2026-12-07T21:20:27-05:00",
-      "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8393522?gh_jid=8393522",
-      "type": "posting",
-      "company": {
-        "name": "Airbnb",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Airbnb | Senior Manager, Supply Tech Platform Management | United States ",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology"
-      ],
-      "extras": {
-        "role": "Senior Manager, Supply Tech Platform Management",
-        "location": "United States ",
-        "seniority": "senior",
-        "remote": "remote"
-      }
-    },
-    {
       "id": "29307265ccf20409",
       "ts": "2026-12-07T21:20:27-05:00",
       "source": "greenhouse",
@@ -5654,34 +8362,6 @@
       }
     },
     {
-      "id": "c60ed23f96a5a2c8",
-      "ts": "2026-12-07T21:20:27-05:00",
-      "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8381734?gh_jid=8381734",
-      "type": "posting",
-      "company": {
-        "name": "Airbnb",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Airbnb | Senior Market Manager, Luxe | Mexico City, Mexico",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology"
-      ],
-      "extras": {
-        "role": "Senior Market Manager, Luxe",
-        "location": "Mexico City, Mexico",
-        "seniority": "senior"
-      }
-    },
-    {
       "id": "dde537151f5e6157",
       "ts": "2026-12-07T21:20:27-05:00",
       "source": "greenhouse",
@@ -5706,6 +8386,34 @@
       "extras": {
         "role": "Senior Market Manager, Luxe",
         "location": "Japan",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "c60ed23f96a5a2c8",
+      "ts": "2026-12-07T21:20:27-05:00",
+      "source": "greenhouse",
+      "source_url": "https://careers.airbnb.com/positions/8381734?gh_jid=8381734",
+      "type": "posting",
+      "company": {
+        "name": "Airbnb",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Airbnb | Senior Market Manager, Luxe | Mexico City, Mexico",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Senior Market Manager, Luxe",
+        "location": "Mexico City, Mexico",
         "seniority": "senior"
       }
     },
@@ -5801,34 +8509,6 @@
       }
     },
     {
-      "id": "01de7792cf5cebc7",
-      "ts": "2026-12-07T21:20:27-05:00",
-      "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8345089?gh_jid=8345089",
-      "type": "posting",
-      "company": {
-        "name": "Airbnb",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Airbnb | Senior Program Manager, Design | Singapore",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology"
-      ],
-      "extras": {
-        "role": "Senior Program Manager, Design",
-        "location": "Singapore",
-        "seniority": "senior"
-      }
-    },
-    {
       "id": "8bfa6b1ab320969b",
       "ts": "2026-12-07T21:20:27-05:00",
       "source": "greenhouse",
@@ -5853,6 +8533,34 @@
       "extras": {
         "role": "Senior Program Manager, Design",
         "location": "United States",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "01de7792cf5cebc7",
+      "ts": "2026-12-07T21:20:27-05:00",
+      "source": "greenhouse",
+      "source_url": "https://careers.airbnb.com/positions/8345089?gh_jid=8345089",
+      "type": "posting",
+      "company": {
+        "name": "Airbnb",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Airbnb | Senior Program Manager, Design | Singapore",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Senior Program Manager, Design",
+        "location": "Singapore",
         "seniority": "senior"
       }
     },
@@ -6496,37 +9204,6 @@
       }
     },
     {
-      "id": "6af25519ac08f997",
-      "ts": "2026-12-07T21:20:27-05:00",
-      "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8263303?gh_jid=8263303",
-      "type": "posting",
-      "company": {
-        "name": "Airbnb",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Airbnb | Software Engineer, Analytics Infrastructure | Brazil",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Software Engineering"
-      ],
-      "extras": {
-        "role": "Software Engineer, Analytics Infrastructure",
-        "location": "Brazil",
-        "function": "Software Engineering",
-        "soc": "15-1252",
-        "seniority": "mid"
-      }
-    },
-    {
       "id": "3ace587c96552f5d",
       "ts": "2026-12-07T21:20:27-05:00",
       "source": "greenhouse",
@@ -6889,34 +9566,6 @@
       }
     },
     {
-      "id": "a1c514243be3a25e",
-      "ts": "2026-12-07T21:20:27-05:00",
-      "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8163100?gh_jid=8163100",
-      "type": "posting",
-      "company": {
-        "name": "Airbnb",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Airbnb | Staff Platform Manager - GTM & Ops Tooling | United States ",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology"
-      ],
-      "extras": {
-        "role": "Staff Platform Manager - GTM & Ops Tooling",
-        "location": "United States ",
-        "seniority": "staff"
-      }
-    },
-    {
       "id": "30088d5fb8279eec",
       "ts": "2026-12-07T21:20:27-05:00",
       "source": "greenhouse",
@@ -7145,37 +9794,6 @@
       }
     },
     {
-      "id": "92a7ef61ac45f983",
-      "ts": "2026-12-07T21:20:27-05:00",
-      "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8431720?gh_jid=8431720",
-      "type": "posting",
-      "company": {
-        "name": "Airbnb",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Airbnb | Staff Software Engineer, Tech Foundations | USA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Software Engineering"
-      ],
-      "extras": {
-        "role": "Staff Software Engineer, Tech Foundations",
-        "location": "USA",
-        "function": "Software Engineering",
-        "soc": "15-1252",
-        "seniority": "staff"
-      }
-    },
-    {
       "id": "3edd1add074e7ca0",
       "ts": "2026-12-07T21:20:27-05:00",
       "source": "greenhouse",
@@ -7331,38 +9949,6 @@
       }
     },
     {
-      "id": "b2de3d496fc797cc",
-      "ts": "2026-12-07T21:20:27-05:00",
-      "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/7417293?gh_jid=7417293",
-      "type": "posting",
-      "company": {
-        "name": "Airbnb",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Airbnb | Support Specialist, Safety | Canada",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Support"
-      ],
-      "extras": {
-        "role": "Support Specialist, Safety",
-        "location": "Canada",
-        "function": "Support",
-        "soc": "43-4051",
-        "seniority": "mid",
-        "remote": "remote"
-      }
-    },
-    {
       "id": "34ad112ff8e95913",
       "ts": "2026-12-07T21:20:27-05:00",
       "source": "greenhouse",
@@ -7422,6 +10008,38 @@
         "function": "Support",
         "soc": "43-4051",
         "seniority": "mid"
+      }
+    },
+    {
+      "id": "b2de3d496fc797cc",
+      "ts": "2026-12-07T21:20:27-05:00",
+      "source": "greenhouse",
+      "source_url": "https://careers.airbnb.com/positions/7417293?gh_jid=7417293",
+      "type": "posting",
+      "company": {
+        "name": "Airbnb",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Airbnb | Support Specialist, Safety | Canada",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Support"
+      ],
+      "extras": {
+        "role": "Support Specialist, Safety",
+        "location": "Canada",
+        "function": "Support",
+        "soc": "43-4051",
+        "seniority": "mid",
+        "remote": "remote"
       }
     },
     {
@@ -8445,38 +11063,6 @@
       }
     },
     {
-      "id": "4b8406749e80adb9",
-      "ts": "2026-12-07T17:37:04-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5504262008",
-      "type": "posting",
-      "company": {
-        "name": "Anthropic",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Anthropic | Partner Enablement Manager GSI | San Francisco, CA | New York City, NY",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "CA"
-      ],
-      "extras": {
-        "role": "Partner Enablement Manager GSI",
-        "location": "San Francisco, CA | New York City, NY",
-        "seniority": "manager",
-        "stack": [
-          "rest"
-        ]
-      }
-    },
-    {
       "id": "ac2cea1de28d3504",
       "ts": "2026-12-07T17:32:46-05:00",
       "source": "greenhouse",
@@ -8682,72 +11268,6 @@
         "location": "Canada - Remote (ON, AB, BC, or NS Only)",
         "seniority": "manager",
         "remote": "remote"
-      }
-    },
-    {
-      "id": "e7f2fadeb4886803",
-      "ts": "2026-12-07T17:11:27-05:00",
-      "source": "greenhouse",
-      "source_url": "https://oscarhealth.com/careers/jobs?gh_jid=8177145",
-      "type": "posting",
-      "company": {
-        "name": "Oscar Health",
-        "ticker": null,
-        "industry": null,
-        "sector": "Healthcare",
-        "hq_region": "AZ",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Oscar Health | Product Security Engineer II | Tempe, Arizona, United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "healthcare",
-        "AZ",
-        "Security"
-      ],
-      "extras": {
-        "role": "Product Security Engineer II",
-        "location": "Tempe, Arizona, United States",
-        "function": "Security",
-        "soc": "15-1212",
-        "seniority": "mid",
-        "remote": "hybrid"
-      }
-    },
-    {
-      "id": "2351e1fce5da58e1",
-      "ts": "2026-12-07T17:10:51-05:00",
-      "source": "greenhouse",
-      "source_url": "https://oscarhealth.com/careers/jobs?gh_jid=8052900",
-      "type": "posting",
-      "company": {
-        "name": "Oscar Health",
-        "ticker": null,
-        "industry": null,
-        "sector": "Healthcare",
-        "hq_region": "NY",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Oscar Health | Product Security Engineer II | New York, New York, United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "healthcare",
-        "NY",
-        "Security"
-      ],
-      "extras": {
-        "role": "Product Security Engineer II",
-        "location": "New York, New York, United States",
-        "function": "Security",
-        "soc": "15-1212",
-        "seniority": "mid",
-        "remote": "hybrid"
       }
     },
     {
@@ -8974,35 +11494,6 @@
       }
     },
     {
-      "id": "8db1ef0dd7e7f95e",
-      "ts": "2026-12-07T16:18:20-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8865033002",
-      "type": "posting",
-      "company": {
-        "name": "Discord",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Discord | Strategic Finance Analyst | San Francisco Bay Area",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "CA"
-      ],
-      "extras": {
-        "role": "Strategic Finance Analyst",
-        "location": "San Francisco Bay Area",
-        "seniority": "mid"
-      }
-    },
-    {
       "id": "31e5a07a2d68036d",
       "ts": "2026-12-07T16:05:03-05:00",
       "source": "greenhouse",
@@ -9058,41 +11549,6 @@
         "role": "Security GRC Analyst, BBSA",
         "location": "Luxembourg",
         "seniority": "mid"
-      }
-    },
-    {
-      "id": "ec05fd6a075e8f90",
-      "ts": "2026-12-07T15:56:56-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5502405008",
-      "type": "posting",
-      "company": {
-        "name": "Anthropic",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Anthropic | Platform Security Engineering \u2014 Robotics Security Researcher | San Francisco, CA; Seattle, WA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "CA",
-        "Security"
-      ],
-      "extras": {
-        "role": "Platform Security Engineering \u2014 Robotics Security Researcher",
-        "location": "San Francisco, CA; Seattle, WA",
-        "function": "Security",
-        "soc": "15-1212",
-        "seniority": "mid",
-        "stack": [
-          "rest"
-        ]
       }
     },
     {
@@ -9532,38 +11988,6 @@
       }
     },
     {
-      "id": "9d5a3f12f5f54061",
-      "ts": "2026-12-07T14:52:51-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8948573002",
-      "type": "posting",
-      "company": {
-        "name": "Discord",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Discord | Staff Software Engineer, Safety Foundations | San Francisco Bay Area or Remote (U.S.)",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "CA",
-        "Software Engineering"
-      ],
-      "extras": {
-        "role": "Staff Software Engineer, Safety Foundations",
-        "location": "San Francisco Bay Area or Remote (U.S.)",
-        "function": "Software Engineering",
-        "soc": "15-1252",
-        "seniority": "staff"
-      }
-    },
-    {
       "id": "9a266e62229d19a9",
       "ts": "2026-12-07T14:38:10-05:00",
       "source": "greenhouse",
@@ -9947,6 +12371,40 @@
         "stack": [
           "go"
         ]
+      }
+    },
+    {
+      "id": "5a92f4e52b24d191",
+      "ts": "2026-12-07T19:19:03.174000Z",
+      "source": "lever",
+      "source_url": "https://jobs.lever.co/spotify/113a1ea3-ee8e-4df0-bee0-82f5f22969fe",
+      "type": "posting",
+      "company": {
+        "name": "Spotify",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": "NY",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Spotify | Senior Technical Product Marketing Manager, Developer Products | New York, NY | Platform",
+      "tags": [
+        "hiring",
+        "lever",
+        "media",
+        "NY",
+        "Product"
+      ],
+      "extras": {
+        "role": "Senior Technical Product Marketing Manager, Developer Products",
+        "location": "New York, NY",
+        "team": "Platform",
+        "commitment": "Permanent",
+        "function": "Product",
+        "soc": "11-2021",
+        "seniority": "senior"
       }
     },
     {
@@ -10538,33 +12996,33 @@
       }
     },
     {
-      "id": "e2372dc4588b5cb3",
+      "id": "2fa0a88e86fd3328",
       "ts": "2026-12-07T13:14:23-05:00",
       "source": "greenhouse",
-      "source_url": "https://oscarhealth.com/careers/jobs?gh_jid=8407154",
+      "source_url": "https://oscarhealth.com/careers/jobs?gh_jid=8407145",
       "type": "posting",
       "company": {
         "name": "Oscar Health",
         "ticker": null,
         "industry": null,
         "sector": "Healthcare",
-        "hq_region": "MA",
+        "hq_region": "NY",
         "size_band": "unknown"
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Oscar Health | Senior User Experience Researcher | Boston, Massachusetts, United States",
+      "raw_text": "Oscar Health | Senior User Experience Researcher | New York, New York, United States",
       "tags": [
         "hiring",
         "greenhouse",
         "healthcare",
-        "MA"
+        "NY"
       ],
       "extras": {
         "role": "Senior User Experience Researcher",
-        "location": "Boston, Massachusetts, United States",
+        "location": "New York, New York, United States",
         "seniority": "senior",
-        "remote": "remote"
+        "remote": "hybrid"
       }
     },
     {
@@ -10598,33 +13056,33 @@
       }
     },
     {
-      "id": "2fa0a88e86fd3328",
+      "id": "e2372dc4588b5cb3",
       "ts": "2026-12-07T13:14:23-05:00",
       "source": "greenhouse",
-      "source_url": "https://oscarhealth.com/careers/jobs?gh_jid=8407145",
+      "source_url": "https://oscarhealth.com/careers/jobs?gh_jid=8407154",
       "type": "posting",
       "company": {
         "name": "Oscar Health",
         "ticker": null,
         "industry": null,
         "sector": "Healthcare",
-        "hq_region": "NY",
+        "hq_region": "MA",
         "size_band": "unknown"
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Oscar Health | Senior User Experience Researcher | New York, New York, United States",
+      "raw_text": "Oscar Health | Senior User Experience Researcher | Boston, Massachusetts, United States",
       "tags": [
         "hiring",
         "greenhouse",
         "healthcare",
-        "NY"
+        "MA"
       ],
       "extras": {
         "role": "Senior User Experience Researcher",
-        "location": "New York, New York, United States",
+        "location": "Boston, Massachusetts, United States",
         "seniority": "senior",
-        "remote": "hybrid"
+        "remote": "remote"
       }
     },
     {
@@ -11185,35 +13643,6 @@
         "role": "Support Process Program Manager",
         "location": "Mexico City",
         "seniority": "manager"
-      }
-    },
-    {
-      "id": "2352a922dfce3fb1",
-      "ts": "2026-12-07T11:13:05-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5500928008",
-      "type": "posting",
-      "company": {
-        "name": "Anthropic",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Anthropic | Global Partner Community & Engagement Lead | New York City, NY; San Francisco, CA; Seattle, WA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "CA"
-      ],
-      "extras": {
-        "role": "Global Partner Community & Engagement Lead",
-        "location": "New York City, NY; San Francisco, CA; Seattle, WA",
-        "seniority": "lead"
       }
     },
     {
@@ -12132,34 +14561,6 @@
       }
     },
     {
-      "id": "ded1484ba4ff0b4c",
-      "ts": "2026-12-07T04:26:13-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8411035?gh_jid=8411035",
-      "type": "posting",
-      "company": {
-        "name": "Cloudflare",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Cloudflare | Senior Customer Engineer - Named, France | Hybrid",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology"
-      ],
-      "extras": {
-        "role": "Senior Customer Engineer - Named, France",
-        "location": "Hybrid",
-        "seniority": "senior"
-      }
-    },
-    {
       "id": "d1a7a73922362288",
       "ts": "2026-12-07T01:39:38-05:00",
       "source": "greenhouse",
@@ -12967,2367 +15368,6 @@
         "function": "Data / ML",
         "soc": "15-2051",
         "seniority": "staff"
-      }
-    },
-    {
-      "id": "a4064f35127cf38e",
-      "ts": "2026-12-05T19:15:51-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Staff Product Manager, Agentic Ads Buying | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Product"
-      ],
-      "extras": {
-        "role": "Staff Product Manager, Agentic Ads Buying",
-        "location": "Remote - United States",
-        "function": "Product",
-        "soc": "11-2021",
-        "seniority": "staff",
-        "stack": [
-          "go"
-        ]
-      }
-    },
-    {
-      "id": "8cdc5ae681d98a48",
-      "ts": "2026-12-05T19:15:51-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8400056",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Staff Product Manager, Agentic Ads Buying | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Product"
-      ],
-      "extras": {
-        "role": "Staff Product Manager, Agentic Ads Buying",
-        "location": "Remote - United States",
-        "function": "Product",
-        "soc": "11-2021",
-        "seniority": "staff",
-        "stack": [
-          "go"
-        ]
-      }
-    },
-    {
-      "id": "572e19fa034fb1d5",
-      "ts": "2026-12-05T19:15:50-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8148089",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Associate General Counsel, Ads Product | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Legal / Compliance"
-      ],
-      "extras": {
-        "role": "Associate General Counsel, Ads Product",
-        "location": "Remote - United States",
-        "function": "Legal / Compliance",
-        "soc": "23-1011",
-        "seniority": "junior",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "85dd06a6c1aa42c8",
-      "ts": "2026-12-05T19:15:50-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8329520",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Engineering Manager, Brand Safety & Verification | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Engineering Management"
-      ],
-      "extras": {
-        "role": "Engineering Manager, Brand Safety & Verification",
-        "location": "Remote - United States",
-        "function": "Engineering Management",
-        "soc": "11-9041",
-        "seniority": "manager"
-      }
-    },
-    {
-      "id": "e012bb98d8713896",
-      "ts": "2026-12-05T19:15:50-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8075185",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Group Product Manager, Finance Technology | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Product"
-      ],
-      "extras": {
-        "role": "Group Product Manager, Finance Technology",
-        "location": "Remote - United States",
-        "function": "Product",
-        "soc": "11-2021",
-        "seniority": "manager"
-      }
-    },
-    {
-      "id": "aaedefe3310b0e04",
-      "ts": "2026-12-05T19:15:50-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8301736",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Lead Forward Deployed Engineer (AI Enablement) | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media"
-      ],
-      "extras": {
-        "role": "Lead Forward Deployed Engineer (AI Enablement)",
-        "location": "Remote - United States",
-        "seniority": "lead"
-      }
-    },
-    {
-      "id": "980d3772e899f8fa",
-      "ts": "2026-12-05T19:15:50-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8289345",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Principal Data Scientist, User Ecosystem | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Data / ML"
-      ],
-      "extras": {
-        "role": "Principal Data Scientist, User Ecosystem",
-        "location": "Remote - United States",
-        "function": "Data / ML",
-        "soc": "15-2051",
-        "seniority": "principal"
-      }
-    },
-    {
-      "id": "48a9c4b53fbc0527",
-      "ts": "2026-12-05T19:15:50-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8289304",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "NY",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Revenue Strategy & Operations Partner | New York City, NY",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "NY"
-      ],
-      "extras": {
-        "role": "Revenue Strategy & Operations Partner",
-        "location": "New York City, NY",
-        "seniority": "mid",
-        "stack": [
-          "go"
-        ]
-      }
-    },
-    {
-      "id": "1e7f6935ac87b7fc",
-      "ts": "2026-12-05T19:15:50-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8301784",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Forward Deployed Engineer (AI Enablement) | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media"
-      ],
-      "extras": {
-        "role": "Senior Forward Deployed Engineer (AI Enablement)",
-        "location": "Remote - United States",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "ac7651efc15e0458",
-      "ts": "2026-12-05T19:15:50-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8446546",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Manager, Growth Marketing Strategy & Analytics | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Marketing"
-      ],
-      "extras": {
-        "role": "Senior Manager, Growth Marketing Strategy & Analytics",
-        "location": "Remote - United States",
-        "function": "Marketing",
-        "soc": "11-2011",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "af791e5a554114f8",
-      "ts": "2026-12-05T19:15:50-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8440092",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Staff Engineer, Ads Formats, Catalogs and Safety | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media"
-      ],
-      "extras": {
-        "role": "Senior Staff Engineer, Ads Formats, Catalogs and Safety",
-        "location": "Remote - United States",
-        "seniority": "staff"
-      }
-    },
-    {
-      "id": "97cdedc4b7d2d6ac",
-      "ts": "2026-12-05T19:15:50-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8368600",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Staff Machine Learning Engineer, Ads Ranking | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Data / ML"
-      ],
-      "extras": {
-        "role": "Senior Staff Machine Learning Engineer, Ads Ranking",
-        "location": "Remote - United States",
-        "function": "Data / ML",
-        "soc": "15-2051",
-        "seniority": "staff"
-      }
-    },
-    {
-      "id": "cc5f333da3aa80c4",
-      "ts": "2026-12-05T19:15:49-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8142128",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Director, Intellectual Property | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Engineering Management"
-      ],
-      "extras": {
-        "role": "Director, Intellectual Property",
-        "location": "Remote - United States",
-        "function": "Engineering Management",
-        "soc": "11-9041",
-        "seniority": "director"
-      }
-    },
-    {
-      "id": "52f05e90187b989d",
-      "ts": "2026-12-05T19:15:49-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8192369",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | International Payroll Analyst | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media"
-      ],
-      "extras": {
-        "role": "International Payroll Analyst",
-        "location": "Remote - United States",
-        "seniority": "mid"
-      }
-    },
-    {
-      "id": "1cebfc16525152b1",
-      "ts": "2026-12-05T19:15:49-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8263435",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "NY",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Lead Product Adoption Strategist, SMB | Chicago, IL; New York City, NY",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "NY"
-      ],
-      "extras": {
-        "role": "Lead Product Adoption Strategist, SMB",
-        "location": "Chicago, IL; New York City, NY",
-        "seniority": "lead"
-      }
-    },
-    {
-      "id": "d07281b717b5fa93",
-      "ts": "2026-12-05T19:15:49-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8175520",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Frontend Engineer, Ads Creative | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Software Engineering"
-      ],
-      "extras": {
-        "role": "Senior Frontend Engineer, Ads Creative",
-        "location": "Remote - United States",
-        "function": "Software Engineering",
-        "soc": "15-1252",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "5580cb6ccdc9e3fb",
-      "ts": "2026-12-05T19:15:49-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8359289",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Product Manager, Finance Technology (Procure-to-Pay & Record-to-Report) | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Product"
-      ],
-      "extras": {
-        "role": "Senior Product Manager, Finance Technology (Procure-to-Pay & Record-to-Report)",
-        "location": "Remote - United States",
-        "function": "Product",
-        "soc": "11-2021",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "82731a22ece270e6",
-      "ts": "2026-12-05T19:15:49-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8072076",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Staff Data Scientist - Ads Measurement, Signals, Privacy | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Data / ML"
-      ],
-      "extras": {
-        "role": "Staff Data Scientist - Ads Measurement, Signals, Privacy",
-        "location": "Remote - United States",
-        "function": "Data / ML",
-        "soc": "15-2051",
-        "seniority": "staff"
-      }
-    },
-    {
-      "id": "09f438dc3188e381",
-      "ts": "2026-12-05T19:15:49-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8103609",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Staff Data Scientist - Ads Measurement, Signals, Privacy | Remote - British Columbia, Canada",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Data / ML"
-      ],
-      "extras": {
-        "role": "Staff Data Scientist - Ads Measurement, Signals, Privacy",
-        "location": "Remote - British Columbia, Canada",
-        "function": "Data / ML",
-        "soc": "15-2051",
-        "seniority": "staff"
-      }
-    },
-    {
-      "id": "830d623cdd2aa1fc",
-      "ts": "2026-12-05T19:15:49-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8334138",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Staff Machine Learning Engineer, Ads Forecasting & Scenarios | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Data / ML"
-      ],
-      "extras": {
-        "role": "Staff Machine Learning Engineer, Ads Forecasting & Scenarios",
-        "location": "Remote - United States",
-        "function": "Data / ML",
-        "soc": "15-2051",
-        "seniority": "staff"
-      }
-    },
-    {
-      "id": "b70a5b8d40a43e81",
-      "ts": "2026-12-05T19:15:48-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8395504",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Manager, Business Risk and AI Automation | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media"
-      ],
-      "extras": {
-        "role": "Manager, Business Risk and AI Automation",
-        "location": "Remote - United States",
-        "seniority": "manager"
-      }
-    },
-    {
-      "id": "abe2d5d0c966159a",
-      "ts": "2026-12-05T19:15:48-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8029120",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Machine Learning Engineer, Ads Forecasting & Scenarios | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Data / ML"
-      ],
-      "extras": {
-        "role": "Senior Machine Learning Engineer, Ads Forecasting & Scenarios",
-        "location": "Remote - United States",
-        "function": "Data / ML",
-        "soc": "15-2051",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "3da16c939adc127e",
-      "ts": "2026-12-05T19:15:48-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8010425",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Program Manager, Business Process Transformation | Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "CA"
-      ],
-      "extras": {
-        "role": "Senior Program Manager, Business Process Transformation",
-        "location": "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "881c1dd9d5954623",
-      "ts": "2026-12-05T19:15:48-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/7980795",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Software Engineer, Agentic Ads Experience | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Software Engineering"
-      ],
-      "extras": {
-        "role": "Senior Software Engineer, Agentic Ads Experience",
-        "location": "Remote - United States",
-        "function": "Software Engineering",
-        "soc": "15-1252",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "c8ddf4839d8d2fba",
-      "ts": "2026-12-05T19:15:48-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/7974605",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Staff Data Scientist, Consumer Relevance | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Data / ML"
-      ],
-      "extras": {
-        "role": "Senior Staff Data Scientist, Consumer Relevance",
-        "location": "Remote - United States",
-        "function": "Data / ML",
-        "soc": "15-2051",
-        "seniority": "staff"
-      }
-    },
-    {
-      "id": "ba307b94d83ffc37",
-      "ts": "2026-12-05T19:15:48-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8250389",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Staff Machine Learning Engineer, Ads Creative Effectiveness | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Data / ML"
-      ],
-      "extras": {
-        "role": "Staff Machine Learning Engineer, Ads Creative Effectiveness",
-        "location": "Remote - United States",
-        "function": "Data / ML",
-        "soc": "15-2051",
-        "seniority": "staff"
-      }
-    },
-    {
-      "id": "1bd2a1fcae756e5f",
-      "ts": "2026-12-05T19:15:47-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8249259",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Chief of Staff, Global Sales | London, United Kingdom",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Operations"
-      ],
-      "extras": {
-        "role": "Chief of Staff, Global Sales",
-        "location": "London, United Kingdom",
-        "function": "Operations",
-        "soc": "11-1021",
-        "seniority": "c_level"
-      }
-    },
-    {
-      "id": "d2fe1bbf9bedf69d",
-      "ts": "2026-12-05T19:15:47-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8187521",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "NY",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Chief of Staff, Global Sales | New York City, NY",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "NY",
-        "Operations"
-      ],
-      "extras": {
-        "role": "Chief of Staff, Global Sales",
-        "location": "New York City, NY",
-        "function": "Operations",
-        "soc": "11-1021",
-        "seniority": "c_level"
-      }
-    },
-    {
-      "id": "2134ed762ac066f1",
-      "ts": "2026-12-05T19:15:47-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8191664",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Creative Strategist (M&E/Retail) | Los Angeles, CA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "CA"
-      ],
-      "extras": {
-        "role": "Creative Strategist (M&E/Retail)",
-        "location": "Los Angeles, CA",
-        "seniority": "mid"
-      }
-    },
-    {
-      "id": "24ad5835a1431b5e",
-      "ts": "2026-12-05T19:15:47-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8194576",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Frontend Engineer, Ads | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Software Engineering"
-      ],
-      "extras": {
-        "role": "Frontend Engineer, Ads",
-        "location": "Remote - United States",
-        "function": "Software Engineering",
-        "soc": "15-1252",
-        "seniority": "mid"
-      }
-    },
-    {
-      "id": "0be639fed301d7a6",
-      "ts": "2026-12-05T19:15:47-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8240716",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Frontend Engineer, Ads Campaign Manager | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Software Engineering"
-      ],
-      "extras": {
-        "role": "Frontend Engineer, Ads Campaign Manager",
-        "location": "Remote - United States",
-        "function": "Software Engineering",
-        "soc": "15-1252",
-        "seniority": "manager"
-      }
-    },
-    {
-      "id": "e8631858440dd07f",
-      "ts": "2026-12-05T19:15:47-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8212175",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Product Manager, Go-To-Market Systems | Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "CA",
-        "Product"
-      ],
-      "extras": {
-        "role": "Senior Product Manager, Go-To-Market Systems",
-        "location": "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",
-        "function": "Product",
-        "soc": "11-2021",
-        "seniority": "senior",
-        "stack": [
-          "go"
-        ]
-      }
-    },
-    {
-      "id": "ae4c4514633f5e1a",
-      "ts": "2026-12-05T19:15:47-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8411613",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Software Engineer, AI & Science Platform | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Software Engineering"
-      ],
-      "extras": {
-        "role": "Senior Software Engineer, AI & Science Platform",
-        "location": "Remote - United States",
-        "function": "Software Engineering",
-        "soc": "15-1252",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "d53df6a60e61ad20",
-      "ts": "2026-12-05T19:15:47-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/7931000",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Staff Data Scientist, Marketing | Remote - Ontario, Canada",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Data / ML"
-      ],
-      "extras": {
-        "role": "Staff Data Scientist, Marketing",
-        "location": "Remote - Ontario, Canada",
-        "function": "Data / ML",
-        "soc": "15-2051",
-        "seniority": "staff",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "39853ebf605c3eeb",
-      "ts": "2026-12-05T19:15:47-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/7445240",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Staff Data Scientist, Marketing | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Data / ML"
-      ],
-      "extras": {
-        "role": "Staff Data Scientist, Marketing",
-        "location": "Remote - United States",
-        "function": "Data / ML",
-        "soc": "15-2051",
-        "seniority": "staff",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "4a268b61f3966fc2",
-      "ts": "2026-12-05T19:15:46-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8104403",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Data Scientist, Ads | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Data / ML"
-      ],
-      "extras": {
-        "role": "Senior Data Scientist, Ads",
-        "location": "Remote - United States",
-        "function": "Data / ML",
-        "soc": "15-2051",
-        "seniority": "senior",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "4bbb244741325020",
-      "ts": "2026-12-05T19:15:46-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8126946",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Data Scientist - Consumer | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Data / ML"
-      ],
-      "extras": {
-        "role": "Senior Data Scientist - Consumer",
-        "location": "Remote - United States",
-        "function": "Data / ML",
-        "soc": "15-2051",
-        "seniority": "senior",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "b33d44b72e365335",
-      "ts": "2026-12-05T19:15:46-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8157275",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Staff Machine Learning Systems Engineer, Ads ML Platform | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Software Engineering"
-      ],
-      "extras": {
-        "role": "Senior Staff Machine Learning Systems Engineer, Ads ML Platform",
-        "location": "Remote - United States",
-        "function": "Software Engineering",
-        "soc": "15-1252",
-        "seniority": "staff"
-      }
-    },
-    {
-      "id": "46acc503c8d27030",
-      "ts": "2026-12-05T19:15:46-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/7721787",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Staff Data Scientist, Ads | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Data / ML"
-      ],
-      "extras": {
-        "role": "Staff Data Scientist, Ads",
-        "location": "Remote - United States",
-        "function": "Data / ML",
-        "soc": "15-2051",
-        "seniority": "staff",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "3d26dbc91beb4eb4",
-      "ts": "2026-12-05T19:15:46-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/7721851",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Staff Data Scientist, Ads | Remote - Ontario, Canada",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Data / ML"
-      ],
-      "extras": {
-        "role": "Staff Data Scientist, Ads",
-        "location": "Remote - Ontario, Canada",
-        "function": "Data / ML",
-        "soc": "15-2051",
-        "seniority": "staff",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "ac24859cf31644d7",
-      "ts": "2026-12-05T19:15:46-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8178085",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Staff Machine Learning Engineer, Retrieval | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Data / ML"
-      ],
-      "extras": {
-        "role": "Staff Machine Learning Engineer, Retrieval",
-        "location": "Remote - United States",
-        "function": "Data / ML",
-        "soc": "15-2051",
-        "seniority": "staff"
-      }
-    },
-    {
-      "id": "4a8d7434e070cc55",
-      "ts": "2026-12-05T19:14:32-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8444116",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "NY",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Client Account Executive, Mid-Market (B2C Services) | New York City, NY",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "NY",
-        "Sales"
-      ],
-      "extras": {
-        "role": "Client Account Executive, Mid-Market (B2C Services)",
-        "location": "New York City, NY",
-        "function": "Sales",
-        "soc": "41-3091",
-        "seniority": "mid"
-      }
-    },
-    {
-      "id": "81c9e82e89fca53d",
-      "ts": "2026-12-05T19:14:32-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8329278",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Client Account Manager, Startups | San Francisco, CA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "CA",
-        "Customer Success"
-      ],
-      "extras": {
-        "role": "Client Account Manager, Startups",
-        "location": "San Francisco, CA",
-        "function": "Customer Success",
-        "soc": "13-1161",
-        "seniority": "manager"
-      }
-    },
-    {
-      "id": "7c60385633e2274c",
-      "ts": "2026-12-05T19:14:32-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8429734",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Director, Mid-Market Sales (B2B Services) | San Francisco, CA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "CA",
-        "Engineering Management"
-      ],
-      "extras": {
-        "role": "Director, Mid-Market Sales (B2B Services)",
-        "location": "San Francisco, CA",
-        "function": "Engineering Management",
-        "soc": "11-9041",
-        "seniority": "director"
-      }
-    },
-    {
-      "id": "b9d5d8732fa6b420",
-      "ts": "2026-12-05T19:14:32-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8429659",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "NY",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Director, Mid-Market Sales (B2B Services) | New York City, NY",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "NY",
-        "Engineering Management"
-      ],
-      "extras": {
-        "role": "Director, Mid-Market Sales (B2B Services)",
-        "location": "New York City, NY",
-        "function": "Engineering Management",
-        "soc": "11-9041",
-        "seniority": "director"
-      }
-    },
-    {
-      "id": "fc1d360e79b18c9a",
-      "ts": "2026-12-05T19:14:32-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8429663",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "NY",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Director, Mid-Market Sales (Signature Goods) | New York City, NY",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "NY",
-        "Engineering Management"
-      ],
-      "extras": {
-        "role": "Director, Mid-Market Sales (Signature Goods)",
-        "location": "New York City, NY",
-        "function": "Engineering Management",
-        "soc": "11-9041",
-        "seniority": "director"
-      }
-    },
-    {
-      "id": "b04aff4c9b900f5b",
-      "ts": "2026-12-05T19:14:32-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8429757",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Director, Mid-Market Sales (Signature Goods) | San Francisco, CA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "CA",
-        "Engineering Management"
-      ],
-      "extras": {
-        "role": "Director, Mid-Market Sales (Signature Goods)",
-        "location": "San Francisco, CA",
-        "function": "Engineering Management",
-        "soc": "11-9041",
-        "seniority": "director"
-      }
-    },
-    {
-      "id": "eb6a6cf96331a488",
-      "ts": "2026-12-05T19:14:32-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8448397",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Client Account Executive, Mid-Market (B2C Services) | Los Angeles, CA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "CA",
-        "Sales"
-      ],
-      "extras": {
-        "role": "Senior Client Account Executive, Mid-Market (B2C Services)",
-        "location": "Los Angeles, CA",
-        "function": "Sales",
-        "soc": "41-3091",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "cfc533eaa7cd765e",
-      "ts": "2026-12-05T19:14:32-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8444505",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "NY",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Client Account Executive, Mid-Market (Shopping Goods) | New York City, NY",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "NY",
-        "Sales"
-      ],
-      "extras": {
-        "role": "Senior Client Account Executive, Mid-Market (Shopping Goods)",
-        "location": "New York City, NY",
-        "function": "Sales",
-        "soc": "41-3091",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "db3a2c86ae528f16",
-      "ts": "2026-12-05T19:14:32-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8446492",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Client Account Manager App Dev, APAC | Remote - Singapore",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Customer Success"
-      ],
-      "extras": {
-        "role": "Senior Client Account Manager App Dev, APAC",
-        "location": "Remote - Singapore",
-        "function": "Customer Success",
-        "soc": "13-1161",
-        "seniority": "senior",
-        "remote": "hybrid"
-      }
-    },
-    {
-      "id": "1748a50aa33dc7c3",
-      "ts": "2026-12-05T19:14:32-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8442276",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "NY",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Client Account Manager, App Dev Enterprise | New York City, NY",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "NY",
-        "Customer Success"
-      ],
-      "extras": {
-        "role": "Senior Client Account Manager, App Dev Enterprise",
-        "location": "New York City, NY",
-        "function": "Customer Success",
-        "soc": "13-1161",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "30cf20f07f53e250",
-      "ts": "2026-12-05T19:14:32-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8351484",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "NY",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Client Account Manager, Mid-Market (Goods - Shopping) | New York City, NY",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "NY",
-        "Customer Success"
-      ],
-      "extras": {
-        "role": "Senior Client Account Manager, Mid-Market (Goods - Shopping)",
-        "location": "New York City, NY",
-        "function": "Customer Success",
-        "soc": "13-1161",
-        "seniority": "senior",
-        "remote": "onsite"
-      }
-    },
-    {
-      "id": "c994f3bd4647e6c0",
-      "ts": "2026-12-05T19:14:32-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8446496",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Client Partner App Dev, APAC | Remote - Singapore",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media"
-      ],
-      "extras": {
-        "role": "Senior Client Partner App Dev, APAC",
-        "location": "Remote - Singapore",
-        "seniority": "senior",
-        "remote": "hybrid"
-      }
-    },
-    {
-      "id": "1f726b60e34a520e",
-      "ts": "2026-12-05T19:14:32-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8372525",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Manager, Mid-Market Sales (Signature Goods) | San Francisco, CA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "CA"
-      ],
-      "extras": {
-        "role": "Senior Manager, Mid-Market Sales (Signature Goods)",
-        "location": "San Francisco, CA",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "c1fbbc557973740e",
-      "ts": "2026-12-05T19:14:31-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8153017",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Account Executive, Mid-Market (DACH) | Amsterdam, Netherlands",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Sales"
-      ],
-      "extras": {
-        "role": "Account Executive, Mid-Market (DACH)",
-        "location": "Amsterdam, Netherlands",
-        "function": "Sales",
-        "soc": "41-3091",
-        "seniority": "mid"
-      }
-    },
-    {
-      "id": "d518f1762d84ef13",
-      "ts": "2026-12-05T19:14:31-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8114666",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Client Partner, Startups | San Francisco, CA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "CA"
-      ],
-      "extras": {
-        "role": "Client Partner, Startups",
-        "location": "San Francisco, CA",
-        "seniority": "mid"
-      }
-    },
-    {
-      "id": "02a8236873bd2e1c",
-      "ts": "2026-12-05T19:14:31-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8441378",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Partner Manager (Customer Growth), Channel Partnerships - UK | London, United Kingdom",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media"
-      ],
-      "extras": {
-        "role": "Partner Manager (Customer Growth), Channel Partnerships - UK",
-        "location": "London, United Kingdom",
-        "seniority": "manager"
-      }
-    },
-    {
-      "id": "c7ecf9dbec76ad95",
-      "ts": "2026-12-05T19:14:31-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8446490",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Account Executive App Dev, APAC | Remote - Singapore",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Sales"
-      ],
-      "extras": {
-        "role": "Senior Account Executive App Dev, APAC",
-        "location": "Remote - Singapore",
-        "function": "Sales",
-        "soc": "41-3091",
-        "seniority": "senior",
-        "remote": "hybrid"
-      }
-    },
-    {
-      "id": "aac3f07c3d00d7ab",
-      "ts": "2026-12-05T19:14:31-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8276095",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Account Executive, Mid-Market (DACH) | Amsterdam, Netherlands",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Sales"
-      ],
-      "extras": {
-        "role": "Senior Account Executive, Mid-Market (DACH)",
-        "location": "Amsterdam, Netherlands",
-        "function": "Sales",
-        "soc": "41-3091",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "35b48beb2e00e2b5",
-      "ts": "2026-12-05T19:14:31-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8171546",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "NY",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Client Account Executive (B2C Services) | New York City, NY",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "NY",
-        "Sales"
-      ],
-      "extras": {
-        "role": "Senior Client Account Executive (B2C Services)",
-        "location": "New York City, NY",
-        "function": "Sales",
-        "soc": "41-3091",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "e7d073604cf79ffc",
-      "ts": "2026-12-05T19:14:31-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8441025",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Client Account Executive, Mid-Market Sales (Signature Goods) | San Francisco, CA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "CA",
-        "Sales"
-      ],
-      "extras": {
-        "role": "Senior Client Account Executive, Mid-Market Sales (Signature Goods)",
-        "location": "San Francisco, CA",
-        "function": "Sales",
-        "soc": "41-3091",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "4a50b3c61105cba6",
-      "ts": "2026-12-05T19:14:31-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8196990",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Client Partner, Startups | San Francisco, CA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "CA"
-      ],
-      "extras": {
-        "role": "Senior Client Partner, Startups",
-        "location": "San Francisco, CA",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "bd44650e6c368a45",
-      "ts": "2026-12-05T19:14:31-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8446502",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Manager App Dev, APAC | Remote - Singapore",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media"
-      ],
-      "extras": {
-        "role": "Senior Manager App Dev, APAC",
-        "location": "Remote - Singapore",
-        "seniority": "senior",
-        "remote": "hybrid"
-      }
-    },
-    {
-      "id": "4ee364c54618355a",
-      "ts": "2026-12-05T11:33:40-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8406156?gh_jid=8406156",
-      "type": "posting",
-      "company": {
-        "name": "Cloudflare",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Cloudflare | Senior Commercial Account Executive (New York City) | Hybrid",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Sales"
-      ],
-      "extras": {
-        "role": "Senior Commercial Account Executive (New York City)",
-        "location": "Hybrid",
-        "function": "Sales",
-        "soc": "41-3091",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "06629997bf4742be",
-      "ts": "2026-12-05T08:45:11-05:00",
-      "source": "greenhouse",
-      "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8016642",
-      "type": "posting",
-      "company": {
-        "name": "Pinterest",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Pinterest | Sr. Client Account Manager (Growth) - Greater China Region | Singapore, SG",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Customer Success"
-      ],
-      "extras": {
-        "role": "Sr. Client Account Manager (Growth) - Greater China Region",
-        "location": "Singapore, SG",
-        "function": "Customer Success",
-        "soc": "13-1161",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "788380e140f6d4da",
-      "ts": "2026-12-05T08:36:28-05:00",
-      "source": "greenhouse",
-      "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8450299",
-      "type": "posting",
-      "company": {
-        "name": "Pinterest",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Pinterest | Sr  Client Account Manager (Entertainment App) - Greater China Region | Singapore, SG",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Customer Success"
-      ],
-      "extras": {
-        "role": "Sr  Client Account Manager (Entertainment App) - Greater China Region",
-        "location": "Singapore, SG",
-        "function": "Customer Success",
-        "soc": "13-1161",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "7b4329e2672c5836",
-      "ts": "2026-12-05T08:30:44-05:00",
-      "source": "greenhouse",
-      "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8450284",
-      "type": "posting",
-      "company": {
-        "name": "Pinterest",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Pinterest | Senior Client Account Manager  (eCommerce) - Greater China Region | Singapore, SG",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Customer Success"
-      ],
-      "extras": {
-        "role": "Senior Client Account Manager  (eCommerce) - Greater China Region",
-        "location": "Singapore, SG",
-        "function": "Customer Success",
-        "soc": "13-1161",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "6a6193b6038e60f4",
-      "ts": "2026-12-05T05:02:26-05:00",
-      "source": "greenhouse",
-      "source_url": "https://www.coinbase.com/careers/positions/8366842?gh_jid=8366842",
-      "type": "posting",
-      "company": {
-        "name": "Coinbase",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Coinbase | Staff Software Engineer, AI Developer Productivity | Remote - USA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "finance",
-        "Software Engineering"
-      ],
-      "extras": {
-        "role": "Staff Software Engineer, AI Developer Productivity",
-        "location": "Remote - USA",
-        "function": "Software Engineering",
-        "soc": "15-1252",
-        "seniority": "staff",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "8d888388faebb835",
-      "ts": "2026-12-05T05:01:55-05:00",
-      "source": "greenhouse",
-      "source_url": "https://www.coinbase.com/careers/positions/8154342?gh_jid=8154342",
-      "type": "posting",
-      "company": {
-        "name": "Coinbase",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Coinbase | Staff Software Engineer (Institutional, FCM) | Remote - USA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "finance",
-        "Software Engineering"
-      ],
-      "extras": {
-        "role": "Staff Software Engineer (Institutional, FCM)",
-        "location": "Remote - USA",
-        "function": "Software Engineering",
-        "soc": "15-1252",
-        "seniority": "staff",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "1037f8ec3532440e",
-      "ts": "2026-12-05T04:16:24-05:00",
-      "source": "greenhouse",
-      "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=7718015",
-      "type": "posting",
-      "company": {
-        "name": "Pinterest",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Pinterest | Senior Product Manager, Deceptive Content | San Francisco, CA, US; Seattle, WA, US; Remote, CA, US",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "CA",
-        "Product"
-      ],
-      "extras": {
-        "role": "Senior Product Manager, Deceptive Content",
-        "location": "San Francisco, CA, US; Seattle, WA, US; Remote, CA, US",
-        "function": "Product",
-        "soc": "11-2021",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "d30e46c494b11678",
-      "ts": "2026-12-05T00:35:12-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5424078008",
-      "type": "posting",
-      "company": {
-        "name": "Anthropic",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Anthropic | Product Marketing Manager, Platform | San Francisco, CA | New York City, NY",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "CA",
-        "Marketing"
-      ],
-      "extras": {
-        "role": "Product Marketing Manager, Platform",
-        "location": "San Francisco, CA | New York City, NY",
-        "function": "Marketing",
-        "soc": "11-2011",
-        "seniority": "manager",
-        "stack": [
-          "go"
-        ]
-      }
-    },
-    {
-      "id": "6cbc4e8eee44efcd",
-      "ts": "2026-12-05T00:05:34-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5502425008",
-      "type": "posting",
-      "company": {
-        "name": "Anthropic",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Anthropic | Product Marketing Manager, Integrations and Partners for Claude Apps | San Francisco, CA | New York City, NY",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "CA",
-        "Marketing"
-      ],
-      "extras": {
-        "role": "Product Marketing Manager, Integrations and Partners for Claude Apps",
-        "location": "San Francisco, CA | New York City, NY",
-        "function": "Marketing",
-        "soc": "11-2011",
-        "seniority": "manager",
-        "stack": [
-          "go"
-        ]
-      }
-    },
-    {
-      "id": "600c8f423988d1a1",
-      "ts": "2026-12-04T21:51:43-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8446083?gh_jid=8446083",
-      "type": "posting",
-      "company": {
-        "name": "Cloudflare",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Cloudflare | Senior Network Engineer | Hybrid",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology"
-      ],
-      "extras": {
-        "role": "Senior Network Engineer",
-        "location": "Hybrid",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "dc281c2bf833e149",
-      "ts": "2026-12-04T20:42:06-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5458794008",
-      "type": "posting",
-      "company": {
-        "name": "Anthropic",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Anthropic | Staff+ Software Engineer, Platform Safety | New York City, NY; San Francisco, CA; Seattle, WA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "CA",
-        "Software Engineering"
-      ],
-      "extras": {
-        "role": "Staff+ Software Engineer, Platform Safety",
-        "location": "New York City, NY; San Francisco, CA; Seattle, WA",
-        "function": "Software Engineering",
-        "soc": "15-1252",
-        "seniority": "staff"
-      }
-    },
-    {
-      "id": "f3a92bef95fd80d4",
-      "ts": "2026-12-04T20:12:56-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5498587008",
-      "type": "posting",
-      "company": {
-        "name": "Anthropic",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Anthropic | Safeguards Enforcement Analyst, Child Safety Evaluations | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "CA"
-      ],
-      "extras": {
-        "role": "Safeguards Enforcement Analyst, Child Safety Evaluations",
-        "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
-        "seniority": "mid"
-      }
-    },
-    {
-      "id": "493c70f374df07f6",
-      "ts": "2026-12-04T20:11:29-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5503243008",
-      "type": "posting",
-      "company": {
-        "name": "Anthropic",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Anthropic | Administrative Business Partner, Reinforcement Learning | San Francisco, CA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "CA"
-      ],
-      "extras": {
-        "role": "Administrative Business Partner, Reinforcement Learning",
-        "location": "San Francisco, CA",
-        "seniority": "mid"
       }
     }
   ]
