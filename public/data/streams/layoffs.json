@@ -1,24 +1,26 @@
 {
   "stream": "layoffs",
-  "generated_at": "2026-12-10T13:35:55.607098+00:00",
-  "total": 57,
-  "showing": 57,
+  "generated_at": "2026-12-11T02:16:13.479765+00:00",
+  "total": 106,
+  "showing": 106,
   "source_counts": {
-    "news_layoffs": 30,
-    "state_warn": 26,
+    "state_warn": 79,
+    "news_layoffs": 26,
     "layoffs_fyi": 1
   },
   "sector_counts": {
-    "Other": 31,
-    "Logistics": 6,
+    "Other": 58,
+    "Logistics": 15,
+    "Technology": 7,
     "Retail": 4,
+    "Healthcare": 4,
     "Manufacturing": 4,
-    "Healthcare": 3,
-    "Media": 2,
-    "Technology": 2,
+    "Media": 3,
+    "Finance": 3,
+    "CPG": 2,
+    "Telecom": 2,
     "Hospitality": 2,
-    "Finance": 1,
-    "CPG": 1,
+    "Energy": 1,
     "Education": 1
   },
   "events": [
@@ -42,52 +44,6 @@
       "tags": [
         "layoff",
         "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "0519e564ebc3b0ef",
-      "ts": "2026-12-10T06:05:23Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMFhfNlpDanlJVVFiX2FlOWotdUFRNUdVQmk3eWlGbWRzeDNLNlBKSUdtNkphMHEtUk1nTkN2RWxRbVVtWjJaMWJfV0ZFS2dNVVRCVjlTUGkycUNvdWtTUTlYS3BqV3JtQk5DYTE2TU1sdF95WEEzd0FmUVNvT2ZDeFpfcC1Ld9IBhgFBVV95cUxNdjRJZjg0RkpZbzlGTHdPWEF6WHFVOU1pRUk4dE1rcXdIWHlGcGlacnRyWEctc2U4UTNqMUdUQ3ZIbldrYmdyeHFHQzFTMmFsWHluNUFVV1FJRUlsZTBIaU5qTDVoMUFUcEQ0TFppZE5lM25DTzMwc05YU0s0LVh6cmVLYm1GUQ?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Volkswagen",
-        "ticker": null,
-        "industry": null,
-        "sector": "Manufacturing",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 100000.0,
-      "unit": "people",
-      "raw_text": "Volkswagen to cut 100,000 jobs by end of decade",
-      "tags": [
-        "layoff",
-        "manufacturing"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "a9104df8ebe8cfdb",
-      "ts": "2026-12-10T05:26:17Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdVREYTVUT0s4VVppY2d4TmppRlVKalNHV3ludlRtYXRYVUV6UVJ3SHNXb2NZWlBqVE0yWXBWazlHT2ZxdG5jaW04UEdoRXhYWmd4TUZ0MWMtUDlzSHBPVml2N3piYWs2NDczN3JvRWNBaFJVS0haZDktZnFGNC1xUmtSblNnQQ?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Spotify",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 400.0,
-      "unit": "people",
-      "raw_text": "Spotify cuts 400 jobs, considers further layoffs in 2027",
-      "tags": [
-        "layoff",
-        "media"
       ],
       "extras": {}
     },
@@ -277,27 +233,33 @@
       "extras": {}
     },
     {
-      "id": "a87a740175ce6a2f",
-      "ts": "2026-12-04T18:45:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQM1dCbmVPaXRMZEJxNF90Qkt2NFpoY0lNaWlibVB0VXEtU3JqeUYxRTBJeUZjQXNERUxtX08zSHAxTjNUN2tkZ05Qc1I5NWY5MnFBM3VDanVSMjBKYldiTWZUa0FOSDR6RU9sRkdUVWhIMTVFbDJvUXRodWtfYllCVDFxVTVGR3lJTlFxVG40cnNfZG8yVnRHb3EyMUlNdHd6OXNaT01PNXJocDFPcUtEWkNUMk1URjZzM0dxVGVIT09hcEtsMWVoR2dWWDg0M2JMS05DM2RhNHpNeGN6cGJiai1wZDljSDlkRV8yUFN3S0dnUQ?oc=5",
+      "id": "03da2e7efb61087a",
+      "ts": "2026-12-08T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
       "type": "layoff",
       "company": {
-        "name": "Flock Safety",
+        "name": "Summit BHC Egypt, LLC-Great Oaks Recovery Center",
         "ticker": null,
         "industry": null,
         "sector": "Other",
-        "hq_region": null,
+        "hq_region": "TX",
         "size_band": "unknown"
       },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Flock Safety announces hundreds of layoffs amid 'most challenging' year",
+      "magnitude": 53.0,
+      "unit": "people",
+      "raw_text": "Summit BHC Egypt, LLC-Great Oaks Recovery Center filed a WARN notice for 53 jobs in Egypt, TX.",
       "tags": [
         "layoff",
+        "warn",
+        "tx",
         "other"
       ],
-      "extras": {}
+      "extras": {
+        "state": "TX",
+        "city": "Egypt",
+        "warn": true
+      }
     },
     {
       "id": "21497e83162b4678",
@@ -316,6 +278,58 @@
       "magnitude": null,
       "unit": null,
       "raw_text": "Business Insider to cut nearly half of staff in Singapore in global layoffs",
+      "tags": [
+        "layoff",
+        "other"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "50be2d9d6a331a40",
+      "ts": "2026-12-04T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "ExpressPoint Technology Services, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 27.0,
+      "unit": "people",
+      "raw_text": "ExpressPoint Technology Services, Inc. filed a WARN notice for 27 jobs in El Paso, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "technology"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "El Paso",
+        "warn": true
+      }
+    },
+    {
+      "id": "5c5498b8599cfed9",
+      "ts": "2026-12-03T17:26:15Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUGpET01qMHdacFFtd25kY0IySXl5OUlQc2N0SG5RX1puRnRFZlBmTDlpbmt4THM4SGxnNjN2S0NwdWJOM2dMWC1JTi1TT2Y2dWZra1AzVHpGd0tfem9idFIzNUlGaFRCYkhybUIxRndRQTgwUVRHbDB1QUwtS0pKcTJVY2hXZjRYMFVmRWF3?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Business Insider",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Business Insider to cut a quarter of its workforce",
       "tags": [
         "layoff",
         "other"
@@ -362,29 +376,6 @@
       "magnitude": null,
       "unit": null,
       "raw_text": "Companies announced more job cuts in November, but layoffs are still down from a year ago",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "d38c2b648f08c625",
-      "ts": "2026-12-03T06:48:06Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUzE0ZTRFZFdza2hNdjF5eDBwckxmaXF5MERVMW5kVGFRcTVXZmI2SkxqTXA4bDgwV1RMM1V4eVROeTRzN3drbTloMFo4SVl6aU5JU1RlSjAxbjZjRURiSkd1bXh2ZjY5cHE4VEpsMFlmYUQ3cG1hMTlFZ0FfMWp3b1ZJRm9Fd2hON3I4N2xUSGhSNnVqZVpXLTBHQkM0RDMzUHRTclNCdXJMcXpybktDNUxJN1ZpQks5UVRETk5OSjdFdENkaE90TndRZ1I?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Business Insider",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Business Insider to cut 25% of workforce; TechCrunch hit by fresh layoffs",
       "tags": [
         "layoff",
         "other"
@@ -439,25 +430,26 @@
       "extras": {}
     },
     {
-      "id": "6bcae4dc781354d7",
-      "ts": "2026-12-02T08:00:00Z",
+      "id": "8761b109c86d0f09",
+      "ts": "2026-12-02T16:24:27Z",
       "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZloteEI3b0xrdXpFaHF5TXphYlVDS2tiNEVRVWNFRjRaV19SaVRSd3dZOXQtSGtKcUV4emlmWjkwUUtnRnp0andBdDdGX1JYaGVKOFc0RlUtdVF2M3ROMncxd3R3S0dvWEI2V3ZiX3c3cmZmdmtZd1p3eWZPVzNDODZVRTEyLWJiczFIVzVNU05ocXRRQmtNVjdJWmpIbVYtcmVzUHRETVk4QWttd3hDbnZqRktsM1p6NDZDVnI1RDNuN29sdHhhSWhudDlPU0xrRUhwYldGVUNDeGFvQlHSAeMBQVVfeXFMTXRySmlPR0NjdWRwYmg2LXp5RV9VdElUOEVLWjhPUU9DeFJicFFHMVJCckxzMDBNYjJnakpuWXRkaXNvcU16RHgxT181R3ZtSXZoOGYzM2xHQzFXeUs5dGd1aUd0SldpcE1na2daYzE5cGRmMjZ2enJWY0hLOHdkZzl0bW5JUk5NWUlGbmcxUk9ZQXlTU2FFdEp4R0Fka0FsMDBjNjVtVThDeXZuZ3RNMkxCeGZ6S2xIY2hoa2xlcjJUTzh4TS1GU05wc295SEE1NzJBMnZReC15X3lkcmU0bWtmcUU?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdkFsbERlck5DRFZ6Mjh5SzBhYVc5Uk5CNTRlcGtUdmFNSUNKSkZaUFV4TXdXNlRxRnVlQUFCOWQ4Z3I3UGpKbmRHYjB4T3R3SVBndUI2NWJVTUhxXzJBdjJmd1lXNlpzaXh1RVJ1S1ZUYWIycHo5MVBrQm9EM3pEb3FReDlOYWRYR21ORWZoVWtOaEctaU5sbkdtWW1aeTFmclVQdDEybTRjZHN6SGREdA?oc=5",
       "type": "layoff",
       "company": {
         "name": "Amazon",
         "ticker": null,
         "industry": null,
         "sector": "Retail",
-        "hq_region": null,
+        "hq_region": "NV",
         "size_band": "unknown"
       },
-      "magnitude": 1000.0,
-      "unit": "people",
-      "raw_text": "Amazon cuts nearly 1,000 jobs, employees say repeated layoffs are hurting morale",
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Amazon announces fresh layoffs as company hosts major Las Vegas event",
       "tags": [
         "layoff",
-        "retail"
+        "retail",
+        "NV"
       ],
       "extras": {}
     },
@@ -531,29 +523,6 @@
       "extras": {}
     },
     {
-      "id": "09d2a05e69f46c56",
-      "ts": "2026-11-28T08:00:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeXlXbHhtQzQxRWRhZWlJelR4ekhheXFrcUJ2aHl2OGlzdmNKdjBDREV4ZEQ1QlF2djhBZC1fOWtxR1UtR2lpSUZvblVMWTV0QU9HMm5DMS1PMXlMMk1sVmhKVlBiR3cxeUdVNWJnTzNKcFMwQlhwZVBmdTZNaXRGRGY5TGowT3BFWlEzZzc2T0VBejBWMm9PS25KYWhCSTU4TEk1X1VFeEtsWlZjUFV6RHp5YWZvcG5ORzJmRVB4bGhFLUNvSmZ5N2RiX1NueW8xWFNCSHdrWUEwa18tRFZ4N2V30gHnAUFVX3lxTE9ObUZ5QmVHUGt0VV9WbkN4Z0pnNVhlQXBxQ19yRlpGUGVkT20weVp4QWExd0g3QWtTT21hRjRVQ1A4c29RdWtCVHdjMDA2cmNac3RlRXFsZGZTUllNdExueXYycjBxbGN6TGZjTGk3anpGemJ5UVo5MXlNM0NlOUZzcmNZck5PUzJmN0I0eWRpbVNLRTEtWmxlZXc5M3ItN3hPOVNoVS1zM29DRjBQUWRhWEY4TkttaG9xdTNEWkYzZDYwbFJoVGNmNnRXWmZYLVFEQnFDdmhIVXJtU2hGREJzRy1mX0xlcw?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Swiggy's Instamart",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 340.0,
-      "unit": "people",
-      "raw_text": "Swiggy's Instamart to cut 340 jobs as AI adoption reshapes operations",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
       "id": "6b51b2564037f275",
       "ts": "2026-11-26T08:00:00Z",
       "source": "news_layoffs",
@@ -600,29 +569,6 @@
       "extras": {}
     },
     {
-      "id": "f2ba9cf1054cd6d0",
-      "ts": "2026-11-24T08:00:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zQ3JOblFRdnduX19DQWxiQXJ2QmQtMlZVTkQ0R1JLbnFTSS1pQ3pqT0dDWVVTRWw4RW5ZSjBMZVdXOEhINFlJQTBzSzhMSmxtanoyNG9lMFIwX3luVlJJ?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Gopuff",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 3.0,
-      "unit": "people",
-      "raw_text": "Gopuff Cuts an Undisclosed Number of Jobs in Company-Wide Layoffs",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
       "id": "d9af271b277cb0db",
       "ts": "2026-11-24T08:00:00Z",
       "source": "news_layoffs",
@@ -642,6 +588,29 @@
       "tags": [
         "layoff",
         "technology"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "f2ba9cf1054cd6d0",
+      "ts": "2026-11-24T08:00:00Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zQ3JOblFRdnduX19DQWxiQXJ2QmQtMlZVTkQ0R1JLbnFTSS1pQ3pqT0dDWVVTRWw4RW5ZSjBMZVdXOEhINFlJQTBzSzhMSmxtanoyNG9lMFIwX3luVlJJ?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Gopuff",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 3.0,
+      "unit": "people",
+      "raw_text": "Gopuff Cuts an Undisclosed Number of Jobs in Company-Wide Layoffs",
+      "tags": [
+        "layoff",
+        "other"
       ],
       "extras": {}
     },
@@ -692,6 +661,93 @@
       "extras": {}
     },
     {
+      "id": "d4fe5c06c401c55a",
+      "ts": "2026-11-23T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "CPC Special Logistics West, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Logistics",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 153.0,
+      "unit": "people",
+      "raw_text": "CPC Special Logistics West, LLC filed a WARN notice for 153 jobs in Waxahachie, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "logistics"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Waxahachie",
+        "warn": true
+      }
+    },
+    {
+      "id": "3fbe63b91d7e7e84",
+      "ts": "2026-11-23T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "CPC Special Logistics South, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Logistics",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 17.0,
+      "unit": "people",
+      "raw_text": "CPC Special Logistics South, LLC filed a WARN notice for 17 jobs in Waxahachie, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "logistics"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Waxahachie",
+        "warn": true
+      }
+    },
+    {
+      "id": "add4754d8be10496",
+      "ts": "2026-11-23T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Interface Security Systems",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 49.0,
+      "unit": "people",
+      "raw_text": "Interface Security Systems filed a WARN notice for 49 jobs in Plano, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "technology"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Plano",
+        "warn": true
+      }
+    },
+    {
       "id": "b32e87ec453731e7",
       "ts": "2026-11-22T08:00:00Z",
       "source": "news_layoffs",
@@ -736,6 +792,1427 @@
         "other"
       ],
       "extras": {}
+    },
+    {
+      "id": "ba136862d6889910",
+      "ts": "2026-11-19T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "KVP Energy Services",
+        "ticker": null,
+        "industry": null,
+        "sector": "Energy",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 47.0,
+      "unit": "people",
+      "raw_text": "KVP Energy Services filed a WARN notice for 47 jobs in Andrews, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "energy"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Andrews",
+        "warn": true
+      }
+    },
+    {
+      "id": "659f6da77e1bfe78",
+      "ts": "2026-11-17T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "M&M Manufacturing, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Manufacturing",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 110.0,
+      "unit": "people",
+      "raw_text": "M&M Manufacturing, Inc. filed a WARN notice for 110 jobs in Garland, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "manufacturing"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Garland",
+        "warn": true
+      }
+    },
+    {
+      "id": "9565e3be80f60e82",
+      "ts": "2026-11-17T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Penske Logistics LLC (Laredo)",
+        "ticker": null,
+        "industry": null,
+        "sector": "Logistics",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 89.0,
+      "unit": "people",
+      "raw_text": "Penske Logistics LLC (Laredo) filed a WARN notice for 89 jobs in Laredo, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "logistics"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Laredo",
+        "warn": true
+      }
+    },
+    {
+      "id": "b422c1935a4a458c",
+      "ts": "2026-11-17T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Penske Logistics LLC (El Paso)",
+        "ticker": null,
+        "industry": null,
+        "sector": "Logistics",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 110.0,
+      "unit": "people",
+      "raw_text": "Penske Logistics LLC (El Paso) filed a WARN notice for 110 jobs in El Paso, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "logistics"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "El Paso",
+        "warn": true
+      }
+    },
+    {
+      "id": "30a633330efcb620",
+      "ts": "2026-11-17T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Catholic Charities of the Archdiocese of Galveston-Houston (Houston)",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 380.0,
+      "unit": "people",
+      "raw_text": "Catholic Charities of the Archdiocese of Galveston-Houston (Houston) filed a WARN notice for 380 jobs in Houston, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Houston",
+        "warn": true
+      }
+    },
+    {
+      "id": "590e22e686d9e4f7",
+      "ts": "2026-11-03T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Family Endeavors, Inc. (\u201cEndeavors\u201d)",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 153.0,
+      "unit": "people",
+      "raw_text": "Family Endeavors, Inc. (\u201cEndeavors\u201d) filed a WARN notice for 153 jobs in San Antonio, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "San Antonio",
+        "warn": true
+      }
+    },
+    {
+      "id": "3c567fb7b3417a75",
+      "ts": "2026-11-03T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "MV Transportation, Inc (Corpus Christi)",
+        "ticker": null,
+        "industry": null,
+        "sector": "Logistics",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 96.0,
+      "unit": "people",
+      "raw_text": "MV Transportation, Inc (Corpus Christi) filed a WARN notice for 96 jobs in Corpus Christi, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "logistics"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Corpus Christi",
+        "warn": true
+      }
+    },
+    {
+      "id": "0f86af3cd85cb870",
+      "ts": "2026-11-03T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "ECAM Technologies Corp",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 89.0,
+      "unit": "people",
+      "raw_text": "ECAM Technologies Corp filed a WARN notice for 89 jobs in San Antonio, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "technology"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "San Antonio",
+        "warn": true
+      }
+    },
+    {
+      "id": "5c9795c3cc615d2b",
+      "ts": "2026-10-27T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Herzog Contracting Corp",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 15.0,
+      "unit": "people",
+      "raw_text": "Herzog Contracting Corp filed a WARN notice for 15 jobs in Austin, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Austin",
+        "warn": true
+      }
+    },
+    {
+      "id": "35d601c51f2d0260",
+      "ts": "2026-10-27T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Herzog Technologies, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 10.0,
+      "unit": "people",
+      "raw_text": "Herzog Technologies, Inc. filed a WARN notice for 10 jobs in Austin, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "technology"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Austin",
+        "warn": true
+      }
+    },
+    {
+      "id": "e8dec12f8f42fdd1",
+      "ts": "2026-10-27T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Herzog Transit Services , Inc",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 84.0,
+      "unit": "people",
+      "raw_text": "Herzog Transit Services , Inc filed a WARN notice for 84 jobs in Austin, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Austin",
+        "warn": true
+      }
+    },
+    {
+      "id": "84561985c22933a7",
+      "ts": "2026-10-07T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Provider Partner Care Management L.P",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 79.0,
+      "unit": "people",
+      "raw_text": "Provider Partner Care Management L.P filed a WARN notice for 79 jobs in Fort Worth, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Fort Worth",
+        "warn": true
+      }
+    },
+    {
+      "id": "bce39a47d72fc6a4",
+      "ts": "2026-10-06T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Cayuga Home for Children",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 18.0,
+      "unit": "people",
+      "raw_text": "Cayuga Home for Children filed a WARN notice for 18 jobs in Arlington, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Arlington",
+        "warn": true
+      }
+    },
+    {
+      "id": "68db18dde7b7bc2a",
+      "ts": "2026-10-02T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Grunt Style, LLC (San Antonio)",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 19.0,
+      "unit": "people",
+      "raw_text": "Grunt Style, LLC (San Antonio) filed a WARN notice for 19 jobs in San Antonio, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "San Antonio",
+        "warn": true
+      }
+    },
+    {
+      "id": "9b7ef6d473ecb4aa",
+      "ts": "2026-10-02T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Grunt Style, LLC (El Paso)",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 9.0,
+      "unit": "people",
+      "raw_text": "Grunt Style, LLC (El Paso) filed a WARN notice for 9 jobs in El Paso, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "El Paso",
+        "warn": true
+      }
+    },
+    {
+      "id": "dcda68f8e3599cdc",
+      "ts": "2026-09-30T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Charter Next Generation",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 56.0,
+      "unit": "people",
+      "raw_text": "Charter Next Generation filed a WARN notice for 56 jobs in Grand Prairie, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Grand Prairie",
+        "warn": true
+      }
+    },
+    {
+      "id": "06edbe542ff39577",
+      "ts": "2026-09-28T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Hello Bello Consumer Wellness",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 67.0,
+      "unit": "people",
+      "raw_text": "Hello Bello Consumer Wellness filed a WARN notice for 67 jobs in Waco, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Waco",
+        "warn": true
+      }
+    },
+    {
+      "id": "ef42f5f1e778909c",
+      "ts": "2026-09-25T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Arl-La-Tex Financia Services",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 81.0,
+      "unit": "people",
+      "raw_text": "Arl-La-Tex Financia Services filed a WARN notice for 81 jobs in Plano, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Plano",
+        "warn": true
+      }
+    },
+    {
+      "id": "169a265d21beadd1",
+      "ts": "2026-09-15T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Truist Bank",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 205.0,
+      "unit": "people",
+      "raw_text": "Truist Bank filed a WARN notice for 205 jobs in Arlington, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "finance"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Arlington",
+        "warn": true
+      }
+    },
+    {
+      "id": "bcef284d07552c68",
+      "ts": "2026-09-11T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "4XH Logistics LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Logistics",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 230.0,
+      "unit": "people",
+      "raw_text": "4XH Logistics LLC filed a WARN notice for 230 jobs in San Antonio, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "logistics"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "San Antonio",
+        "warn": true
+      }
+    },
+    {
+      "id": "ee858229a03a7e79",
+      "ts": "2026-09-11T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "New Tech Global Staffing",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 121.0,
+      "unit": "people",
+      "raw_text": "New Tech Global Staffing filed a WARN notice for 121 jobs in Houston, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Houston",
+        "warn": true
+      }
+    },
+    {
+      "id": "455fe5b21477bf8a",
+      "ts": "2026-09-08T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Conifer's Health Solutions",
+        "ticker": null,
+        "industry": null,
+        "sector": "Healthcare",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 1037.0,
+      "unit": "people",
+      "raw_text": "Conifer's Health Solutions filed a WARN notice for 1,037 jobs in Dallas, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "healthcare"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Dallas",
+        "warn": true
+      }
+    },
+    {
+      "id": "90a56402fc962d5f",
+      "ts": "2026-09-08T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Eagles Delivery LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 115.0,
+      "unit": "people",
+      "raw_text": "Eagles Delivery LLC filed a WARN notice for 115 jobs in Roanoke, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Roanoke",
+        "warn": true
+      }
+    },
+    {
+      "id": "fd3586a18dc136b7",
+      "ts": "2026-09-08T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Texas Family Initiative LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 307.0,
+      "unit": "people",
+      "raw_text": "Texas Family Initiative LLC filed a WARN notice for 307 jobs in Dallas, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Dallas",
+        "warn": true
+      }
+    },
+    {
+      "id": "d96af6eeb6732dc3",
+      "ts": "2026-09-04T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Keystone Tower Systems",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 79.0,
+      "unit": "people",
+      "raw_text": "Keystone Tower Systems filed a WARN notice for 79 jobs in Pampa, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "technology"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Pampa",
+        "warn": true
+      }
+    },
+    {
+      "id": "5ef8a57a453ad55e",
+      "ts": "2026-09-01T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Louisiana-Pacific",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 150.0,
+      "unit": "people",
+      "raw_text": "Louisiana-Pacific filed a WARN notice for 150 jobs in Jasper, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Jasper",
+        "warn": true
+      }
+    },
+    {
+      "id": "f563a8e1ed488dc8",
+      "ts": "2026-08-28T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "MCD Innovations (2026)",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 54.0,
+      "unit": "people",
+      "raw_text": "MCD Innovations (2026) filed a WARN notice for 54 jobs in McKinney, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "McKinney",
+        "warn": true
+      }
+    },
+    {
+      "id": "dbb7c09557697fd1",
+      "ts": "2026-08-27T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "CTI Foods Bean, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "CPG",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 66.0,
+      "unit": "people",
+      "raw_text": "CTI Foods Bean, LLC filed a WARN notice for 66 jobs in Saginaw, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "cpg"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Saginaw",
+        "warn": true
+      }
+    },
+    {
+      "id": "5d47aa4e43b20255",
+      "ts": "2026-08-25T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Birchstone Management,LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 55.0,
+      "unit": "people",
+      "raw_text": "Birchstone Management,LLC filed a WARN notice for 55 jobs in Dallas, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Dallas",
+        "warn": true
+      }
+    },
+    {
+      "id": "08c770b4fb4156d7",
+      "ts": "2026-08-11T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Postal Center International, Inc",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 164.0,
+      "unit": "people",
+      "raw_text": "Postal Center International, Inc filed a WARN notice for 164 jobs in San Antonio, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "San Antonio",
+        "warn": true
+      }
+    },
+    {
+      "id": "c23319a5d13ca840",
+      "ts": "2026-08-11T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Dylan Logistics LLC (Lewisville)",
+        "ticker": null,
+        "industry": null,
+        "sector": "Logistics",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 97.0,
+      "unit": "people",
+      "raw_text": "Dylan Logistics LLC (Lewisville) filed a WARN notice for 97 jobs in Lewisville, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "logistics"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Lewisville",
+        "warn": true
+      }
+    },
+    {
+      "id": "c31d52da84cc0fda",
+      "ts": "2026-08-11T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Dylan Logistics LLC (Fort Worth)",
+        "ticker": null,
+        "industry": null,
+        "sector": "Logistics",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 70.0,
+      "unit": "people",
+      "raw_text": "Dylan Logistics LLC (Fort Worth) filed a WARN notice for 70 jobs in Fort Worth, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "logistics"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Fort Worth",
+        "warn": true
+      }
+    },
+    {
+      "id": "69eee5423c1e3858",
+      "ts": "2026-08-07T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "T-Mobile USA, Inc. (Texas Irving Office)",
+        "ticker": null,
+        "industry": null,
+        "sector": "Telecom",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 113.0,
+      "unit": "people",
+      "raw_text": "T-Mobile USA, Inc. (Texas Irving Office) filed a WARN notice for 113 jobs in Irving, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "telecom"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Irving",
+        "warn": true
+      }
+    },
+    {
+      "id": "5ddcfac87632aae6",
+      "ts": "2026-08-05T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Revol Greens Tx, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 115.0,
+      "unit": "people",
+      "raw_text": "Revol Greens Tx, LLC filed a WARN notice for 115 jobs in Temple, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Temple",
+        "warn": true
+      }
+    },
+    {
+      "id": "f84f4f9251454308",
+      "ts": "2026-08-04T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Essendant",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 136.0,
+      "unit": "people",
+      "raw_text": "Essendant filed a WARN notice for 136 jobs in Irving, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Irving",
+        "warn": true
+      }
+    },
+    {
+      "id": "6b619bb824a307df",
+      "ts": "2026-08-03T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "80 Acres Farms",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 166.0,
+      "unit": "people",
+      "raw_text": "80 Acres Farms filed a WARN notice for 166 jobs in San Antonio, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "San Antonio",
+        "warn": true
+      }
+    },
+    {
+      "id": "413243b70194cac9",
+      "ts": "2026-07-31T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "A Metropolis Company (Express Parking)",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 90.0,
+      "unit": "people",
+      "raw_text": "A Metropolis Company (Express Parking) filed a WARN notice for 90 jobs in Dallas, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Dallas",
+        "warn": true
+      }
+    },
+    {
+      "id": "892eafd805e83be5",
+      "ts": "2026-07-31T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "A Metropolis Company (Terminal Link)",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 87.0,
+      "unit": "people",
+      "raw_text": "A Metropolis Company (Terminal Link) filed a WARN notice for 87 jobs in Dallas, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Dallas",
+        "warn": true
+      }
+    },
+    {
+      "id": "5d39c304565abdb7",
+      "ts": "2026-07-31T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "A Metropolis Company (Rental Car)",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 130.0,
+      "unit": "people",
+      "raw_text": "A Metropolis Company (Rental Car) filed a WARN notice for 130 jobs in Dallas, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Dallas",
+        "warn": true
+      }
+    },
+    {
+      "id": "fecd3674996971af",
+      "ts": "2026-07-31T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "A Metropolis Company (Main Building)",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 6.0,
+      "unit": "people",
+      "raw_text": "A Metropolis Company (Main Building) filed a WARN notice for 6 jobs in Dallas, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Dallas",
+        "warn": true
+      }
+    },
+    {
+      "id": "ee1d07c6577e6481",
+      "ts": "2026-07-31T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "BioTouch Company",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 59.0,
+      "unit": "people",
+      "raw_text": "BioTouch Company filed a WARN notice for 59 jobs in Dallas, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Dallas",
+        "warn": true
+      }
+    },
+    {
+      "id": "5f27affe128956ed",
+      "ts": "2026-07-22T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Temco Logistics",
+        "ticker": null,
+        "industry": null,
+        "sector": "Logistics",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 71.0,
+      "unit": "people",
+      "raw_text": "Temco Logistics filed a WARN notice for 71 jobs in Dallas, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "logistics"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Dallas",
+        "warn": true
+      }
+    },
+    {
+      "id": "5be78c92a13c1d64",
+      "ts": "2026-07-21T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Showcase Window and Door",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 61.0,
+      "unit": "people",
+      "raw_text": "Showcase Window and Door filed a WARN notice for 61 jobs in Missouri City, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Missouri City",
+        "warn": true
+      }
+    },
+    {
+      "id": "427349485d3f9c74",
+      "ts": "2026-07-16T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "International Paper- (Carrollton)",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 58.0,
+      "unit": "people",
+      "raw_text": "International Paper- (Carrollton) filed a WARN notice for 58 jobs in Carrollton, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Carrollton",
+        "warn": true
+      }
+    },
+    {
+      "id": "15770b01ba0e7b91",
+      "ts": "2026-07-10T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Fifth Third Bank",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 115.0,
+      "unit": "people",
+      "raw_text": "Fifth Third Bank filed a WARN notice for 115 jobs in Frisco, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "finance"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Frisco",
+        "warn": true
+      }
+    },
+    {
+      "id": "b918c0f4071bf88a",
+      "ts": "2026-07-08T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Charter Communications,LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Telecom",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 112.0,
+      "unit": "people",
+      "raw_text": "Charter Communications,LLC filed a WARN notice for 112 jobs in Austin, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "telecom"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Austin",
+        "warn": true
+      }
+    },
+    {
+      "id": "bcd46966d6842d52",
+      "ts": "2026-07-06T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "ZeniMax MEDIA INC. (Austin) Bethesda Game Studios",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 22.0,
+      "unit": "people",
+      "raw_text": "ZeniMax MEDIA INC. (Austin) Bethesda Game Studios filed a WARN notice for 22 jobs in Austin, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "media"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Austin",
+        "warn": true
+      }
+    },
+    {
+      "id": "8d2d24c3ff2c4280",
+      "ts": "2026-07-06T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "ZeniMax MEDIA INC. (Richardson, Texas)",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 136.0,
+      "unit": "people",
+      "raw_text": "ZeniMax MEDIA INC. (Richardson, Texas) filed a WARN notice for 136 jobs in Richardson, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "media"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Richardson",
+        "warn": true
+      }
+    },
+    {
+      "id": "a93e72406c67c252",
+      "ts": "2026-07-01T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Baker Hughes Company",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 174.0,
+      "unit": "people",
+      "raw_text": "Baker Hughes Company filed a WARN notice for 174 jobs in Houston, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Houston",
+        "warn": true
+      }
     },
     {
       "id": "20a17f372e1e0bea",
@@ -796,31 +2273,31 @@
       }
     },
     {
-      "id": "76ecc8494a648a5f",
+      "id": "c734acc6a515ffe9",
       "ts": "2026-06-12T00:00:00Z",
       "source": "state_warn",
       "source_url": "https://data.texas.gov/d/8w53-c4f6",
       "type": "layoff",
       "company": {
-        "name": "Fortrex (John Soules Foods, Inc.)",
+        "name": "SAKS GLOBAL (Neiman Marcus)",
         "ticker": null,
         "industry": null,
-        "sector": "CPG",
+        "sector": "Retail",
         "hq_region": "TX",
         "size_band": "unknown"
       },
-      "magnitude": 85.0,
+      "magnitude": 67.0,
       "unit": "people",
-      "raw_text": "Fortrex (John Soules Foods, Inc.) filed a WARN notice for 85 jobs in Tyler, TX.",
+      "raw_text": "SAKS GLOBAL (Neiman Marcus) filed a WARN notice for 67 jobs in Dallas, TX.",
       "tags": [
         "layoff",
         "warn",
         "tx",
-        "cpg"
+        "retail"
       ],
       "extras": {
         "state": "TX",
-        "city": "Tyler",
+        "city": "Dallas",
         "warn": true
       }
     },
@@ -854,31 +2331,31 @@
       }
     },
     {
-      "id": "c734acc6a515ffe9",
+      "id": "76ecc8494a648a5f",
       "ts": "2026-06-12T00:00:00Z",
       "source": "state_warn",
       "source_url": "https://data.texas.gov/d/8w53-c4f6",
       "type": "layoff",
       "company": {
-        "name": "SAKS GLOBAL (Neiman Marcus)",
+        "name": "Fortrex (John Soules Foods, Inc.)",
         "ticker": null,
         "industry": null,
-        "sector": "Retail",
+        "sector": "CPG",
         "hq_region": "TX",
         "size_band": "unknown"
       },
-      "magnitude": 67.0,
+      "magnitude": 85.0,
       "unit": "people",
-      "raw_text": "SAKS GLOBAL (Neiman Marcus) filed a WARN notice for 67 jobs in Dallas, TX.",
+      "raw_text": "Fortrex (John Soules Foods, Inc.) filed a WARN notice for 85 jobs in Tyler, TX.",
       "tags": [
         "layoff",
         "warn",
         "tx",
-        "retail"
+        "cpg"
       ],
       "extras": {
         "state": "TX",
-        "city": "Dallas",
+        "city": "Tyler",
         "warn": true
       }
     },
@@ -912,35 +2389,6 @@
       }
     },
     {
-      "id": "b6ea984414388112",
-      "ts": "2026-06-08T00:00:00Z",
-      "source": "state_warn",
-      "source_url": "https://data.texas.gov/d/8w53-c4f6",
-      "type": "layoff",
-      "company": {
-        "name": "Alan Ritchey Incorporated",
-        "ticker": null,
-        "industry": null,
-        "sector": "Logistics",
-        "hq_region": "TX",
-        "size_band": "unknown"
-      },
-      "magnitude": 232.0,
-      "unit": "people",
-      "raw_text": "Alan Ritchey Incorporated filed a WARN notice for 232 jobs in Irving, TX.",
-      "tags": [
-        "layoff",
-        "warn",
-        "tx",
-        "logistics"
-      ],
-      "extras": {
-        "state": "TX",
-        "city": "Irving",
-        "warn": true
-      }
-    },
-    {
       "id": "1fc5df7d591417dd",
       "ts": "2026-06-08T00:00:00Z",
       "source": "state_warn",
@@ -966,6 +2414,35 @@
       "extras": {
         "state": "TX",
         "city": "El Paso",
+        "warn": true
+      }
+    },
+    {
+      "id": "b6ea984414388112",
+      "ts": "2026-06-08T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Alan Ritchey Incorporated",
+        "ticker": null,
+        "industry": null,
+        "sector": "Logistics",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 232.0,
+      "unit": "people",
+      "raw_text": "Alan Ritchey Incorporated filed a WARN notice for 232 jobs in Irving, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "logistics"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Irving",
         "warn": true
       }
     },
@@ -1086,35 +2563,6 @@
       }
     },
     {
-      "id": "e46b52ab3d5f8546",
-      "ts": "2026-05-02T00:00:00Z",
-      "source": "state_warn",
-      "source_url": "https://data.texas.gov/d/8w53-c4f6",
-      "type": "layoff",
-      "company": {
-        "name": "Spirit Airlines (DFW) May 2026",
-        "ticker": null,
-        "industry": null,
-        "sector": "Logistics",
-        "hq_region": "TX",
-        "size_band": "unknown"
-      },
-      "magnitude": 444.0,
-      "unit": "people",
-      "raw_text": "Spirit Airlines (DFW) May 2026 filed a WARN notice for 444 jobs in Dallas, TX.",
-      "tags": [
-        "layoff",
-        "warn",
-        "tx",
-        "logistics"
-      ],
-      "extras": {
-        "state": "TX",
-        "city": "Dallas",
-        "warn": true
-      }
-    },
-    {
       "id": "ae62e924fd8772e8",
       "ts": "2026-05-02T00:00:00Z",
       "source": "state_warn",
@@ -1140,6 +2588,35 @@
       "extras": {
         "state": "TX",
         "city": "Houston",
+        "warn": true
+      }
+    },
+    {
+      "id": "e46b52ab3d5f8546",
+      "ts": "2026-05-02T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Spirit Airlines (DFW) May 2026",
+        "ticker": null,
+        "industry": null,
+        "sector": "Logistics",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 444.0,
+      "unit": "people",
+      "raw_text": "Spirit Airlines (DFW) May 2026 filed a WARN notice for 444 jobs in Dallas, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "logistics"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Dallas",
         "warn": true
       }
     },
@@ -1202,35 +2679,6 @@
       }
     },
     {
-      "id": "b7dc98ceb1715a70",
-      "ts": "2026-04-27T00:00:00Z",
-      "source": "state_warn",
-      "source_url": "https://data.texas.gov/d/8w53-c4f6",
-      "type": "layoff",
-      "company": {
-        "name": "Laurel Ridge Treatment Center (Laurel Ridge)",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": "TX",
-        "size_band": "unknown"
-      },
-      "magnitude": 648.0,
-      "unit": "people",
-      "raw_text": "Laurel Ridge Treatment Center (Laurel Ridge) filed a WARN notice for 648 jobs in San Antonio, TX.",
-      "tags": [
-        "layoff",
-        "warn",
-        "tx",
-        "other"
-      ],
-      "extras": {
-        "state": "TX",
-        "city": "San Antonio",
-        "warn": true
-      }
-    },
-    {
       "id": "3a7ffa6e0c0107a2",
       "ts": "2026-04-27T00:00:00Z",
       "source": "state_warn",
@@ -1260,22 +2708,22 @@
       }
     },
     {
-      "id": "619138986c63194e",
-      "ts": "2026-04-23T00:00:00Z",
+      "id": "b7dc98ceb1715a70",
+      "ts": "2026-04-27T00:00:00Z",
       "source": "state_warn",
       "source_url": "https://data.texas.gov/d/8w53-c4f6",
       "type": "layoff",
       "company": {
-        "name": "National Safety Apparel, LLC",
+        "name": "Laurel Ridge Treatment Center (Laurel Ridge)",
         "ticker": null,
         "industry": null,
         "sector": "Other",
         "hq_region": "TX",
         "size_band": "unknown"
       },
-      "magnitude": 50.0,
+      "magnitude": 648.0,
       "unit": "people",
-      "raw_text": "National Safety Apparel, LLC filed a WARN notice for 50 jobs in San Antonio, TX.",
+      "raw_text": "Laurel Ridge Treatment Center (Laurel Ridge) filed a WARN notice for 648 jobs in San Antonio, TX.",
       "tags": [
         "layoff",
         "warn",
@@ -1285,122 +2733,6 @@
       "extras": {
         "state": "TX",
         "city": "San Antonio",
-        "warn": true
-      }
-    },
-    {
-      "id": "b037ed54ff54d215",
-      "ts": "2026-04-23T00:00:00Z",
-      "source": "state_warn",
-      "source_url": "https://data.texas.gov/d/8w53-c4f6",
-      "type": "layoff",
-      "company": {
-        "name": "Republic National Distributing Company, LLC (Reyes Holdings, L.L.C) San Antonio",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": "TX",
-        "size_band": "unknown"
-      },
-      "magnitude": 372.0,
-      "unit": "people",
-      "raw_text": "Republic National Distributing Company, LLC (Reyes Holdings, L.L.C) San Antonio filed a WARN notice for 372 jobs in Schertz, TX.",
-      "tags": [
-        "layoff",
-        "warn",
-        "tx",
-        "other"
-      ],
-      "extras": {
-        "state": "TX",
-        "city": "Schertz",
-        "warn": true
-      }
-    },
-    {
-      "id": "81ebab3cf2100751",
-      "ts": "2026-04-23T00:00:00Z",
-      "source": "state_warn",
-      "source_url": "https://data.texas.gov/d/8w53-c4f6",
-      "type": "layoff",
-      "company": {
-        "name": "Republic National Distributing Company, LLC (Reyes Holdings, L.L.C) Houston",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": "TX",
-        "size_band": "unknown"
-      },
-      "magnitude": 588.0,
-      "unit": "people",
-      "raw_text": "Republic National Distributing Company, LLC (Reyes Holdings, L.L.C) Houston filed a WARN notice for 588 jobs in Houston, TX.",
-      "tags": [
-        "layoff",
-        "warn",
-        "tx",
-        "other"
-      ],
-      "extras": {
-        "state": "TX",
-        "city": "Houston",
-        "warn": true
-      }
-    },
-    {
-      "id": "0ace5070068a499f",
-      "ts": "2026-04-23T00:00:00Z",
-      "source": "state_warn",
-      "source_url": "https://data.texas.gov/d/8w53-c4f6",
-      "type": "layoff",
-      "company": {
-        "name": "Republic National Distributing Company, LLC (Reyes Holdings, L.L.C) Grand Prairie",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": "TX",
-        "size_band": "unknown"
-      },
-      "magnitude": 689.0,
-      "unit": "people",
-      "raw_text": "Republic National Distributing Company, LLC (Reyes Holdings, L.L.C) Grand Prairie filed a WARN notice for 689 jobs in Grand Prairie, TX.",
-      "tags": [
-        "layoff",
-        "warn",
-        "tx",
-        "other"
-      ],
-      "extras": {
-        "state": "TX",
-        "city": "Grand Prairie",
-        "warn": true
-      }
-    },
-    {
-      "id": "e81ffbb07b6b6aff",
-      "ts": "2026-04-23T00:00:00Z",
-      "source": "state_warn",
-      "source_url": "https://data.texas.gov/d/8w53-c4f6",
-      "type": "layoff",
-      "company": {
-        "name": "Republic National Distributing Company, LLC (Reyes Holdings, L.L.C) Corpus Christie",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": "TX",
-        "size_band": "unknown"
-      },
-      "magnitude": 90.0,
-      "unit": "people",
-      "raw_text": "Republic National Distributing Company, LLC (Reyes Holdings, L.L.C) Corpus Christie filed a WARN notice for 90 jobs in Corpus Ch, TX.",
-      "tags": [
-        "layoff",
-        "warn",
-        "tx",
-        "other"
-      ],
-      "extras": {
-        "state": "TX",
-        "city": "Corpus Ch",
         "warn": true
       }
     },
@@ -1434,6 +2766,151 @@
       }
     },
     {
+      "id": "e81ffbb07b6b6aff",
+      "ts": "2026-04-23T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Republic National Distributing Company, LLC (Reyes Holdings, L.L.C) Corpus Christie",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 90.0,
+      "unit": "people",
+      "raw_text": "Republic National Distributing Company, LLC (Reyes Holdings, L.L.C) Corpus Christie filed a WARN notice for 90 jobs in Corpus Ch, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Corpus Ch",
+        "warn": true
+      }
+    },
+    {
+      "id": "0ace5070068a499f",
+      "ts": "2026-04-23T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Republic National Distributing Company, LLC (Reyes Holdings, L.L.C) Grand Prairie",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 689.0,
+      "unit": "people",
+      "raw_text": "Republic National Distributing Company, LLC (Reyes Holdings, L.L.C) Grand Prairie filed a WARN notice for 689 jobs in Grand Prairie, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Grand Prairie",
+        "warn": true
+      }
+    },
+    {
+      "id": "81ebab3cf2100751",
+      "ts": "2026-04-23T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Republic National Distributing Company, LLC (Reyes Holdings, L.L.C) Houston",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 588.0,
+      "unit": "people",
+      "raw_text": "Republic National Distributing Company, LLC (Reyes Holdings, L.L.C) Houston filed a WARN notice for 588 jobs in Houston, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Houston",
+        "warn": true
+      }
+    },
+    {
+      "id": "b037ed54ff54d215",
+      "ts": "2026-04-23T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Republic National Distributing Company, LLC (Reyes Holdings, L.L.C) San Antonio",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 372.0,
+      "unit": "people",
+      "raw_text": "Republic National Distributing Company, LLC (Reyes Holdings, L.L.C) San Antonio filed a WARN notice for 372 jobs in Schertz, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Schertz",
+        "warn": true
+      }
+    },
+    {
+      "id": "619138986c63194e",
+      "ts": "2026-04-23T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "National Safety Apparel, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 50.0,
+      "unit": "people",
+      "raw_text": "National Safety Apparel, LLC filed a WARN notice for 50 jobs in San Antonio, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "San Antonio",
+        "warn": true
+      }
+    },
+    {
       "id": "71d8655685a04599",
       "ts": "2026-04-21T00:00:00Z",
       "source": "state_warn",
@@ -1459,35 +2936,6 @@
       "extras": {
         "state": "TX",
         "city": "Houston",
-        "warn": true
-      }
-    },
-    {
-      "id": "aa27e7c13419f7c0",
-      "ts": "2026-04-15T00:00:00Z",
-      "source": "state_warn",
-      "source_url": "https://data.texas.gov/d/8w53-c4f6",
-      "type": "layoff",
-      "company": {
-        "name": "Saddle Creek Corporation",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": "TX",
-        "size_band": "unknown"
-      },
-      "magnitude": 168.0,
-      "unit": "people",
-      "raw_text": "Saddle Creek Corporation filed a WARN notice for 168 jobs in New Caney, TX.",
-      "tags": [
-        "layoff",
-        "warn",
-        "tx",
-        "other"
-      ],
-      "extras": {
-        "state": "TX",
-        "city": "New Caney",
         "warn": true
       }
     }
