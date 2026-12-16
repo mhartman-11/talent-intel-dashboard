@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T04:02:20.408261Z",
+  "generated_at": "2026-12-16T05:40:28.815462Z",
   "next_ingest_at": null,
-  "total_events": 4194,
-  "events_7d": 2236,
+  "total_events": 4190,
+  "events_7d": 2265,
   "sources": [
     {
       "source": "greenhouse",
@@ -10,9 +10,9 @@
       "url": "https://boards-api.greenhouse.io",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-16T04:02:20.506614Z",
-      "last_attempted": "2026-12-16T04:02:20.506614Z",
-      "record_count": 3674,
+      "last_ok": "2026-12-16T05:40:28.933052Z",
+      "last_attempted": "2026-12-16T05:40:28.933052Z",
+      "record_count": 3673,
       "ok": true,
       "errors": [
         "DoorDash (doordash): GET https://boards-api.greenhouse.io/v1/boards/doordash/jobs failed: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/doordash/jobs?content=true'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
@@ -32,8 +32,8 @@
       "url": "https://api.lever.co/v0/postings",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-16T04:02:49.971844Z",
-      "last_attempted": "2026-12-16T04:02:49.971844Z",
+      "last_ok": "2026-12-16T05:40:54.409415Z",
+      "last_attempted": "2026-12-16T05:40:54.409415Z",
       "record_count": 0,
       "ok": true,
       "errors": [
@@ -49,8 +49,8 @@
       "url": "https://api.ashbyhq.com/posting-api",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-16T04:03:03.492561Z",
-      "last_attempted": "2026-12-16T04:03:03.492561Z",
+      "last_ok": "2026-12-16T05:41:05.755328Z",
+      "last_attempted": "2026-12-16T05:41:05.755328Z",
       "record_count": 178,
       "ok": true,
       "errors": [
@@ -64,8 +64,8 @@
       "url": "https://techcrunch.com/tag/layoffs/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-16T04:03:07.511021Z",
-      "last_attempted": "2026-12-16T04:03:07.511021Z",
+      "last_ok": "2026-12-16T05:41:09.590308Z",
+      "last_attempted": "2026-12-16T05:41:09.590308Z",
       "record_count": 1,
       "ok": true,
       "errors": []
@@ -76,11 +76,13 @@
       "url": "https://news.google.com/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-16T04:03:07.834061Z",
-      "last_attempted": "2026-12-16T04:03:07.834061Z",
-      "record_count": 35,
+      "last_ok": "2026-12-16T05:41:09.972051Z",
+      "last_attempted": "2026-12-16T05:41:09.972051Z",
+      "record_count": 32,
       "ok": true,
-      "errors": []
+      "errors": [
+        "'retail layoffs': Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=retail+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+      ]
     },
     {
       "source": "state_warn",
@@ -88,8 +90,8 @@
       "url": "https://data.texas.gov/d/8w53-c4f6",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-16T04:03:10.768100Z",
-      "last_attempted": "2026-12-16T04:03:10.768100Z",
+      "last_ok": "2026-12-16T05:41:13.727570Z",
+      "last_attempted": "2026-12-16T05:41:13.727570Z",
       "record_count": 79,
       "ok": true,
       "errors": []
@@ -100,8 +102,8 @@
       "url": "https://techcrunch.com/category/venture/feed/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-16T04:03:12.506906Z",
-      "last_attempted": "2026-12-16T04:03:12.506906Z",
+      "last_ok": "2026-12-16T05:41:15.699884Z",
+      "last_attempted": "2026-12-16T05:41:15.699884Z",
       "record_count": 15,
       "ok": true,
       "errors": []
@@ -112,8 +114,8 @@
       "url": "https://efts.sec.gov/LATEST/search-index",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-16T04:03:13.580753Z",
-      "last_attempted": "2026-12-16T04:03:13.580753Z",
+      "last_ok": "2026-12-16T05:41:16.240707Z",
+      "last_attempted": "2026-12-16T05:41:16.240707Z",
       "record_count": 120,
       "ok": true,
       "errors": []
@@ -124,8 +126,8 @@
       "url": "https://www.bls.gov/oes/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-16T04:03:14.898570Z",
-      "last_attempted": "2026-12-16T04:03:14.898570Z",
+      "last_ok": "2026-12-16T05:41:17.204689Z",
+      "last_attempted": "2026-12-16T05:41:17.204689Z",
       "record_count": 24,
       "ok": true,
       "errors": []
@@ -136,8 +138,8 @@
       "url": "https://www.bls.gov/ces/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-16T04:03:15.333393Z",
-      "last_attempted": "2026-12-16T04:03:15.333393Z",
+      "last_ok": "2026-12-16T05:41:17.649191Z",
+      "last_attempted": "2026-12-16T05:41:17.649191Z",
       "record_count": 48,
       "ok": true,
       "errors": []
@@ -148,8 +150,8 @@
       "url": "https://www.bls.gov/developers/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-16T04:03:15.526181Z",
-      "last_attempted": "2026-12-16T04:03:15.526181Z",
+      "last_ok": "2026-12-16T05:41:17.875728Z",
+      "last_attempted": "2026-12-16T05:41:17.875728Z",
       "record_count": 30,
       "ok": true,
       "errors": []
@@ -157,41 +159,42 @@
   ],
   "recent_signals": [
     {
-      "id": "a2caab681f73741e",
-      "ts": "2026-12-15T21:52:38-05:00",
+      "id": "e8e2a9e248d5cd9c",
+      "ts": "2026-12-16T00:20:19-05:00",
       "source": "greenhouse",
-      "source_url": "https://stripe.com/jobs/search?gh_jid=8384777",
+      "source_url": "https://job-boards.greenhouse.io/mercury/jobs/6260700004",
       "type": "posting",
       "company": {
-        "name": "Stripe",
+        "name": "Mercury",
         "ticker": null,
         "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
+        "sector": "Finance",
+        "hq_region": "CA",
         "size_band": "unknown"
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Stripe | Technical Account Manager | Sydney",
+      "raw_text": "Mercury | Customer Support Manager | San Francisco, CA, New York, NY, Portland, OR, or Remote within United States",
       "tags": [
         "hiring",
         "greenhouse",
-        "technology",
-        "Customer Success"
+        "finance",
+        "CA",
+        "Support"
       ],
       "extras": {
-        "role": "Technical Account Manager",
-        "location": "Sydney",
-        "function": "Customer Success",
-        "soc": "13-1161",
+        "role": "Customer Support Manager",
+        "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within United States",
+        "function": "Support",
+        "soc": "43-4051",
         "seniority": "manager"
       }
     },
     {
-      "id": "6a6193b6038e60f4",
-      "ts": "2026-12-15T21:32:20-05:00",
+      "id": "8a8d3a355654455e",
+      "ts": "2026-12-16T00:16:24-05:00",
       "source": "greenhouse",
-      "source_url": "https://www.coinbase.com/careers/positions/8366842?gh_jid=8366842",
+      "source_url": "https://www.coinbase.com/careers/positions/8051513?gh_jid=8051513",
       "type": "posting",
       "company": {
         "name": "Coinbase",
@@ -203,181 +206,27 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Coinbase | Staff Software Engineer, AI Developer Productivity | Remote - USA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "finance",
-        "Software Engineering"
-      ],
-      "extras": {
-        "role": "Staff Software Engineer, AI Developer Productivity",
-        "location": "Remote - USA",
-        "function": "Software Engineering",
-        "soc": "15-1252",
-        "seniority": "staff",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "f6b70ee708c7c262",
-      "ts": "2026-12-15T21:32:16-05:00",
-      "source": "greenhouse",
-      "source_url": "https://www.coinbase.com/careers/positions/8179311?gh_jid=8179311",
-      "type": "posting",
-      "company": {
-        "name": "Coinbase",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Coinbase | Senior Network Engineer | Remote - USA",
+      "raw_text": "Coinbase | Senior Onchain Investigator | Remote - USA",
       "tags": [
         "hiring",
         "greenhouse",
         "finance"
       ],
       "extras": {
-        "role": "Senior Network Engineer",
+        "role": "Senior Onchain Investigator",
         "location": "Remote - USA",
         "seniority": "senior",
         "remote": "remote"
       }
     },
     {
-      "id": "dfb75fca206143a3",
-      "ts": "2026-12-15T21:32:09-05:00",
+      "id": "e61f83e38a6a6bdb",
+      "ts": "2026-12-16T00:15:30-05:00",
       "source": "greenhouse",
-      "source_url": "https://www.coinbase.com/careers/positions/8144776?gh_jid=8144776",
+      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8977490002",
       "type": "posting",
       "company": {
-        "name": "Coinbase",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Coinbase | Sr. Staff Technical Risk Architect, Unified Trading | Remote - USA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "finance"
-      ],
-      "extras": {
-        "role": "Sr. Staff Technical Risk Architect, Unified Trading",
-        "location": "Remote - USA",
-        "seniority": "staff",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "5748498fc77c29ba",
-      "ts": "2026-12-15T21:32:04-05:00",
-      "source": "greenhouse",
-      "source_url": "https://www.coinbase.com/careers/positions/8180833?gh_jid=8180833",
-      "type": "posting",
-      "company": {
-        "name": "Coinbase",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Coinbase | Senior Market Data Engineer | Remote - USA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "finance",
-        "Data / ML"
-      ],
-      "extras": {
-        "role": "Senior Market Data Engineer",
-        "location": "Remote - USA",
-        "function": "Data / ML",
-        "soc": "15-2051",
-        "seniority": "senior",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "a07fbf63340507f9",
-      "ts": "2026-12-15T21:32:00-05:00",
-      "source": "greenhouse",
-      "source_url": "https://www.coinbase.com/careers/positions/8144836?gh_jid=8144836",
-      "type": "posting",
-      "company": {
-        "name": "Coinbase",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Coinbase | Staff Data Engineer, Market Data | Remote - USA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "finance",
-        "Data / ML"
-      ],
-      "extras": {
-        "role": "Staff Data Engineer, Market Data",
-        "location": "Remote - USA",
-        "function": "Data / ML",
-        "soc": "15-2051",
-        "seniority": "staff",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "27a487b619db81cb",
-      "ts": "2026-12-15T21:31:56-05:00",
-      "source": "greenhouse",
-      "source_url": "https://www.coinbase.com/careers/positions/8144772?gh_jid=8144772",
-      "type": "posting",
-      "company": {
-        "name": "Coinbase",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Coinbase | Sr. Staff Technical Architect, Unified Trading | Remote - USA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "finance"
-      ],
-      "extras": {
-        "role": "Sr. Staff Technical Architect, Unified Trading",
-        "location": "Remote - USA",
-        "seniority": "staff",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "0083d8a0d27760fc",
-      "ts": "2026-12-15T21:22:01-05:00",
-      "source": "greenhouse",
-      "source_url": "https://stripe.com/jobs/search?gh_jid=8466019",
-      "type": "posting",
-      "company": {
-        "name": "Stripe",
+        "name": "GitLab",
         "ticker": null,
         "industry": null,
         "sector": "Technology",
@@ -386,119 +235,26 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Stripe | Commercial Counsel | Singapore , Dublin , Australia , Tokyo",
+      "raw_text": "GitLab | Senior Solutions Architect (Japan) | Remote, Japan",
       "tags": [
         "hiring",
         "greenhouse",
         "technology"
       ],
       "extras": {
-        "role": "Commercial Counsel",
-        "location": "Singapore , Dublin , Australia , Tokyo",
-        "seniority": "mid"
+        "role": "Senior Solutions Architect (Japan)",
+        "location": "Remote, Japan",
+        "seniority": "senior"
       }
     },
     {
-      "id": "ab385fc5cb66ccaa",
-      "ts": "2026-12-15T21:17:19-05:00",
+      "id": "720bb6a0e0b0bc15",
+      "ts": "2026-12-16T00:15:10-05:00",
       "source": "greenhouse",
-      "source_url": "https://www.coinbase.com/careers/positions/8250934?gh_jid=8250934",
+      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8977518002",
       "type": "posting",
       "company": {
-        "name": "Coinbase",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Coinbase | Prime Operations Assistant | Remote - Argentina",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "finance"
-      ],
-      "extras": {
-        "role": "Prime Operations Assistant",
-        "location": "Remote - Argentina",
-        "seniority": "mid",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "6bed6e6d65f4b882",
-      "ts": "2026-12-15T20:43:18-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8263445",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Backend Engineer III, User Safety | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Software Engineering"
-      ],
-      "extras": {
-        "role": "Backend Engineer III, User Safety",
-        "location": "Remote - United States",
-        "function": "Software Engineering",
-        "soc": "15-1252",
-        "seniority": "mid",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "b15ad17747f29fb2",
-      "ts": "2026-12-15T20:29:17-05:00",
-      "source": "greenhouse",
-      "source_url": "https://www.coinbase.com/careers/positions/8460670?gh_jid=8460670",
-      "type": "posting",
-      "company": {
-        "name": "Coinbase",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Coinbase | Senior Compliance Officer \u2013 Equities Broker-Dealer | Remote - USA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "finance",
-        "Legal / Compliance"
-      ],
-      "extras": {
-        "role": "Senior Compliance Officer \u2013 Equities Broker-Dealer",
-        "location": "Remote - USA",
-        "function": "Legal / Compliance",
-        "soc": "23-1011",
-        "seniority": "senior",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "178ecac4dad85334",
-      "ts": "2026-12-15T20:25:47-05:00",
-      "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8485188?gh_jid=8485188",
-      "type": "posting",
-      "company": {
-        "name": "Airbnb",
+        "name": "GitLab",
         "ticker": null,
         "industry": null,
         "sector": "Technology",
@@ -507,7 +263,120 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Airbnb | Account Executive | Paris, France",
+      "raw_text": "GitLab | Solutions Architect (Singapore) | Remote, Singapore",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Solutions Architect (Singapore)",
+        "location": "Remote, Singapore",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "257adf4550f7f4c7",
+      "ts": "2026-12-16T00:14:35-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8980159002",
+      "type": "posting",
+      "company": {
+        "name": "GitLab",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "GitLab | Senior Solutions Architect (South Korea) | Remote, South Korea",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Senior Solutions Architect (South Korea)",
+        "location": "Remote, South Korea",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "7ca9623055a5053a",
+      "ts": "2026-12-16T00:02:52-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8461146?gh_jid=8461146",
+      "type": "posting",
+      "company": {
+        "name": "Cloudflare",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Cloudflare | Principal Sales Compensation & Strategy Manager | Remote",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Principal Sales Compensation & Strategy Manager",
+        "location": "Remote",
+        "seniority": "principal",
+        "remote": "remote"
+      }
+    },
+    {
+      "id": "042fa4dd368b310c",
+      "ts": "2026-12-16T00:02:52-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8477140?gh_jid=8477140",
+      "type": "posting",
+      "company": {
+        "name": "Cloudflare",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Cloudflare | Revenue Operations Support Manager | Hybrid",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Revenue Operations Support Manager",
+        "location": "Hybrid",
+        "seniority": "manager"
+      }
+    },
+    {
+      "id": "9556fd9c9db4283a",
+      "ts": "2026-12-16T00:02:52-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8484655?gh_jid=8484655",
+      "type": "posting",
+      "company": {
+        "name": "Cloudflare",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Cloudflare | Senior Account Executive, Strategic Accounts | Hybrid",
       "tags": [
         "hiring",
         "greenhouse",
@@ -515,21 +384,21 @@
         "Sales"
       ],
       "extras": {
-        "role": "Account Executive",
-        "location": "Paris, France",
+        "role": "Senior Account Executive, Strategic Accounts",
+        "location": "Hybrid",
         "function": "Sales",
         "soc": "41-3091",
-        "seniority": "mid"
+        "seniority": "senior"
       }
     },
     {
-      "id": "cbf361801b12d610",
-      "ts": "2026-12-15T20:24:49-05:00",
+      "id": "0230756a05d5289e",
+      "ts": "2026-12-16T00:02:52-05:00",
       "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8485173?gh_jid=8485173",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8489170?gh_jid=8489170",
       "type": "posting",
       "company": {
-        "name": "Airbnb",
+        "name": "Cloudflare",
         "ticker": null,
         "industry": null,
         "sector": "Technology",
@@ -538,26 +407,26 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Airbnb | Market Manager | Paris, France",
+      "raw_text": "Cloudflare | Senior Certificate Authority Process Engineer | Hybrid",
       "tags": [
         "hiring",
         "greenhouse",
         "technology"
       ],
       "extras": {
-        "role": "Market Manager",
-        "location": "Paris, France",
-        "seniority": "manager"
+        "role": "Senior Certificate Authority Process Engineer",
+        "location": "Hybrid",
+        "seniority": "senior"
       }
     },
     {
-      "id": "9fb9f5c971382500",
-      "ts": "2026-12-15T20:24:07-05:00",
+      "id": "4b31d8dfc5432a27",
+      "ts": "2026-12-16T00:02:52-05:00",
       "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8485153?gh_jid=8485153",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8472724?gh_jid=8472724",
       "type": "posting",
       "company": {
-        "name": "Airbnb",
+        "name": "Cloudflare",
         "ticker": null,
         "industry": null,
         "sector": "Technology",
@@ -566,7 +435,277 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Airbnb | Account Executive | Milan, Italy",
+      "raw_text": "Cloudflare | Senior Manager UK Public Policy | Hybrid",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Senior Manager UK Public Policy",
+        "location": "Hybrid",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "03677bd6582aca89",
+      "ts": "2026-12-16T00:02:52-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8415399?gh_jid=8415399",
+      "type": "posting",
+      "company": {
+        "name": "Cloudflare",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Cloudflare | Senior Solutions Engineer, Cloudflare One (SASE/SSE) - Brazil | Distributed",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Senior Solutions Engineer, Cloudflare One (SASE/SSE) - Brazil",
+        "location": "Distributed",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "37f1dee289904510",
+      "ts": "2026-12-16T00:02:51-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8400327?gh_jid=8400327",
+      "type": "posting",
+      "company": {
+        "name": "Cloudflare",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Cloudflare | Customer Engineering Manager | Hybrid",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Engineering Management"
+      ],
+      "extras": {
+        "role": "Customer Engineering Manager",
+        "location": "Hybrid",
+        "function": "Engineering Management",
+        "soc": "11-9041",
+        "seniority": "manager"
+      }
+    },
+    {
+      "id": "d9ddfccb621e0d2a",
+      "ts": "2026-12-16T00:02:51-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8400328?gh_jid=8400328",
+      "type": "posting",
+      "company": {
+        "name": "Cloudflare",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Cloudflare | Customer Engineering Manager | Remote Mexico",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Engineering Management"
+      ],
+      "extras": {
+        "role": "Customer Engineering Manager",
+        "location": "Remote Mexico",
+        "function": "Engineering Management",
+        "soc": "11-9041",
+        "seniority": "manager"
+      }
+    },
+    {
+      "id": "cae4c0d0b0d8b9d9",
+      "ts": "2026-12-16T00:02:51-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8406689?gh_jid=8406689",
+      "type": "posting",
+      "company": {
+        "name": "Cloudflare",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Cloudflare | Director, Strategic Industry Lead - Enterprise Technology | Hybrid",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Engineering Management"
+      ],
+      "extras": {
+        "role": "Director, Strategic Industry Lead - Enterprise Technology",
+        "location": "Hybrid",
+        "function": "Engineering Management",
+        "soc": "11-9041",
+        "seniority": "director"
+      }
+    },
+    {
+      "id": "0c56e7f2d4c6231a",
+      "ts": "2026-12-16T00:02:51-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8406806?gh_jid=8406806",
+      "type": "posting",
+      "company": {
+        "name": "Cloudflare",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Cloudflare | Director, Strategic Industry Lead - Healthcare | Hybrid",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Engineering Management"
+      ],
+      "extras": {
+        "role": "Director, Strategic Industry Lead - Healthcare",
+        "location": "Hybrid",
+        "function": "Engineering Management",
+        "soc": "11-9041",
+        "seniority": "director"
+      }
+    },
+    {
+      "id": "a2dd53a770e3b672",
+      "ts": "2026-12-16T00:02:51-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8401185?gh_jid=8401185",
+      "type": "posting",
+      "company": {
+        "name": "Cloudflare",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Cloudflare | Director, Strategic Industry Lead - Industrials | Hybrid",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Engineering Management"
+      ],
+      "extras": {
+        "role": "Director, Strategic Industry Lead - Industrials",
+        "location": "Hybrid",
+        "function": "Engineering Management",
+        "soc": "11-9041",
+        "seniority": "director"
+      }
+    },
+    {
+      "id": "65bc1c324a9da460",
+      "ts": "2026-12-16T00:02:51-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8354700?gh_jid=8354700",
+      "type": "posting",
+      "company": {
+        "name": "Cloudflare",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Cloudflare | Manager, People Operations (APJC) | Hybrid",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "People / HR / Recruiting"
+      ],
+      "extras": {
+        "role": "Manager, People Operations (APJC)",
+        "location": "Hybrid",
+        "function": "People / HR / Recruiting",
+        "soc": "13-1071",
+        "seniority": "manager"
+      }
+    },
+    {
+      "id": "0efe97eaeeeb3e71",
+      "ts": "2026-12-16T00:02:51-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8358934?gh_jid=8358934",
+      "type": "posting",
+      "company": {
+        "name": "Cloudflare",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Cloudflare | Principal, Customer Storytelling & Advocacy | Hybrid",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Principal, Customer Storytelling & Advocacy",
+        "location": "Hybrid",
+        "seniority": "principal"
+      }
+    },
+    {
+      "id": "58a00bfdea66f4e6",
+      "ts": "2026-12-16T00:02:51-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8406159?gh_jid=8406159",
+      "type": "posting",
+      "company": {
+        "name": "Cloudflare",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Cloudflare | Senior Commercial Account Executive (Los Angeles) | Hybrid",
       "tags": [
         "hiring",
         "greenhouse",
@@ -574,143 +713,21 @@
         "Sales"
       ],
       "extras": {
-        "role": "Account Executive",
-        "location": "Milan, Italy",
+        "role": "Senior Commercial Account Executive (Los Angeles)",
+        "location": "Hybrid",
         "function": "Sales",
         "soc": "41-3091",
-        "seniority": "mid"
+        "seniority": "senior"
       }
     },
     {
-      "id": "821d65eae40d53c1",
-      "ts": "2026-12-15T20:23:29-05:00",
+      "id": "1296119fc582b74a",
+      "ts": "2026-12-16T00:02:51-05:00",
       "source": "greenhouse",
-      "source_url": "https://www.coinbase.com/careers/positions/8311335?gh_jid=8311335",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8370842?gh_jid=8370842",
       "type": "posting",
       "company": {
-        "name": "Coinbase",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Coinbase | Sr Manager, Infrastructure Sales | Remote - USA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "finance"
-      ],
-      "extras": {
-        "role": "Sr Manager, Infrastructure Sales",
-        "location": "Remote - USA",
-        "seniority": "senior",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "072267acf9b572d3",
-      "ts": "2026-12-15T20:23:26-05:00",
-      "source": "greenhouse",
-      "source_url": "https://www.coinbase.com/careers/positions/8328079?gh_jid=8328079",
-      "type": "posting",
-      "company": {
-        "name": "Coinbase",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Coinbase | Senior Sales Associate - CB Infrastructure | Remote - USA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "finance"
-      ],
-      "extras": {
-        "role": "Senior Sales Associate - CB Infrastructure",
-        "location": "Remote - USA",
-        "seniority": "senior",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "749bd531b38ff833",
-      "ts": "2026-12-15T20:23:22-05:00",
-      "source": "greenhouse",
-      "source_url": "https://www.coinbase.com/careers/positions/8311332?gh_jid=8311332",
-      "type": "posting",
-      "company": {
-        "name": "Coinbase",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Coinbase | Institutional Sales Manager, Hedge Funds | Remote - USA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "finance",
-        "Sales"
-      ],
-      "extras": {
-        "role": "Institutional Sales Manager, Hedge Funds",
-        "location": "Remote - USA",
-        "function": "Sales",
-        "soc": "41-3091",
-        "seniority": "manager",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "8d888388faebb835",
-      "ts": "2026-12-15T20:23:13-05:00",
-      "source": "greenhouse",
-      "source_url": "https://www.coinbase.com/careers/positions/8154342?gh_jid=8154342",
-      "type": "posting",
-      "company": {
-        "name": "Coinbase",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Coinbase | Staff Software Engineer (Institutional, FCM) | Remote - USA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "finance",
-        "Software Engineering"
-      ],
-      "extras": {
-        "role": "Staff Software Engineer (Institutional, FCM)",
-        "location": "Remote - USA",
-        "function": "Software Engineering",
-        "soc": "15-1252",
-        "seniority": "staff",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "47a91d05d7adbb29",
-      "ts": "2026-12-15T20:23:06-05:00",
-      "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8485143?gh_jid=8485143",
-      "type": "posting",
-      "company": {
-        "name": "Airbnb",
+        "name": "Cloudflare",
         "ticker": null,
         "industry": null,
         "sector": "Technology",
@@ -719,45 +736,19 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Airbnb | Market Manager | Milan, Italy",
+      "raw_text": "Cloudflare | Senior Product Manager, Observability | Hybrid",
       "tags": [
         "hiring",
         "greenhouse",
-        "technology"
+        "technology",
+        "Product"
       ],
       "extras": {
-        "role": "Market Manager",
-        "location": "Milan, Italy",
-        "seniority": "manager"
-      }
-    },
-    {
-      "id": "a406716e79f1e102",
-      "ts": "2026-12-15T20:23:02-05:00",
-      "source": "greenhouse",
-      "source_url": "https://www.coinbase.com/careers/positions/8023815?gh_jid=8023815",
-      "type": "posting",
-      "company": {
-        "name": "Coinbase",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Coinbase | Manager, Markets Sales | Remote - UAE",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "finance"
-      ],
-      "extras": {
-        "role": "Manager, Markets Sales",
-        "location": "Remote - UAE",
-        "seniority": "manager",
-        "remote": "remote"
+        "role": "Senior Product Manager, Observability",
+        "location": "Hybrid",
+        "function": "Product",
+        "soc": "11-2021",
+        "seniority": "senior"
       }
     },
     {
@@ -1917,29 +1908,6 @@
       }
     },
     {
-      "id": "547f12b0596f9695",
-      "ts": "2026-12-10T11:24:34Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObXVwd05wNy1pdjVkV2gtaGp2QTNSN2M5eWpVSVFyU2hhOFpiUmdxdzNfOG95dUxmd19Qdl92eTJZM25CTlpxWlFvQnhvampENHFFcnRrdnJHM1gxS01MdVBPV2hLRkZ0Y3lqMVpkZVVQdW5pa1AyNGtRWDFod1NUUExIRndJVUdnY2loTy1QT3ZWaU1NMVhRSTBQWi12S0swN1E?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Two Companies",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Two Companies Announce 177 Layoffs Amid Permanent Tennessee Closure",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
       "id": "d869dcf10d2a0f79",
       "ts": "2026-12-10T10:19:03Z",
       "source": "news_layoffs",
@@ -2340,6 +2308,29 @@
       "tags": [
         "layoff",
         "retail"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "d5294c6a57f48876",
+      "ts": "2026-12-01T08:00:00Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMHdqQTFhdm9LRGNETG1ENUpxT0lwQWJLbzVfYm9hMXdTRE9KQng3dm11SndJaUQ1S290VDJ0RmY0UUctWjFPaU9TZngzeU1GYkxMUDgzeVZwLVJPbXlIclJUY1dQQmFwbjdkSlBDaXNjUDk3NU03RWJtaVUwZWREZHZFVlJqRkZlWVZOMHBuTTB4d1k?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Stillwater Medical",
+        "ticker": null,
+        "industry": null,
+        "sector": "Healthcare",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 44.0,
+      "unit": "people",
+      "raw_text": "Stillwater Medical announce layoffs to 44 positions amid financial pressure",
+      "tags": [
+        "layoff",
+        "healthcare"
       ],
       "extras": {}
     },
@@ -2797,7 +2788,7 @@
     }
   ],
   "sector_matrix": {
-    "generated_at": "2026-12-16T04:02:20.408261Z",
+    "generated_at": "2026-12-16T05:40:28.815462Z",
     "cells": [
       {
         "sector": "Technology",
@@ -2811,11 +2802,11 @@
       {
         "sector": "Technology",
         "signal_type": "posting",
-        "count_7d": 1846,
-        "count_30d": 2652,
+        "count_7d": 1875,
+        "count_30d": 2650,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 49.33
+        "z_score": 50.54
       },
       {
         "sector": "Technology",
@@ -2856,11 +2847,11 @@
       {
         "sector": "Finance",
         "signal_type": "posting",
-        "count_7d": 158,
-        "count_30d": 321,
+        "count_7d": 159,
+        "count_30d": 323,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 9.6
+        "z_score": 9.63
       },
       {
         "sector": "Finance",
@@ -3342,12 +3333,12 @@
     ]
   },
   "layoff_pulse": {
-    "events_7d": 6,
-    "events_30d": 36,
+    "events_7d": 5,
+    "events_30d": 33,
     "events_prev_30d": 6,
-    "companies_30d": 33,
-    "disclosed_jobs_30d": 10025,
-    "disclosed_events_30d": 20,
+    "companies_30d": 30,
+    "disclosed_jobs_30d": 9345,
+    "disclosed_events_30d": 18,
     "warn_events_30d": 10,
     "warn_events_total": 79,
     "top_events": [
@@ -3519,31 +3510,37 @@
         }
       },
       {
-        "id": "2646874124784255",
-        "ts": "2026-11-27T08:00:00Z",
-        "source": "news_layoffs",
-        "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeTZiazRGa3JYRy02alVDZDNPdlAyQ1hjRDdjMVQwS0U0a2IxTFBUTzdhOUdvS0xMNFUtVGZ1d0tnTWdRemc4YWRaS2JpTlR3blJrWlQ5QmpXNmNZUXZnclRwdjdMUVFHYldlQXRybG8zbnI0alFPY2J4QzJSUnhhZEU0RHhveWk0Y1c4UFlWZHRLM01Gc3hOMWZzd21xcGVTVDNiRThmU1JaY1dYWUV4TG1jQnhkX2VKclE3NGhLSHBEckhDNE83Ml80azBXTlpiUTBfZEdxaE1YekRYYVHSAeMBQVVfeXFMTkV1Z2FGS08tM2piOXhmTG5EVlE4YU9Yd3ByZVdjVmdwZE1ZMVZENDVqZGJ4R0hIaG9vR2xOczI1NlRRb2xUM3lKUEp1Q1ZkSlg1NGFteWtrZmdNbUVORWJfcDlTYldiNDNzXzBSYno0TnJLT1kxWHBSZ1ItNEo3SFRIQW5uejV0b21sZ3Y1Y2lkd3VUbUszajNaVUQxZXMwQXdjZkhENUpVRks2dERUSVFZNDJtOFd6cTE0RkwwcnZQWk11Smx4TTJsU2F0RmE1OUkwb1NveEdsaWg0M2lieUNqZDg?oc=5",
+        "id": "d4fe5c06c401c55a",
+        "ts": "2026-11-23T00:00:00Z",
+        "source": "state_warn",
+        "source_url": "https://data.texas.gov/d/8w53-c4f6",
         "type": "layoff",
         "company": {
-          "name": "Swiggy",
+          "name": "CPC Special Logistics West, LLC",
           "ticker": null,
           "industry": null,
-          "sector": "Other",
-          "hq_region": null,
+          "sector": "Logistics",
+          "hq_region": "TX",
           "size_band": "unknown"
         },
-        "magnitude": 340.0,
+        "magnitude": 153.0,
         "unit": "people",
-        "raw_text": "Swiggy to lay off 340 Instamart employees as part of restructuring",
+        "raw_text": "CPC Special Logistics West, LLC filed a WARN notice for 153 jobs in Waxahachie, TX.",
         "tags": [
           "layoff",
-          "other"
+          "warn",
+          "tx",
+          "logistics"
         ],
-        "extras": {}
+        "extras": {
+          "state": "TX",
+          "city": "Waxahachie",
+          "warn": true
+        }
       }
     ],
     "by_sector_30d": {
-      "Other": 17,
+      "Other": 14,
       "Logistics": 5,
       "Manufacturing": 4,
       "Retail": 3,
