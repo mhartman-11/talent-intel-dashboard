@@ -1,23 +1,1330 @@
 {
   "stream": "org-moves",
-  "generated_at": "2026-12-15T09:42:22.208063+00:00",
-  "total": 115,
-  "showing": 115,
+  "generated_at": "2026-12-16T04:03:15.969485+00:00",
+  "total": 135,
+  "showing": 135,
   "source_counts": {
-    "sec_edgar": 101,
-    "org_moves": 14
+    "sec_edgar": 120,
+    "org_moves": 15
   },
   "sector_counts": {
-    "Other": 96,
+    "Other": 115,
     "Finance": 8,
-    "Technology": 4,
+    "Technology": 5,
     "Manufacturing": 2,
-    "Energy": 2,
-    "Healthcare": 1,
     "Retail": 1,
-    "CPG": 1
+    "CPG": 1,
+    "Energy": 1,
+    "Telecom": 1,
+    "Healthcare": 1
   },
   "events": [
+    {
+      "id": "8fa8aeecb7e048f9",
+      "ts": "2026-12-16T00:30:00Z",
+      "source": "org_moves",
+      "source_url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+      "type": "funding",
+      "company": {
+        "name": "Unknown",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 335000000.0,
+      "unit": "USD",
+      "raw_text": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+      "tags": [
+        "funding",
+        "other"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "2e2577bea4a95da1",
+      "ts": "2026-12-15T18:44:04Z",
+      "source": "org_moves",
+      "source_url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+      "type": "funding",
+      "company": {
+        "name": "Unknown",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 159000000000.0,
+      "unit": "USD",
+      "raw_text": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+      "tags": [
+        "funding",
+        "other"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "568a9dc16b0e57a1",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1482541&type=&dateb=&owner=include&count=40",
+      "type": "exec_move",
+      "company": {
+        "name": "BNB Standard Corp",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "BNB Standard Corp reported an executive or board change in an 8-K filing on 2026-12-15.",
+      "tags": [
+        "exec_move",
+        "sec_8k",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0001482541-26-000096",
+        "cik": "0001482541",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "8457e8ffcdea56ff",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1610718&type=&dateb=&owner=include&count=40",
+      "type": "exec_move",
+      "company": {
+        "name": "Outdoor Specialty Products, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Outdoor Specialty Products, Inc. reported an executive or board change in an 8-K filing on 2026-12-15.",
+      "tags": [
+        "exec_move",
+        "sec_8k",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0001096906-26-001986",
+        "cik": "0001610718",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "aad4ac1220a094bb",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1860657&type=&dateb=&owner=include&count=40",
+      "type": "exec_move",
+      "company": {
+        "name": "Allarity Therapeutics, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Allarity Therapeutics, Inc. reported an executive or board change in an 8-K filing on 2026-12-15.",
+      "tags": [
+        "exec_move",
+        "sec_8k",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0001213900-26-129780",
+        "cik": "0001860657",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "d3bbdf1f4c53ed2f",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1572386&type=&dateb=&owner=include&count=40",
+      "type": "exec_move",
+      "company": {
+        "name": "Greenway Technologies, Inc. & Subsidiaries",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Greenway Technologies, Inc. & Subsidiaries reported an executive or board change in an 8-K filing on 2026-12-15.",
+      "tags": [
+        "exec_move",
+        "sec_8k",
+        "technology"
+      ],
+      "extras": {
+        "adsh": "0001493152-26-056800",
+        "cik": "0001572386",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "1bb7e439e9fe4f0b",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1579428&type=&dateb=&owner=include&count=40",
+      "type": "exec_move",
+      "company": {
+        "name": "Axsome Therapeutics, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Axsome Therapeutics, Inc. reported an executive or board change in an 8-K filing on 2026-12-15.",
+      "tags": [
+        "exec_move",
+        "sec_8k",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0001193125-26-497577",
+        "cik": "0001579428",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "6352f08b6f908d26",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170443&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "VeraWest PreDev I LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "VeraWest PreDev I LLC filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170443-26-000001",
+        "cik": "0002170443",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "f22e127ace9adeb7",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170404&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "SafeLife Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "SafeLife Inc. filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170404-26-000001",
+        "cik": "0002170404",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "530064c6747847b6",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170397&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "OpenMotion AI, Inc",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "OpenMotion AI, Inc filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170397-26-000001",
+        "cik": "0002170397",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "c6a2274a657b2097",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170334&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Batch Buddy Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Batch Buddy Inc. filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170334-26-000001",
+        "cik": "0002170334",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "d729670296c88869",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170332&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Newport LandVest6, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Newport LandVest6, LLC filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170332-26-000001",
+        "cik": "0002170332",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "d09e52eaba91a3e8",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170309&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Latin Leap LATAM Early Stage VC LP II",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Latin Leap LATAM Early Stage VC LP II filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170309-26-000001",
+        "cik": "0002170309",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3d7ca9846a0262b8",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170289&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Lumen Strategic Energy II LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Telecom",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Lumen Strategic Energy II LLC filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "telecom"
+      ],
+      "extras": {
+        "adsh": "0002170289-26-000001",
+        "cik": "0002170289",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "009faeecd1abc8d0",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170288&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "PG Houston Industrial DST",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "PG Houston Industrial DST filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170288-26-000001",
+        "cik": "0002170288",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "c7c45bc9da578f39",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170283&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "India Private Opportunities V, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "India Private Opportunities V, LLC filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170283-26-000001",
+        "cik": "0002170283",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "bab78a02b8e42ab6",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170280&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Lometrics Inc",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Lometrics Inc filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170280-26-000001",
+        "cik": "0002170280",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "6ab4f3675ccbe6a5",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170278&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Newport News URS Solutions, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Newport News URS Solutions, LLC filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170278-26-000001",
+        "cik": "0002170278",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "b7581368c84e30c5",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170215&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Ibef Iv, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Ibef Iv, LLC filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170215-26-000001",
+        "cik": "0002170215",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "c2bb0b4dfdd53897",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170163&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Travina, Co.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Travina, Co. filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170163-26-000001",
+        "cik": "0002170163",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3c01ace26856ceb6",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170120&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Odyssey 415 Nahua LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Odyssey 415 Nahua LLC filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170120-26-000002",
+        "cik": "0002170120",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "74f693e70d53a859",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170109&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "QT Finance IV LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "QT Finance IV LLC filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170109-26-000001",
+        "cik": "0002170109",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "d7d2beb5815afb4d",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170082&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "QT Finance 4 LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "QT Finance 4 LLC filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170082-26-000001",
+        "cik": "0002170082",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "bcc73be06c0bee1e",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170070&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "QT Finance 3 LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "QT Finance 3 LLC filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170070-26-000001",
+        "cik": "0002170070",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "73b4834d38fb061b",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170059&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "QT Finance 2 LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "QT Finance 2 LLC filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170059-26-000001",
+        "cik": "0002170059",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "95f576b01c9611ff",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170058&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "QT Finance LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "QT Finance LLC filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170058-26-000001",
+        "cik": "0002170058",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "d47e72da94feab59",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170043&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Ability.AI Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Ability.AI Inc. filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170043-26-000001",
+        "cik": "0002170043",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "50a02234a1175f3b",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170027&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Bolton Septic Parent, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Bolton Septic Parent, Inc. filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170027-26-000001",
+        "cik": "0002170027",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "4df7e20ab1342652",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169971&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "TLH Amhs 2026-2 LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "TLH Amhs 2026-2 LLC filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002169971-26-000001",
+        "cik": "0002169971",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "f605d8d5c5f4c919",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169926&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Kenomic Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Kenomic Inc. filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002169926-26-000001",
+        "cik": "0002169926",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "ecc9cab0d0ee0859",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169874&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Kismet Truck Supply LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Kismet Truck Supply LLC filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002169874-26-000001",
+        "cik": "0002169874",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "c6bef73c8f4baf6e",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169867&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Decato Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Decato Inc. filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002169867-26-000001",
+        "cik": "0002169867",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3332918b60a14259",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169735&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Dalai Capital Corp",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Dalai Capital Corp filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002169735-26-000001",
+        "cik": "0002169735",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "785d77633579386d",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169500&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "CPREF III Indigo Aggregator",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "CPREF III Indigo Aggregator filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002169500-26-000001",
+        "cik": "0002169500",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "bc10557cf293c942",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169471&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Athens 35.23 Acres Holdco, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Athens 35.23 Acres Holdco, LLC filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002169471-26-000001",
+        "cik": "0002169471",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "853e6c1e9a647c98",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169466&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Quagga Health, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Healthcare",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Quagga Health, Inc. filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "healthcare"
+      ],
+      "extras": {
+        "adsh": "0002169466-26-000001",
+        "cik": "0002169466",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "8269a77294b50d13",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169353&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Northwest Strategy LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Northwest Strategy LLC filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002169353-26-000001",
+        "cik": "0002169353",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "d42c734dcdda1ed5",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169220&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "QT Finance 9 LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "QT Finance 9 LLC filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002169220-26-000001",
+        "cik": "0002169220",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "0be59582247b8a7f",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168928&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Wild Fig, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Wild Fig, Inc. filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002168928-26-000001",
+        "cik": "0002168928",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3acf312307644226",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168920&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Copal, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Copal, Inc. filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002168920-26-000001",
+        "cik": "0002168920",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "abaf84d8793e7eab",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168814&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "StratX Landfill Covers Corp",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "StratX Landfill Covers Corp filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002168814-26-000001",
+        "cik": "0002168814",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "e81517599bc15b39",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168223&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Kensington-Xtollo Holdings, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Kensington-Xtollo Holdings, LLC filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002168223-26-000001",
+        "cik": "0002168223",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "7a7ad6c19b8f4cdd",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168170&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "HZ Springbrook Sponsor, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "HZ Springbrook Sponsor, LLC filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002168170-26-000001",
+        "cik": "0002168170",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "eb836d6c88cbfefa",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168096&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Park York 83 Holdings LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Park York 83 Holdings LLC filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002168096-26-000001",
+        "cik": "0002168096",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "4b98ed25d027a8c4",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168034&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "RP Eastport Industrial Member LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "RP Eastport Industrial Member LLC filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002168034-26-000001",
+        "cik": "0002168034",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "06ca1d14a92b1994",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167662&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Benzaiten Macro VCC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Benzaiten Macro VCC filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002167662-26-000008",
+        "cik": "0002167662",
+        "file_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3d3fd46e53c35b5b",
+      "ts": "2026-12-15T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167472&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Arrive Accounting, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Arrive Accounting, Inc. filed a Form D securities offering with the SEC on 2026-12-15.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002167472-26-000002",
+        "cik": "0002167472",
+        "file_date": "2026-12-15"
+      }
+    },
     {
       "id": "69607c8992366f01",
       "ts": "2026-12-14T00:00:00Z",
@@ -243,13 +1550,13 @@
       }
     },
     {
-      "id": "b218aac7719d2102",
+      "id": "2b34b7c3a540535f",
       "ts": "2026-12-14T00:00:00Z",
       "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170203&type=&dateb=&owner=include&count=40",
-      "type": "funding",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1835830&type=&dateb=&owner=include&count=40",
+      "type": "exec_move",
       "company": {
-        "name": "Gulf Breeze New Day Partners, LLC",
+        "name": "Klaviyo, Inc.",
         "ticker": null,
         "industry": null,
         "sector": "Other",
@@ -258,575 +1565,15 @@
       },
       "magnitude": null,
       "unit": null,
-      "raw_text": "Gulf Breeze New Day Partners, LLC filed a Form D securities offering with the SEC on 2026-12-14.",
+      "raw_text": "Klaviyo, Inc. reported an executive or board change in an 8-K filing on 2026-12-14.",
       "tags": [
-        "funding",
-        "form_d",
+        "exec_move",
+        "sec_8k",
         "other"
       ],
       "extras": {
-        "adsh": "0002170203-26-000001",
-        "cik": "0002170203",
-        "file_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "97ac16a884dbf401",
-      "ts": "2026-12-14T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170166&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Stout Park LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Stout Park LLC filed a Form D securities offering with the SEC on 2026-12-14.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170166-26-000001",
-        "cik": "0002170166",
-        "file_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "e4ec2db0657dca93",
-      "ts": "2026-12-14T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170041&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "CB DAB Holdco, LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "CB DAB Holdco, LLC filed a Form D securities offering with the SEC on 2026-12-14.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170041-26-000001",
-        "cik": "0002170041",
-        "file_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "1434f28d4cacfc86",
-      "ts": "2026-12-14T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169986&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Nevermore UK Production Ltd Liability Co",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Nevermore UK Production Ltd Liability Co filed a Form D securities offering with the SEC on 2026-12-14.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002169986-26-000001",
-        "cik": "0002169986",
-        "file_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "c812471c4043b325",
-      "ts": "2026-12-14T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169941&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Walnut Creek Bungalows, LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Walnut Creek Bungalows, LLC filed a Form D securities offering with the SEC on 2026-12-14.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002169941-26-000001",
-        "cik": "0002169941",
-        "file_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "94fb4c7b8ac8e8dc",
-      "ts": "2026-12-14T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169904&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Connect Invest Direct Notes, LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Connect Invest Direct Notes, LLC filed a Form D securities offering with the SEC on 2026-12-14.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002169904-26-000001",
-        "cik": "0002169904",
-        "file_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "24c26b78283c38f2",
-      "ts": "2026-12-14T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169895&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Veriti Intelligence, Inc",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Veriti Intelligence, Inc filed a Form D securities offering with the SEC on 2026-12-14.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002169895-26-000001",
-        "cik": "0002169895",
-        "file_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "cc913948a9ceef79",
-      "ts": "2026-12-14T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169890&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "ServeUS Holdings LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "ServeUS Holdings LLC filed a Form D securities offering with the SEC on 2026-12-14.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002169890-26-000001",
-        "cik": "0002169890",
-        "file_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "44bf41570da4cdaa",
-      "ts": "2026-12-14T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169887&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Acmc 1 LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Acmc 1 LLC filed a Form D securities offering with the SEC on 2026-12-14.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002169887-26-000001",
-        "cik": "0002169887",
-        "file_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "b49eb0323be20b76",
-      "ts": "2026-12-14T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169840&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "AC 40 LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "AC 40 LLC filed a Form D securities offering with the SEC on 2026-12-14.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002169840-26-000001",
-        "cik": "0002169840",
-        "file_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "04f4b25bc1aaa67e",
-      "ts": "2026-12-14T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169832&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "AC 38 LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "AC 38 LLC filed a Form D securities offering with the SEC on 2026-12-14.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002169832-26-000001",
-        "cik": "0002169832",
-        "file_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "b61174becc8823e2",
-      "ts": "2026-12-14T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169795&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Beillion Capital LLC Project Cosmos",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Beillion Capital LLC Project Cosmos filed a Form D securities offering with the SEC on 2026-12-14.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002169795-26-000001",
-        "cik": "0002169795",
-        "file_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "b0d0a7002cb3de16",
-      "ts": "2026-12-14T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169791&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Beillion Capital LLC Project Ion",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Beillion Capital LLC Project Ion filed a Form D securities offering with the SEC on 2026-12-14.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002169791-26-000001",
-        "cik": "0002169791",
-        "file_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "76c2bd97ec146a6a",
-      "ts": "2026-12-14T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169790&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Beillion Capital LLC Project Neuron",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Beillion Capital LLC Project Neuron filed a Form D securities offering with the SEC on 2026-12-14.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002169790-26-000001",
-        "cik": "0002169790",
-        "file_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "0a20d703cd54f6bc",
-      "ts": "2026-12-14T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169698&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Archimedes Vascular, Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Archimedes Vascular, Inc. filed a Form D securities offering with the SEC on 2026-12-14.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002169698-26-000001",
-        "cik": "0002169698",
-        "file_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "03cd9cb3aa366de8",
-      "ts": "2026-12-14T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169589&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "NeuroVance Deep TMS LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "NeuroVance Deep TMS LLC filed a Form D securities offering with the SEC on 2026-12-14.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002169589-26-000001",
-        "cik": "0002169589",
-        "file_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "38ac84fe63f2e786",
-      "ts": "2026-12-14T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169572&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "3D-P3 LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "3D-P3 LLC filed a Form D securities offering with the SEC on 2026-12-14.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002169572-26-000001",
-        "cik": "0002169572",
-        "file_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "359d9812bbd4d967",
-      "ts": "2026-12-14T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169504&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Bentgrass Group LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Bentgrass Group LLC filed a Form D securities offering with the SEC on 2026-12-14.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002169504-26-000001",
-        "cik": "0002169504",
-        "file_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "2a2bedbd4ff72ebd",
-      "ts": "2026-12-14T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169457&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Texas Water ELP Holdings Company, Inc",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Texas Water ELP Holdings Company, Inc filed a Form D securities offering with the SEC on 2026-12-14.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002169457-26-000001",
-        "cik": "0002169457",
-        "file_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "81353213cc97e7f6",
-      "ts": "2026-12-14T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169221&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "QT Finance 8 LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "QT Finance 8 LLC filed a Form D securities offering with the SEC on 2026-12-14.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002169221-26-000001",
-        "cik": "0002169221",
-        "file_date": "2026-12-14"
-      }
-    },
-    {
-      "id": "102b7a6e8d5ca975",
-      "ts": "2026-12-14T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169182&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Forgepoint Capital LLP",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Forgepoint Capital LLP filed a Form D securities offering with the SEC on 2026-12-14.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002169182-26-000001",
-        "cik": "0002169182",
+        "adsh": "0001835830-26-000051",
+        "cik": "0001835830",
         "file_date": "2026-12-14"
       }
     },
@@ -1358,6 +2105,34 @@
       }
     },
     {
+      "id": "4f1fd835fd28cbcd",
+      "ts": "2026-12-10T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1711141&type=&dateb=&owner=include&count=40",
+      "type": "exec_move",
+      "company": {
+        "name": "Leef Brands Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Leef Brands Inc. reported an executive or board change in an 8-K filing on 2026-12-10.",
+      "tags": [
+        "exec_move",
+        "sec_8k",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0001493152-26-056084",
+        "cik": "0001711141",
+        "file_date": "2026-12-10"
+      }
+    },
+    {
       "id": "46d02e0b5d0fd7c2",
       "ts": "2026-12-09T00:00:00Z",
       "source": "sec_edgar",
@@ -1550,6 +2325,34 @@
       "extras": {
         "adsh": "0002088896-26-000012",
         "cik": "0002088896",
+        "file_date": "2026-12-09"
+      }
+    },
+    {
+      "id": "44d5b1b7404b63d0",
+      "ts": "2026-12-09T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1866226&type=&dateb=&owner=include&count=40",
+      "type": "exec_move",
+      "company": {
+        "name": "Evolution Metals & Technologies Corp.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Evolution Metals & Technologies Corp. reported an executive or board change in an 8-K filing on 2026-12-09.",
+      "tags": [
+        "exec_move",
+        "sec_8k",
+        "technology"
+      ],
+      "extras": {
+        "adsh": "0001213900-26-128085",
+        "cik": "0001866226",
         "file_date": "2026-12-09"
       }
     },
@@ -1802,6 +2605,34 @@
       "extras": {
         "adsh": "0000844965-26-000074",
         "cik": "0000844965",
+        "file_date": "2026-12-08"
+      }
+    },
+    {
+      "id": "112fcf81ccbafa3b",
+      "ts": "2026-12-08T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1973056&type=&dateb=&owner=include&count=40",
+      "type": "exec_move",
+      "company": {
+        "name": "Bowen Acquisition Corp",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Bowen Acquisition Corp reported an executive or board change in an 8-K filing on 2026-12-08.",
+      "tags": [
+        "exec_move",
+        "sec_8k",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0001493152-26-055891",
+        "cik": "0001973056",
         "file_date": "2026-12-08"
       }
     },
@@ -2687,258 +3518,6 @@
       "extras": {}
     },
     {
-      "id": "98aa2d96c81cc43a",
-      "ts": "2026-12-01T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=796343&type=&dateb=&owner=include&count=40",
-      "type": "exec_move",
-      "company": {
-        "name": "Adobe Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Adobe Inc. reported an executive or board change in an 8-K filing on 2026-12-01.",
-      "tags": [
-        "exec_move",
-        "sec_8k",
-        "technology"
-      ],
-      "extras": {
-        "adsh": "0000796343-26-000175",
-        "cik": "0000796343",
-        "file_date": "2026-12-01"
-      }
-    },
-    {
-      "id": "b117f38462216fc9",
-      "ts": "2026-12-01T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1057060&type=&dateb=&owner=include&count=40",
-      "type": "exec_move",
-      "company": {
-        "name": "Marinemax INC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Marinemax INC reported an executive or board change in an 8-K filing on 2026-12-01.",
-      "tags": [
-        "exec_move",
-        "sec_8k",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0001193125-26-483675",
-        "cik": "0001057060",
-        "file_date": "2026-12-01"
-      }
-    },
-    {
-      "id": "34a2169765ea3850",
-      "ts": "2026-12-01T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=860546&type=&dateb=&owner=include&count=40",
-      "type": "exec_move",
-      "company": {
-        "name": "Copt Defense Properties",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Copt Defense Properties reported an executive or board change in an 8-K filing on 2026-12-01.",
-      "tags": [
-        "exec_move",
-        "sec_8k",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0000860546-26-000052",
-        "cik": "0000860546",
-        "file_date": "2026-12-01"
-      }
-    },
-    {
-      "id": "5b68c9a731b22767",
-      "ts": "2026-12-01T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1527753&type=&dateb=&owner=include&count=40",
-      "type": "exec_move",
-      "company": {
-        "name": "Personalis, Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Personalis, Inc. reported an executive or board change in an 8-K filing on 2026-12-01.",
-      "tags": [
-        "exec_move",
-        "sec_8k",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0001193125-26-483844",
-        "cik": "0001527753",
-        "file_date": "2026-12-01"
-      }
-    },
-    {
-      "id": "174eb7b7184b35b7",
-      "ts": "2026-12-01T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2136853&type=&dateb=&owner=include&count=40",
-      "type": "exec_move",
-      "company": {
-        "name": "MN8 Energy Holdings LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Energy",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "MN8 Energy Holdings LLC reported an executive or board change in an 8-K filing on 2026-12-01.",
-      "tags": [
-        "exec_move",
-        "sec_8k",
-        "energy"
-      ],
-      "extras": {
-        "adsh": "0002136853-26-000005",
-        "cik": "0002136853",
-        "file_date": "2026-12-01"
-      }
-    },
-    {
-      "id": "5368c2b29107f2f3",
-      "ts": "2026-12-01T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=314808&type=&dateb=&owner=include&count=40",
-      "type": "exec_move",
-      "company": {
-        "name": "Valaris Ltd",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Valaris Ltd reported an executive or board change in an 8-K filing on 2026-12-01.",
-      "tags": [
-        "exec_move",
-        "sec_8k",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0001140361-26-046401",
-        "cik": "0000314808",
-        "file_date": "2026-12-01"
-      }
-    },
-    {
-      "id": "e848317c9daf4bfb",
-      "ts": "2026-12-01T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=69422&type=&dateb=&owner=include&count=40",
-      "type": "exec_move",
-      "company": {
-        "name": "Intergroup Corp",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Intergroup Corp reported an executive or board change in an 8-K filing on 2026-12-01.",
-      "tags": [
-        "exec_move",
-        "sec_8k",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0001493152-26-054801",
-        "cik": "0000069422",
-        "file_date": "2026-12-01"
-      }
-    },
-    {
-      "id": "67ab6aae9d5ba678",
-      "ts": "2026-12-01T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1669400&type=&dateb=&owner=include&count=40",
-      "type": "exec_move",
-      "company": {
-        "name": "Veritas Farms, Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Veritas Farms, Inc. reported an executive or board change in an 8-K filing on 2026-12-01.",
-      "tags": [
-        "exec_move",
-        "sec_8k",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0001213900-26-125337",
-        "cik": "0001669400",
-        "file_date": "2026-12-01"
-      }
-    },
-    {
-      "id": "2edbc6e2b6e5bc61",
-      "ts": "2026-12-01T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1138118&type=&dateb=&owner=include&count=40",
-      "type": "exec_move",
-      "company": {
-        "name": "Cbre Group, Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Cbre Group, Inc. reported an executive or board change in an 8-K filing on 2026-12-01.",
-      "tags": [
-        "exec_move",
-        "sec_8k",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0001193125-26-483068",
-        "cik": "0001138118",
-        "file_date": "2026-12-01"
-      }
-    },
-    {
       "id": "ece572e639dfe902",
       "ts": "2026-11-24T18:30:42Z",
       "source": "org_moves",
@@ -3096,29 +3675,6 @@
       "tags": [
         "funding",
         "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "ce62dfbe38823255",
-      "ts": "2026-11-10T20:47:05Z",
-      "source": "org_moves",
-      "source_url": "https://techcrunch.com/2026/11/10/proximal-ventures-raises-debut-fund-to-back-startups-bringing-ai-to-drug-development/",
-      "type": "funding",
-      "company": {
-        "name": "Proximal Ventures",
-        "ticker": null,
-        "industry": null,
-        "sector": "Healthcare",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 27500000.0,
-      "unit": "USD",
-      "raw_text": "Proximal Ventures raises debut fund to back startups bringing AI to drug development",
-      "tags": [
-        "funding",
-        "healthcare"
       ],
       "extras": {}
     },
