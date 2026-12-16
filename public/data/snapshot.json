@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T05:40:28.815462Z",
+  "generated_at": "2026-12-16T16:49:34.116594Z",
   "next_ingest_at": null,
-  "total_events": 4190,
-  "events_7d": 2265,
+  "total_events": 4169,
+  "events_7d": 2243,
   "sources": [
     {
       "source": "greenhouse",
@@ -10,9 +10,9 @@
       "url": "https://boards-api.greenhouse.io",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-16T05:40:28.933052Z",
-      "last_attempted": "2026-12-16T05:40:28.933052Z",
-      "record_count": 3673,
+      "last_ok": "2026-12-16T16:49:34.176896Z",
+      "last_attempted": "2026-12-16T16:49:34.176896Z",
+      "record_count": 3657,
       "ok": true,
       "errors": [
         "DoorDash (doordash): GET https://boards-api.greenhouse.io/v1/boards/doordash/jobs failed: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/doordash/jobs?content=true'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
@@ -32,8 +32,8 @@
       "url": "https://api.lever.co/v0/postings",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-16T05:40:54.409415Z",
-      "last_attempted": "2026-12-16T05:40:54.409415Z",
+      "last_ok": "2026-12-16T16:49:58.735910Z",
+      "last_attempted": "2026-12-16T16:49:58.735910Z",
       "record_count": 0,
       "ok": true,
       "errors": [
@@ -49,9 +49,9 @@
       "url": "https://api.ashbyhq.com/posting-api",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-16T05:41:05.755328Z",
-      "last_attempted": "2026-12-16T05:41:05.755328Z",
-      "record_count": 178,
+      "last_ok": "2026-12-16T16:50:07.521966Z",
+      "last_attempted": "2026-12-16T16:50:07.521966Z",
+      "record_count": 177,
       "ok": true,
       "errors": [
         "Replicate (replicate): GET https://api.ashbyhq.com/posting-api/job-board/replicate failed: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/replicate'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
@@ -64,8 +64,8 @@
       "url": "https://techcrunch.com/tag/layoffs/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-16T05:41:09.590308Z",
-      "last_attempted": "2026-12-16T05:41:09.590308Z",
+      "last_ok": "2026-12-16T16:50:11.293682Z",
+      "last_attempted": "2026-12-16T16:50:11.293682Z",
       "record_count": 1,
       "ok": true,
       "errors": []
@@ -76,13 +76,11 @@
       "url": "https://news.google.com/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-16T05:41:09.972051Z",
-      "last_attempted": "2026-12-16T05:41:09.972051Z",
-      "record_count": 32,
+      "last_ok": "2026-12-16T16:50:11.758166Z",
+      "last_attempted": "2026-12-16T16:50:11.758166Z",
+      "record_count": 43,
       "ok": true,
-      "errors": [
-        "'retail layoffs': Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=retail+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
-      ]
+      "errors": []
     },
     {
       "source": "state_warn",
@@ -90,8 +88,8 @@
       "url": "https://data.texas.gov/d/8w53-c4f6",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-16T05:41:13.727570Z",
-      "last_attempted": "2026-12-16T05:41:13.727570Z",
+      "last_ok": "2026-12-16T16:50:14.479424Z",
+      "last_attempted": "2026-12-16T16:50:14.479424Z",
       "record_count": 79,
       "ok": true,
       "errors": []
@@ -102,9 +100,9 @@
       "url": "https://techcrunch.com/category/venture/feed/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-16T05:41:15.699884Z",
-      "last_attempted": "2026-12-16T05:41:15.699884Z",
-      "record_count": 15,
+      "last_ok": "2026-12-16T16:50:15.913336Z",
+      "last_attempted": "2026-12-16T16:50:15.913336Z",
+      "record_count": 16,
       "ok": true,
       "errors": []
     },
@@ -114,9 +112,9 @@
       "url": "https://efts.sec.gov/LATEST/search-index",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-16T05:41:16.240707Z",
-      "last_attempted": "2026-12-16T05:41:16.240707Z",
-      "record_count": 120,
+      "last_ok": "2026-12-16T16:50:16.006088Z",
+      "last_attempted": "2026-12-16T16:50:16.006088Z",
+      "record_count": 109,
       "ok": true,
       "errors": []
     },
@@ -126,8 +124,8 @@
       "url": "https://www.bls.gov/oes/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-16T05:41:17.204689Z",
-      "last_attempted": "2026-12-16T05:41:17.204689Z",
+      "last_ok": "2026-12-16T16:50:17.651993Z",
+      "last_attempted": "2026-12-16T16:50:17.651993Z",
       "record_count": 24,
       "ok": true,
       "errors": []
@@ -138,8 +136,8 @@
       "url": "https://www.bls.gov/ces/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-16T05:41:17.649191Z",
-      "last_attempted": "2026-12-16T05:41:17.649191Z",
+      "last_ok": "2026-12-16T16:50:18.534276Z",
+      "last_attempted": "2026-12-16T16:50:18.534276Z",
       "record_count": 48,
       "ok": true,
       "errors": []
@@ -150,8 +148,8 @@
       "url": "https://www.bls.gov/developers/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-16T05:41:17.875728Z",
-      "last_attempted": "2026-12-16T05:41:17.875728Z",
+      "last_ok": "2026-12-16T16:50:18.855376Z",
+      "last_attempted": "2026-12-16T16:50:18.855376Z",
       "record_count": 30,
       "ok": true,
       "errors": []
@@ -159,42 +157,164 @@
   ],
   "recent_signals": [
     {
-      "id": "e8e2a9e248d5cd9c",
-      "ts": "2026-12-16T00:20:19-05:00",
+      "id": "550856fec1263e1e",
+      "ts": "2026-12-16T11:46:13-05:00",
       "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/mercury/jobs/6260700004",
+      "source_url": "https://careers.airbnb.com/positions/8325753?gh_jid=8325753",
       "type": "posting",
       "company": {
-        "name": "Mercury",
+        "name": "Airbnb",
         "ticker": null,
         "industry": null,
-        "sector": "Finance",
+        "sector": "Technology",
         "hq_region": "CA",
         "size_band": "unknown"
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Mercury | Customer Support Manager | San Francisco, CA, New York, NY, Portland, OR, or Remote within United States",
+      "raw_text": "Airbnb | Staff Software Engineer, Prototyping Platform (Full Stack) | San Francisco Bay Area, CA",
       "tags": [
         "hiring",
         "greenhouse",
-        "finance",
+        "technology",
         "CA",
-        "Support"
+        "Software Engineering"
       ],
       "extras": {
-        "role": "Customer Support Manager",
-        "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within United States",
-        "function": "Support",
-        "soc": "43-4051",
-        "seniority": "manager"
+        "role": "Staff Software Engineer, Prototyping Platform (Full Stack)",
+        "location": "San Francisco Bay Area, CA",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "staff"
       }
     },
     {
-      "id": "8a8d3a355654455e",
-      "ts": "2026-12-16T00:16:24-05:00",
+      "id": "3edd1add074e7ca0",
+      "ts": "2026-12-16T11:44:52-05:00",
       "source": "greenhouse",
-      "source_url": "https://www.coinbase.com/careers/positions/8051513?gh_jid=8051513",
+      "source_url": "https://careers.airbnb.com/positions/8458256?gh_jid=8458256",
+      "type": "posting",
+      "company": {
+        "name": "Airbnb",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Airbnb | Staff Technical Program Manager, App & Cloud Infrastructure | San Francisco Bay Area, CA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "Staff Technical Program Manager, App & Cloud Infrastructure",
+        "location": "San Francisco Bay Area, CA",
+        "seniority": "staff",
+        "stack": [
+          "kubernetes"
+        ]
+      }
+    },
+    {
+      "id": "e10f3462a29290f0",
+      "ts": "2026-12-16T11:42:00-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8327965?gh_jid=8327965",
+      "type": "posting",
+      "company": {
+        "name": "Cloudflare",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Cloudflare | Senior Customer Engineer - Saskatchewan / Manitoba | Distributed",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Senior Customer Engineer - Saskatchewan / Manitoba",
+        "location": "Distributed",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "3be169abff3d131a",
+      "ts": "2026-12-16T11:41:35-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/7131934",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Machine Learning Engineer | Remote - Ontario, Canada",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "Data / ML"
+      ],
+      "extras": {
+        "role": "Machine Learning Engineer",
+        "location": "Remote - Ontario, Canada",
+        "function": "Data / ML",
+        "soc": "15-2051",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "cdcd05dd1dc02115",
+      "ts": "2026-12-16T11:41:33-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/7131932",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Machine Learning Engineer | Remote - United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "Data / ML"
+      ],
+      "extras": {
+        "role": "Machine Learning Engineer",
+        "location": "Remote - United States",
+        "function": "Data / ML",
+        "soc": "15-2051",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "0857de032b757962",
+      "ts": "2026-12-16T11:29:22-05:00",
+      "source": "greenhouse",
+      "source_url": "https://www.coinbase.com/careers/positions/7676009?gh_jid=7676009",
       "type": "posting",
       "company": {
         "name": "Coinbase",
@@ -206,27 +326,27 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Coinbase | Senior Onchain Investigator | Remote - USA",
+      "raw_text": "Coinbase | Derivative Sales Associate | Remote - USA",
       "tags": [
         "hiring",
         "greenhouse",
         "finance"
       ],
       "extras": {
-        "role": "Senior Onchain Investigator",
+        "role": "Derivative Sales Associate",
         "location": "Remote - USA",
-        "seniority": "senior",
+        "seniority": "junior",
         "remote": "remote"
       }
     },
     {
-      "id": "e61f83e38a6a6bdb",
-      "ts": "2026-12-16T00:15:30-05:00",
+      "id": "2c0d7d27ebba532f",
+      "ts": "2026-12-16T11:27:43-05:00",
       "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8977490002",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8447251",
       "type": "posting",
       "company": {
-        "name": "GitLab",
+        "name": "Stripe",
         "ticker": null,
         "industry": null,
         "sector": "Technology",
@@ -235,26 +355,32 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "GitLab | Senior Solutions Architect (Japan) | Remote, Japan",
+      "raw_text": "Stripe | Account Executive, Hunter (Stripe Crypto) | London",
       "tags": [
         "hiring",
         "greenhouse",
-        "technology"
+        "technology",
+        "Sales"
       ],
       "extras": {
-        "role": "Senior Solutions Architect (Japan)",
-        "location": "Remote, Japan",
-        "seniority": "senior"
+        "role": "Account Executive, Hunter (Stripe Crypto)",
+        "location": "London",
+        "function": "Sales",
+        "soc": "41-3091",
+        "seniority": "mid",
+        "stack": [
+          "go"
+        ]
       }
     },
     {
-      "id": "720bb6a0e0b0bc15",
-      "ts": "2026-12-16T00:15:10-05:00",
+      "id": "e4cbc0be2f6becc3",
+      "ts": "2026-12-16T11:17:40-05:00",
       "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8977518002",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8476762?gh_jid=8476762",
       "type": "posting",
       "company": {
-        "name": "GitLab",
+        "name": "Cloudflare",
         "ticker": null,
         "industry": null,
         "sector": "Technology",
@@ -263,23 +389,177 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "GitLab | Solutions Architect (Singapore) | Remote, Singapore",
+      "raw_text": "Cloudflare | Network Deployment Engineer | Hybrid",
       "tags": [
         "hiring",
         "greenhouse",
         "technology"
       ],
       "extras": {
-        "role": "Solutions Architect (Singapore)",
-        "location": "Remote, Singapore",
+        "role": "Network Deployment Engineer",
+        "location": "Hybrid",
         "seniority": "mid"
       }
     },
     {
-      "id": "257adf4550f7f4c7",
-      "ts": "2026-12-16T00:14:35-05:00",
+      "id": "49b573fda528d0d8",
+      "ts": "2026-12-16T11:10:18-05:00",
       "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8980159002",
+      "source_url": "https://careers.airbnb.com/positions/8438314?gh_jid=8438314",
+      "type": "posting",
+      "company": {
+        "name": "Airbnb",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "WA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Airbnb | Senior Integration Engineer | Seattle, WA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "WA"
+      ],
+      "extras": {
+        "role": "Senior Integration Engineer",
+        "location": "Seattle, WA",
+        "seniority": "senior",
+        "stack": [
+          "go"
+        ]
+      }
+    },
+    {
+      "id": "68bbd772592f0083",
+      "ts": "2026-12-16T10:55:15-05:00",
+      "source": "greenhouse",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8485426",
+      "type": "posting",
+      "company": {
+        "name": "Stripe",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Stripe | International People Risk & Compliance Lead | London",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "International People Risk & Compliance Lead",
+        "location": "London",
+        "seniority": "lead"
+      }
+    },
+    {
+      "id": "7d5f9ecf7043fe86",
+      "ts": "2026-12-16T10:49:24-05:00",
+      "source": "greenhouse",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8316059",
+      "type": "posting",
+      "company": {
+        "name": "Stripe",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "NY",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Stripe | Account Executive, Product Sales (Terminal), Enterprise | US-SF, US-NY, US-Remote",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "NY",
+        "Sales"
+      ],
+      "extras": {
+        "role": "Account Executive, Product Sales (Terminal), Enterprise",
+        "location": "US-SF, US-NY, US-Remote",
+        "function": "Sales",
+        "soc": "41-3091",
+        "seniority": "mid",
+        "stack": [
+          "go"
+        ]
+      }
+    },
+    {
+      "id": "c0e855ac61e850b0",
+      "ts": "2026-12-16T10:36:56-05:00",
+      "source": "greenhouse",
+      "source_url": "https://oscarhealth.com/careers/jobs?gh_jid=8484130",
+      "type": "posting",
+      "company": {
+        "name": "Oscar Health",
+        "ticker": null,
+        "industry": null,
+        "sector": "Healthcare",
+        "hq_region": "NY",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Oscar Health | Senior Operations Specialist - People Team | New York, New York, United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "healthcare",
+        "NY"
+      ],
+      "extras": {
+        "role": "Senior Operations Specialist - People Team",
+        "location": "New York, New York, United States",
+        "seniority": "senior",
+        "remote": "hybrid"
+      }
+    },
+    {
+      "id": "dd01bbacebdaee43",
+      "ts": "2026-12-16T10:35:27-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5503592008",
+      "type": "posting",
+      "company": {
+        "name": "Anthropic",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Anthropic | Business Value Advisor | San Francisco, CA | New York City, NY",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "Business Value Advisor",
+        "location": "San Francisco, CA | New York City, NY",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "cb020b46f9fb6aea",
+      "ts": "2026-12-16T10:31:49-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8972130002",
       "type": "posting",
       "company": {
         "name": "GitLab",
@@ -291,23 +571,49 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "GitLab | Senior Solutions Architect (South Korea) | Remote, South Korea",
+      "raw_text": "GitLab | Strategic Account Executive, France | Remote, France",
       "tags": [
         "hiring",
         "greenhouse",
-        "technology"
+        "technology",
+        "Sales"
       ],
       "extras": {
-        "role": "Senior Solutions Architect (South Korea)",
-        "location": "Remote, South Korea",
-        "seniority": "senior"
+        "role": "Strategic Account Executive, France",
+        "location": "Remote, France",
+        "function": "Sales",
+        "soc": "41-3091",
+        "seniority": "mid"
       }
     },
     {
-      "id": "7ca9623055a5053a",
-      "ts": "2026-12-16T00:02:52-05:00",
+      "id": "6aab9b65f7180473",
+      "ts": "2026-12-16T15:15:05Z",
+      "source": "org_moves",
+      "source_url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
+      "type": "funding",
+      "company": {
+        "name": "Unknown",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 56000000.0,
+      "unit": "USD",
+      "raw_text": "Orange Collective has a new playbook for AI-native venture capital",
+      "tags": [
+        "funding",
+        "finance"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "b5578ad9ab486e46",
+      "ts": "2026-12-16T10:04:13-05:00",
       "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8461146?gh_jid=8461146",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8487096?gh_jid=8487096",
       "type": "posting",
       "company": {
         "name": "Cloudflare",
@@ -319,437 +625,196 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Cloudflare | Principal Sales Compensation & Strategy Manager | Remote",
+      "raw_text": "Cloudflare | Partner Engineer, Middle East & Turkey | Hybrid",
       "tags": [
         "hiring",
         "greenhouse",
         "technology"
       ],
       "extras": {
-        "role": "Principal Sales Compensation & Strategy Manager",
-        "location": "Remote",
-        "seniority": "principal",
+        "role": "Partner Engineer, Middle East & Turkey",
+        "location": "Hybrid",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "343b17fb1dceac88",
+      "ts": "2026-12-16T10:03:06-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/glossier/jobs/8488499?gh_jid=8488499",
+      "type": "posting",
+      "company": {
+        "name": "Glossier",
+        "ticker": null,
+        "industry": null,
+        "sector": "CPG",
+        "hq_region": "NY",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Glossier | Process & Manufacturing Engineer | New York, NY",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "cpg",
+        "NY"
+      ],
+      "extras": {
+        "role": "Process & Manufacturing Engineer",
+        "location": "New York, NY",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "46f8e2256a894e94",
+      "ts": "2026-12-16T09:55:19-05:00",
+      "source": "greenhouse",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8387814",
+      "type": "posting",
+      "company": {
+        "name": "Stripe",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Stripe | Deal Strategist | US Remote",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Deal Strategist",
+        "location": "US Remote",
+        "seniority": "mid",
+        "stack": [
+          "go"
+        ]
+      }
+    },
+    {
+      "id": "0d2f35196fc8a2ec",
+      "ts": "2026-12-16T09:52:25-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8405408?gh_jid=8405408",
+      "type": "posting",
+      "company": {
+        "name": "Cloudflare",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Cloudflare | Senior Named Account Executive, Czech Republic & Slovakia | Hybrid",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Sales"
+      ],
+      "extras": {
+        "role": "Senior Named Account Executive, Czech Republic & Slovakia",
+        "location": "Hybrid",
+        "function": "Sales",
+        "soc": "41-3091",
+        "seniority": "senior",
+        "remote": "hybrid"
+      }
+    },
+    {
+      "id": "31ff844bf24245a4",
+      "ts": "2026-12-16T09:47:53-05:00",
+      "source": "greenhouse",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=7584016",
+      "type": "posting",
+      "company": {
+        "name": "Stripe",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Stripe | Event Strategy & Operations Manager | San Francisco, Seattle, New York, Chicago, Remote in the US",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "Operations"
+      ],
+      "extras": {
+        "role": "Event Strategy & Operations Manager",
+        "location": "San Francisco, Seattle, New York, Chicago, Remote in the US",
+        "function": "Operations",
+        "soc": "11-1021",
+        "seniority": "manager"
+      }
+    },
+    {
+      "id": "6bed6e6d65f4b882",
+      "ts": "2026-12-16T09:40:15-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8263445",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Backend Engineer III, User Safety | Remote - United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Backend Engineer III, User Safety",
+        "location": "Remote - United States",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "mid",
         "remote": "remote"
       }
     },
     {
-      "id": "042fa4dd368b310c",
-      "ts": "2026-12-16T00:02:52-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8477140?gh_jid=8477140",
-      "type": "posting",
+      "id": "06671dde2ba78a20",
+      "ts": "2026-12-16T06:58:26Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORWVMNGJqVlFMQWtrUVphbGpqYUJsRGNPcXBJNVRjRHE3VVVUVEhVOHRleEk5VllOZWljdmp0VkdMUWJGT1dIVHR0eGNlcGdNUGVhM250bG52X2dIdGw4eWpKY21HWXNacGxsRmV1RGpONjFGU0pCTG0wNjN5TTBWbXM5czlnWHBRdEVUbGloTjRhbGxPY3dFR1YzUFVPa3ptY2JCUmpnS09QdWNSVHZuZTA2Tm1LNm9nbG1XVzhjM21CZ2VpLTNYb1B1TVlFc2RRNll0cA?oc=5",
+      "type": "layoff",
       "company": {
-        "name": "Cloudflare",
+        "name": "Santander",
         "ticker": null,
         "industry": null,
-        "sector": "Technology",
+        "sector": "Other",
         "hq_region": null,
         "size_band": "unknown"
       },
       "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Cloudflare | Revenue Operations Support Manager | Hybrid",
+      "unit": null,
+      "raw_text": "Santander cuts proposed layoffs at technology subsidiary to fewer than 2,000, UGT says",
       "tags": [
-        "hiring",
-        "greenhouse",
-        "technology"
+        "layoff",
+        "other"
       ],
-      "extras": {
-        "role": "Revenue Operations Support Manager",
-        "location": "Hybrid",
-        "seniority": "manager"
-      }
-    },
-    {
-      "id": "9556fd9c9db4283a",
-      "ts": "2026-12-16T00:02:52-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8484655?gh_jid=8484655",
-      "type": "posting",
-      "company": {
-        "name": "Cloudflare",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Cloudflare | Senior Account Executive, Strategic Accounts | Hybrid",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Sales"
-      ],
-      "extras": {
-        "role": "Senior Account Executive, Strategic Accounts",
-        "location": "Hybrid",
-        "function": "Sales",
-        "soc": "41-3091",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "0230756a05d5289e",
-      "ts": "2026-12-16T00:02:52-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8489170?gh_jid=8489170",
-      "type": "posting",
-      "company": {
-        "name": "Cloudflare",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Cloudflare | Senior Certificate Authority Process Engineer | Hybrid",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology"
-      ],
-      "extras": {
-        "role": "Senior Certificate Authority Process Engineer",
-        "location": "Hybrid",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "4b31d8dfc5432a27",
-      "ts": "2026-12-16T00:02:52-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8472724?gh_jid=8472724",
-      "type": "posting",
-      "company": {
-        "name": "Cloudflare",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Cloudflare | Senior Manager UK Public Policy | Hybrid",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology"
-      ],
-      "extras": {
-        "role": "Senior Manager UK Public Policy",
-        "location": "Hybrid",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "03677bd6582aca89",
-      "ts": "2026-12-16T00:02:52-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8415399?gh_jid=8415399",
-      "type": "posting",
-      "company": {
-        "name": "Cloudflare",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Cloudflare | Senior Solutions Engineer, Cloudflare One (SASE/SSE) - Brazil | Distributed",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology"
-      ],
-      "extras": {
-        "role": "Senior Solutions Engineer, Cloudflare One (SASE/SSE) - Brazil",
-        "location": "Distributed",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "37f1dee289904510",
-      "ts": "2026-12-16T00:02:51-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8400327?gh_jid=8400327",
-      "type": "posting",
-      "company": {
-        "name": "Cloudflare",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Cloudflare | Customer Engineering Manager | Hybrid",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Engineering Management"
-      ],
-      "extras": {
-        "role": "Customer Engineering Manager",
-        "location": "Hybrid",
-        "function": "Engineering Management",
-        "soc": "11-9041",
-        "seniority": "manager"
-      }
-    },
-    {
-      "id": "d9ddfccb621e0d2a",
-      "ts": "2026-12-16T00:02:51-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8400328?gh_jid=8400328",
-      "type": "posting",
-      "company": {
-        "name": "Cloudflare",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Cloudflare | Customer Engineering Manager | Remote Mexico",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Engineering Management"
-      ],
-      "extras": {
-        "role": "Customer Engineering Manager",
-        "location": "Remote Mexico",
-        "function": "Engineering Management",
-        "soc": "11-9041",
-        "seniority": "manager"
-      }
-    },
-    {
-      "id": "cae4c0d0b0d8b9d9",
-      "ts": "2026-12-16T00:02:51-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8406689?gh_jid=8406689",
-      "type": "posting",
-      "company": {
-        "name": "Cloudflare",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Cloudflare | Director, Strategic Industry Lead - Enterprise Technology | Hybrid",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Engineering Management"
-      ],
-      "extras": {
-        "role": "Director, Strategic Industry Lead - Enterprise Technology",
-        "location": "Hybrid",
-        "function": "Engineering Management",
-        "soc": "11-9041",
-        "seniority": "director"
-      }
-    },
-    {
-      "id": "0c56e7f2d4c6231a",
-      "ts": "2026-12-16T00:02:51-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8406806?gh_jid=8406806",
-      "type": "posting",
-      "company": {
-        "name": "Cloudflare",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Cloudflare | Director, Strategic Industry Lead - Healthcare | Hybrid",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Engineering Management"
-      ],
-      "extras": {
-        "role": "Director, Strategic Industry Lead - Healthcare",
-        "location": "Hybrid",
-        "function": "Engineering Management",
-        "soc": "11-9041",
-        "seniority": "director"
-      }
-    },
-    {
-      "id": "a2dd53a770e3b672",
-      "ts": "2026-12-16T00:02:51-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8401185?gh_jid=8401185",
-      "type": "posting",
-      "company": {
-        "name": "Cloudflare",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Cloudflare | Director, Strategic Industry Lead - Industrials | Hybrid",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Engineering Management"
-      ],
-      "extras": {
-        "role": "Director, Strategic Industry Lead - Industrials",
-        "location": "Hybrid",
-        "function": "Engineering Management",
-        "soc": "11-9041",
-        "seniority": "director"
-      }
-    },
-    {
-      "id": "65bc1c324a9da460",
-      "ts": "2026-12-16T00:02:51-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8354700?gh_jid=8354700",
-      "type": "posting",
-      "company": {
-        "name": "Cloudflare",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Cloudflare | Manager, People Operations (APJC) | Hybrid",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "People / HR / Recruiting"
-      ],
-      "extras": {
-        "role": "Manager, People Operations (APJC)",
-        "location": "Hybrid",
-        "function": "People / HR / Recruiting",
-        "soc": "13-1071",
-        "seniority": "manager"
-      }
-    },
-    {
-      "id": "0efe97eaeeeb3e71",
-      "ts": "2026-12-16T00:02:51-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8358934?gh_jid=8358934",
-      "type": "posting",
-      "company": {
-        "name": "Cloudflare",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Cloudflare | Principal, Customer Storytelling & Advocacy | Hybrid",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology"
-      ],
-      "extras": {
-        "role": "Principal, Customer Storytelling & Advocacy",
-        "location": "Hybrid",
-        "seniority": "principal"
-      }
-    },
-    {
-      "id": "58a00bfdea66f4e6",
-      "ts": "2026-12-16T00:02:51-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8406159?gh_jid=8406159",
-      "type": "posting",
-      "company": {
-        "name": "Cloudflare",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Cloudflare | Senior Commercial Account Executive (Los Angeles) | Hybrid",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Sales"
-      ],
-      "extras": {
-        "role": "Senior Commercial Account Executive (Los Angeles)",
-        "location": "Hybrid",
-        "function": "Sales",
-        "soc": "41-3091",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "1296119fc582b74a",
-      "ts": "2026-12-16T00:02:51-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8370842?gh_jid=8370842",
-      "type": "posting",
-      "company": {
-        "name": "Cloudflare",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Cloudflare | Senior Product Manager, Observability | Hybrid",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Product"
-      ],
-      "extras": {
-        "role": "Senior Product Manager, Observability",
-        "location": "Hybrid",
-        "function": "Product",
-        "soc": "11-2021",
-        "seniority": "senior"
-      }
+      "extras": {}
     },
     {
       "id": "8fa8aeecb7e048f9",
@@ -775,33 +840,570 @@
       "extras": {}
     },
     {
-      "id": "2e2577bea4a95da1",
-      "ts": "2026-12-15T18:44:04Z",
-      "source": "org_moves",
-      "source_url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
-      "type": "funding",
+      "id": "91ac523d882c96ed",
+      "ts": "2026-12-16T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1543637&type=&dateb=&owner=include&count=40",
+      "type": "exec_move",
       "company": {
-        "name": "Unknown",
+        "name": "Nu-Med Plus, Inc.",
         "ticker": null,
         "industry": null,
         "sector": "Other",
         "hq_region": null,
         "size_band": "unknown"
       },
-      "magnitude": 159000000000.0,
-      "unit": "USD",
-      "raw_text": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Nu-Med Plus, Inc. reported an executive or board change in an 8-K filing on 2026-12-16.",
       "tags": [
-        "funding",
+        "exec_move",
+        "sec_8k",
         "other"
       ],
-      "extras": {}
+      "extras": {
+        "adsh": "0001575872-26-000837",
+        "cik": "0001543637",
+        "file_date": "2026-12-16"
+      }
     },
     {
-      "id": "fc3ba7ac1475d893",
-      "ts": "2026-12-15T16:09:43Z",
+      "id": "3d318d1e630fd4f9",
+      "ts": "2026-12-16T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1002910&type=&dateb=&owner=include&count=40",
+      "type": "exec_move",
+      "company": {
+        "name": "Ameren Corp",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Ameren Corp reported an executive or board change in an 8-K filing on 2026-12-16.",
+      "tags": [
+        "exec_move",
+        "sec_8k",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0001104659-26-137568",
+        "cik": "0001002910",
+        "file_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "c96d0b1e69cc09bd",
+      "ts": "2026-12-16T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170372&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Anyo Robotics Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Anyo Robotics Inc. filed a Form D securities offering with the SEC on 2026-12-16.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170372-26-000001",
+        "cik": "0002170372",
+        "file_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "5c913e4a2ff9cced",
+      "ts": "2026-12-16T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170341&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Cauldrant, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Cauldrant, Inc. filed a Form D securities offering with the SEC on 2026-12-16.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170341-26-000001",
+        "cik": "0002170341",
+        "file_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "736d7d15306c04b4",
+      "ts": "2026-12-16T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170142&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "ByteBrite International Holdings Ltd.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "ByteBrite International Holdings Ltd. filed a Form D securities offering with the SEC on 2026-12-16.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170142-26-000002",
+        "cik": "0002170142",
+        "file_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3f2d3e18d03fd007",
+      "ts": "2026-12-16T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170122&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Advisar, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Advisar, Inc. filed a Form D securities offering with the SEC on 2026-12-16.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170122-26-000001",
+        "cik": "0002170122",
+        "file_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "7c07d34116eae3bf",
+      "ts": "2026-12-16T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169991&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "7001 Sewells Point Rd, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "7001 Sewells Point Rd, LLC filed a Form D securities offering with the SEC on 2026-12-16.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002169991-26-000001",
+        "cik": "0002169991",
+        "file_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "775879694c6647ef",
+      "ts": "2026-12-16T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169872&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Augeo Holdings, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Augeo Holdings, Inc. filed a Form D securities offering with the SEC on 2026-12-16.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002169872-26-000001",
+        "cik": "0002169872",
+        "file_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "a0af4805e3c93cde",
+      "ts": "2026-12-16T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169858&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Hedge & Snow Enterprises LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Hedge & Snow Enterprises LLC filed a Form D securities offering with the SEC on 2026-12-16.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002169858-26-000001",
+        "cik": "0002169858",
+        "file_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "427c99927be5b122",
+      "ts": "2026-12-16T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169779&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Niki PA Investors, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Niki PA Investors, LLC filed a Form D securities offering with the SEC on 2026-12-16.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002169779-26-000001",
+        "cik": "0002169779",
+        "file_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "8890dd33b00a07cc",
+      "ts": "2026-12-16T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169731&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Convrsy, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Convrsy, Inc. filed a Form D securities offering with the SEC on 2026-12-16.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002169731-26-000002",
+        "cik": "0002169731",
+        "file_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "f68f30df77abb12c",
+      "ts": "2026-12-16T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169666&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Epcon Deer Creek, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Epcon Deer Creek, LLC filed a Form D securities offering with the SEC on 2026-12-16.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002169666-26-000001",
+        "cik": "0002169666",
+        "file_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "59b66300f40de20c",
+      "ts": "2026-12-16T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167701&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Interactive Media Inc",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Interactive Media Inc filed a Form D securities offering with the SEC on 2026-12-16.",
+      "tags": [
+        "funding",
+        "form_d",
+        "media"
+      ],
+      "extras": {
+        "adsh": "0002167701-26-000001",
+        "cik": "0002167701",
+        "file_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "cc284fc4b28cde19",
+      "ts": "2026-12-16T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2167049&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Untrivial, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Untrivial, Inc. filed a Form D securities offering with the SEC on 2026-12-16.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002167049-26-000001",
+        "cik": "0002167049",
+        "file_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "320c042ac7c0a0da",
+      "ts": "2026-12-16T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166327&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "LumaStryke, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "LumaStryke, Inc. filed a Form D securities offering with the SEC on 2026-12-16.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002166327-26-000002",
+        "cik": "0002166327",
+        "file_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "d11192a52a40eb85",
+      "ts": "2026-12-16T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2165334&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Tinfoil, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Tinfoil, Inc. filed a Form D securities offering with the SEC on 2026-12-16.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002165334-26-000001",
+        "cik": "0002165334",
+        "file_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3decca3b5dfe6b30",
+      "ts": "2026-12-16T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2160900&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Cahero Tryon Holding LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Cahero Tryon Holding LLC filed a Form D securities offering with the SEC on 2026-12-16.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002160900-26-000006",
+        "cik": "0002160900",
+        "file_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "a611c408e417559c",
+      "ts": "2026-12-16T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2160317&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Bloodstock Investments 2026, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Bloodstock Investments 2026, LLC filed a Form D securities offering with the SEC on 2026-12-16.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002160317-26-000003",
+        "cik": "0002160317",
+        "file_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "54ddaf4032cff328",
+      "ts": "2026-12-16T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2159554&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Cahero Korva Holding LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Cahero Korva Holding LLC filed a Form D securities offering with the SEC on 2026-12-16.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002159554-26-000005",
+        "cik": "0002159554",
+        "file_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "dc6ac9d66bf80e26",
+      "ts": "2026-12-16T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2158856&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Cahero Nytra Holding LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Cahero Nytra Holding LLC filed a Form D securities offering with the SEC on 2026-12-16.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002158856-26-000006",
+        "cik": "0002158856",
+        "file_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "bf994ccc5527b8c6",
+      "ts": "2026-12-15T16:08:14Z",
       "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORkM0NmxQLTR3RGN0MzRaQW50M0hDX2pLVkNXU25MdVpkbHlLczRwRzBWb3RxcF9POWNzQnlxa3l0ZXhJVjhITUk3aVllSmhMSDFRdWFTRHNUWUJWaUdRRVlPUHR3VENGbzF6TTUtZmRTc0VhM3phS0QyYVNxRDJCS3lxVkZVWldMM3dxX0JqMkd1TmJZMExERGxWbU1DQ2d0QWlnam0xVWNxVFlYM0R1R1dIV0ZWZ3piLWtFaFppSGw1dGtS?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYjVrY1hTR2RrSmJCOUtWeWx2ZVVkd3FaRmJIMGxudi00SklXQ3llQzZldFY2M3FxQUJub1F0VkI2ajlpeVB4N3Z1OVc2aklxcDB2YjkyWnhDc290QjROdUNtaXd5V1RldkZmR3dZVUUtYlYxTjAwWEx1bDYxRnZxOFdDMi1SQQ?oc=5",
       "type": "layoff",
       "company": {
         "name": "Santander",
@@ -957,510 +1559,6 @@
       "extras": {
         "adsh": "0001193125-26-497577",
         "cik": "0001579428",
-        "file_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "6352f08b6f908d26",
-      "ts": "2026-12-15T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170443&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "VeraWest PreDev I LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "VeraWest PreDev I LLC filed a Form D securities offering with the SEC on 2026-12-15.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170443-26-000001",
-        "cik": "0002170443",
-        "file_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "f22e127ace9adeb7",
-      "ts": "2026-12-15T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170404&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "SafeLife Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "SafeLife Inc. filed a Form D securities offering with the SEC on 2026-12-15.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170404-26-000001",
-        "cik": "0002170404",
-        "file_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "530064c6747847b6",
-      "ts": "2026-12-15T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170397&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "OpenMotion AI, Inc",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "OpenMotion AI, Inc filed a Form D securities offering with the SEC on 2026-12-15.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170397-26-000001",
-        "cik": "0002170397",
-        "file_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "c6a2274a657b2097",
-      "ts": "2026-12-15T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170334&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Batch Buddy Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Batch Buddy Inc. filed a Form D securities offering with the SEC on 2026-12-15.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170334-26-000001",
-        "cik": "0002170334",
-        "file_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "d729670296c88869",
-      "ts": "2026-12-15T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170332&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Newport LandVest6, LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Newport LandVest6, LLC filed a Form D securities offering with the SEC on 2026-12-15.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170332-26-000001",
-        "cik": "0002170332",
-        "file_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "d09e52eaba91a3e8",
-      "ts": "2026-12-15T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170309&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Latin Leap LATAM Early Stage VC LP II",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Latin Leap LATAM Early Stage VC LP II filed a Form D securities offering with the SEC on 2026-12-15.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170309-26-000001",
-        "cik": "0002170309",
-        "file_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "3d7ca9846a0262b8",
-      "ts": "2026-12-15T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170289&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Lumen Strategic Energy II LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Telecom",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Lumen Strategic Energy II LLC filed a Form D securities offering with the SEC on 2026-12-15.",
-      "tags": [
-        "funding",
-        "form_d",
-        "telecom"
-      ],
-      "extras": {
-        "adsh": "0002170289-26-000001",
-        "cik": "0002170289",
-        "file_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "009faeecd1abc8d0",
-      "ts": "2026-12-15T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170288&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "PG Houston Industrial DST",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "PG Houston Industrial DST filed a Form D securities offering with the SEC on 2026-12-15.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170288-26-000001",
-        "cik": "0002170288",
-        "file_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "c7c45bc9da578f39",
-      "ts": "2026-12-15T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170283&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "India Private Opportunities V, LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "India Private Opportunities V, LLC filed a Form D securities offering with the SEC on 2026-12-15.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170283-26-000001",
-        "cik": "0002170283",
-        "file_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "bab78a02b8e42ab6",
-      "ts": "2026-12-15T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170280&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Lometrics Inc",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Lometrics Inc filed a Form D securities offering with the SEC on 2026-12-15.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170280-26-000001",
-        "cik": "0002170280",
-        "file_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "6ab4f3675ccbe6a5",
-      "ts": "2026-12-15T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170278&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Newport News URS Solutions, LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Newport News URS Solutions, LLC filed a Form D securities offering with the SEC on 2026-12-15.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170278-26-000001",
-        "cik": "0002170278",
-        "file_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "b7581368c84e30c5",
-      "ts": "2026-12-15T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170215&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Ibef Iv, LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Ibef Iv, LLC filed a Form D securities offering with the SEC on 2026-12-15.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170215-26-000001",
-        "cik": "0002170215",
-        "file_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "c2bb0b4dfdd53897",
-      "ts": "2026-12-15T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170163&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Travina, Co.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Travina, Co. filed a Form D securities offering with the SEC on 2026-12-15.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170163-26-000001",
-        "cik": "0002170163",
-        "file_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "3c01ace26856ceb6",
-      "ts": "2026-12-15T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170120&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Odyssey 415 Nahua LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Odyssey 415 Nahua LLC filed a Form D securities offering with the SEC on 2026-12-15.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170120-26-000002",
-        "cik": "0002170120",
-        "file_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "74f693e70d53a859",
-      "ts": "2026-12-15T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170109&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "QT Finance IV LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "QT Finance IV LLC filed a Form D securities offering with the SEC on 2026-12-15.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170109-26-000001",
-        "cik": "0002170109",
-        "file_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "d7d2beb5815afb4d",
-      "ts": "2026-12-15T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170082&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "QT Finance 4 LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "QT Finance 4 LLC filed a Form D securities offering with the SEC on 2026-12-15.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170082-26-000001",
-        "cik": "0002170082",
-        "file_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "bcc73be06c0bee1e",
-      "ts": "2026-12-15T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170070&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "QT Finance 3 LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "QT Finance 3 LLC filed a Form D securities offering with the SEC on 2026-12-15.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170070-26-000001",
-        "cik": "0002170070",
-        "file_date": "2026-12-15"
-      }
-    },
-    {
-      "id": "73b4834d38fb061b",
-      "ts": "2026-12-15T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170059&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "QT Finance 2 LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "QT Finance 2 LLC filed a Form D securities offering with the SEC on 2026-12-15.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170059-26-000001",
-        "cik": "0002170059",
         "file_date": "2026-12-15"
       }
     },
@@ -1852,41 +1950,13 @@
       }
     },
     {
-      "id": "4963c71c2c41a8b1",
-      "ts": "2026-12-11T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=764478&type=&dateb=&owner=include&count=40",
-      "type": "exec_move",
+      "id": "547f12b0596f9695",
+      "ts": "2026-12-10T11:24:34Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObXVwd05wNy1pdjVkV2gtaGp2QTNSN2M5eWpVSVFyU2hhOFpiUmdxdzNfOG95dUxmd19Qdl92eTJZM25CTlpxWlFvQnhvampENHFFcnRrdnJHM1gxS01MdVBPV2hLRkZ0Y3lqMVpkZVVQdW5pa1AyNGtRWDFod1NUUExIRndJVUdnY2loTy1QT3ZWaU1NMVhRSTBQWi12S0swN1E?oc=5",
+      "type": "layoff",
       "company": {
-        "name": "Best BUY CO INC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Retail",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Best BUY CO INC reported an executive or board change in an 8-K filing on 2026-12-11.",
-      "tags": [
-        "exec_move",
-        "sec_8k",
-        "retail"
-      ],
-      "extras": {
-        "adsh": "0000764478-26-000052",
-        "cik": "0000764478",
-        "file_date": "2026-12-11"
-      }
-    },
-    {
-      "id": "3b764331ca9363fb",
-      "ts": "2026-12-11T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1948056&type=&dateb=&owner=include&count=40",
-      "type": "exec_move",
-      "company": {
-        "name": "KKR Infrastructure Conglomerate LLC",
+        "name": "Two Companies",
         "ticker": null,
         "industry": null,
         "sector": "Other",
@@ -1895,17 +1965,12 @@
       },
       "magnitude": null,
       "unit": null,
-      "raw_text": "KKR Infrastructure Conglomerate LLC reported an executive or board change in an 8-K filing on 2026-12-11.",
+      "raw_text": "Two Companies Announce 177 Layoffs Amid Permanent Tennessee Closure",
       "tags": [
-        "exec_move",
-        "sec_8k",
+        "layoff",
         "other"
       ],
-      "extras": {
-        "adsh": "0001948056-26-000094",
-        "cik": "0001948056",
-        "file_date": "2026-12-11"
-      }
+      "extras": {}
     },
     {
       "id": "d869dcf10d2a0f79",
@@ -2023,29 +2088,6 @@
       "extras": {}
     },
     {
-      "id": "b8101f634f4f58a6",
-      "ts": "2026-12-08T18:00:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY2RVS09CajNiSDBSOS1IRGZKVVgyMDQwZ1NwNFE3NDlRcUZOZUhobERlVVhmdk0tZXhJRUtQMjVHOUxVdHZEMnBSTy1WRWo4WXFPYzYtYkZYck5FZU1EQ1IzZkJQUzdCcXZianl2MmFXMnZYbFI5ZGQxTW9BQWlkWlJJOHljMnE3WmFucWpaYVA3VlB2SU9WN0hvbGVhRjhjZHlHN3l3ZUFOUQ?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Canva",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
       "id": "d64e52e0e1234110",
       "ts": "2026-12-08T09:17:00Z",
       "source": "news_layoffs",
@@ -2066,6 +2108,29 @@
         "layoff",
         "healthcare",
         "MA"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "b8101f634f4f58a6",
+      "ts": "2026-12-08T08:00:00Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY2RVS09CajNiSDBSOS1IRGZKVVgyMDQwZ1NwNFE3NDlRcUZOZUhobERlVVhmdk0tZXhJRUtQMjVHOUxVdHZEMnBSTy1WRWo4WXFPYzYtYkZYck5FZU1EQ1IzZkJQUzdCcXZianl2MmFXMnZYbFI5ZGQxTW9BQWlkWlJJOHljMnE3WmFucWpaYVA3VlB2SU9WN0hvbGVhRjhjZHlHN3l3ZUFOUQ?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Canva",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "tags": [
+        "layoff",
+        "other"
       ],
       "extras": {}
     },
@@ -2118,6 +2183,29 @@
       "tags": [
         "layoff",
         "other"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "0cdb72c88c88fab3",
+      "ts": "2026-12-04T08:00:00Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZFdfaFdmdlpYdXRRRXpUUzB6UDgyall0VXZTdTRhTjNWWUZWZXFRcjdSOVNlelF0Y2c0TFY1TmZkanpxTWluSDZnR1pyYjRJQW9sUlRDSmRsUlVGakZ3Sm9FQUJieG9YeHZGbmktV2hzMWdBcEJOUkVRdS1xMmpCdktWLU51cWVMUWVqUGpGVlpNVi1t?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Walgreens",
+        "ticker": null,
+        "industry": null,
+        "sector": "Healthcare",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Walgreens laid off U.S. workers, but it\u2019s not like Kroger\u2019s layoff",
+      "tags": [
+        "layoff",
+        "healthcare"
       ],
       "extras": {}
     },
@@ -2262,75 +2350,6 @@
       "tags": [
         "layoff",
         "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "457f2e509669d957",
-      "ts": "2026-12-02T08:00:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUElXVEl5d3Rmb0gxbnRqSkNQMlBLb3Z3RGFwbl9xSjB0eFFuTTE1VDFFMGtKSEJjSm1HZzRzVDRKWEstQlRxUWlPMlJ6U28xZXpvZ3F6UGlTaVVLR3VqNUJpLW16OFBpblpRdHF1YVJYWmNBR1Z0UXgwTmY4QmNOUUFpbkNQUmp1NTJvWVhJMmNlZGdseHZjdU9qbjdTX29mZTAwbmJpMkx2OE5ORHYybV9ERkNrWGItUy1rYTVkY3B1VHUyQ1otM2ZVVGF3azBwczg3RWt3R254WUVvWmNYWURwa2dwbFR6bTBF0gH_AUFVX3lxTE90bHRWQ0ZFWlVpVXJtYVRFSnJJQVdvVV9lTnZIbmFuS3dCTm5kVk51WEJub042WWhydGNpaDNTN0R6a3dJZ3BMb2JCT2dsc3d2cHZYWnEzbDk5V3pJTVgtSXhoSTVQTU43WXZqV1VoRmZvWUpSUUpqQmFScFBnTnktQm9OMkZCclJiQ19sdjgwY2FSVkFxMm9YdzZLVWRPWnRwMmRQRlNQQjktMFl0SmZQZC1IcHpTcHdneGJXY0pkUTZrcGVtTnNtX3U4NjczUmtralNITnhDUFFhNC1qWkYxWTVqcWdJVkQxZmlVNktuaHFWRzVCUjJ6b2ZPUG1DMA?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Flock",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 400.0,
-      "unit": "people",
-      "raw_text": "Flock announces layoffs, nearly 400 positions gone, citing \u2018most challenging year\u2019 it\u2019s had - WSB-TV",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "befcf69d5cd72bf5",
-      "ts": "2026-12-02T08:00:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZkczUkNUZjlwb2JXbGtjY216TTM5NXVpSmI0UXZ3bXppTlhkZ3dtRldtZU9hSnBONmNsbW5WNnl0U0dRbEdNcnh4d0paVUJ6MExSX0JnQXMyVFNZazVzak9UTXZEeVAzVGhJMnRTdk8yR1N5Q19oeHQ1RGdYQ245TWVnTTdOZDFkTTdaWDhYRkcxNldFaGpzWl95RDNUN1RVcG9obTFWdHVFUzdzMUppUg?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Amazon",
-        "ticker": null,
-        "industry": null,
-        "sector": "Retail",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 1000.0,
-      "unit": "people",
-      "raw_text": "Amazon Announces Fresh Layoffs, Cuts 1,000 Roles In Kindle, Books And HR Teams",
-      "tags": [
-        "layoff",
-        "retail"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "d5294c6a57f48876",
-      "ts": "2026-12-01T08:00:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMHdqQTFhdm9LRGNETG1ENUpxT0lwQWJLbzVfYm9hMXdTRE9KQng3dm11SndJaUQ1S290VDJ0RmY0UUctWjFPaU9TZngzeU1GYkxMUDgzeVZwLVJPbXlIclJUY1dQQmFwbjdkSlBDaXNjUDk3NU03RWJtaVUwZWREZHZFVlJqRkZlWVZOMHBuTTB4d1k?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Stillwater Medical",
-        "ticker": null,
-        "industry": null,
-        "sector": "Healthcare",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 44.0,
-      "unit": "people",
-      "raw_text": "Stillwater Medical announce layoffs to 44 positions amid financial pressure",
-      "tags": [
-        "layoff",
-        "healthcare"
       ],
       "extras": {}
     },
@@ -2788,7 +2807,7 @@
     }
   ],
   "sector_matrix": {
-    "generated_at": "2026-12-16T05:40:28.815462Z",
+    "generated_at": "2026-12-16T16:49:34.116594Z",
     "cells": [
       {
         "sector": "Technology",
@@ -2802,20 +2821,20 @@
       {
         "sector": "Technology",
         "signal_type": "posting",
-        "count_7d": 1875,
-        "count_30d": 2650,
+        "count_7d": 1870,
+        "count_30d": 2637,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 50.54
+        "z_score": 50.58
       },
       {
         "sector": "Technology",
         "signal_type": "exec_move",
         "count_7d": 1,
-        "count_30d": 5,
+        "count_30d": 4,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": -0.15
+        "z_score": 0.07
       },
       {
         "sector": "Technology",
@@ -2847,11 +2866,11 @@
       {
         "sector": "Finance",
         "signal_type": "posting",
-        "count_7d": 159,
-        "count_30d": 323,
+        "count_7d": 156,
+        "count_30d": 319,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 9.63
+        "z_score": 9.45
       },
       {
         "sector": "Finance",
@@ -2865,11 +2884,11 @@
       {
         "sector": "Finance",
         "signal_type": "funding",
-        "count_7d": 0,
-        "count_30d": 0,
-        "magnitude_7d": null,
+        "count_7d": 1,
+        "count_30d": 1,
+        "magnitude_7d": 56000000.0,
         "magnitude_30d": null,
-        "z_score": null
+        "z_score": 0.77
       },
       {
         "sector": "Finance",
@@ -2884,19 +2903,19 @@
         "sector": "Healthcare",
         "signal_type": "layoff",
         "count_7d": 0,
-        "count_30d": 2,
+        "count_30d": 4,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": -0.47
+        "z_score": -0.93
       },
       {
         "sector": "Healthcare",
         "signal_type": "posting",
-        "count_7d": 32,
-        "count_30d": 165,
+        "count_7d": 28,
+        "count_30d": 162,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": -1.05
+        "z_score": -1.59
       },
       {
         "sector": "Healthcare",
@@ -2910,11 +2929,11 @@
       {
         "sector": "Healthcare",
         "signal_type": "funding",
-        "count_7d": 1,
-        "count_30d": 1,
+        "count_7d": 0,
+        "count_30d": 0,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 0.77
+        "z_score": null
       },
       {
         "sector": "Healthcare",
@@ -2937,11 +2956,11 @@
       {
         "sector": "CPG",
         "signal_type": "posting",
-        "count_7d": 1,
-        "count_30d": 4,
+        "count_7d": 2,
+        "count_30d": 5,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 0.07
+        "z_score": 0.77
       },
       {
         "sector": "CPG",
@@ -2973,11 +2992,11 @@
       {
         "sector": "Manufacturing",
         "signal_type": "layoff",
-        "count_7d": 2,
+        "count_7d": 1,
         "count_30d": 4,
-        "magnitude_7d": 3335.0,
+        "magnitude_7d": 835.0,
         "magnitude_30d": null,
-        "z_score": 1.07
+        "z_score": 0.07
       },
       {
         "sector": "Manufacturing",
@@ -3063,20 +3082,20 @@
       {
         "sector": "Media",
         "signal_type": "layoff",
-        "count_7d": 1,
+        "count_7d": 0,
         "count_30d": 1,
-        "magnitude_7d": 400.0,
+        "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 0.77
+        "z_score": -0.23
       },
       {
         "sector": "Media",
         "signal_type": "posting",
-        "count_7d": 117,
-        "count_30d": 183,
+        "count_7d": 115,
+        "count_30d": 181,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 11.37
+        "z_score": 11.2
       },
       {
         "sector": "Media",
@@ -3090,11 +3109,11 @@
       {
         "sector": "Media",
         "signal_type": "funding",
-        "count_7d": 0,
-        "count_30d": 0,
+        "count_7d": 1,
+        "count_30d": 1,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": null
+        "z_score": 0.77
       },
       {
         "sector": "Media",
@@ -3315,11 +3334,11 @@
       {
         "sector": "Telecom",
         "signal_type": "funding",
-        "count_7d": 1,
-        "count_30d": 1,
+        "count_7d": 0,
+        "count_30d": 0,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 0.77
+        "z_score": null
       },
       {
         "sector": "Telecom",
@@ -3334,11 +3353,11 @@
   },
   "layoff_pulse": {
     "events_7d": 5,
-    "events_30d": 33,
+    "events_30d": 39,
     "events_prev_30d": 6,
-    "companies_30d": 30,
-    "disclosed_jobs_30d": 9345,
-    "disclosed_events_30d": 18,
+    "companies_30d": 34,
+    "disclosed_jobs_30d": 10069,
+    "disclosed_events_30d": 21,
     "warn_events_30d": 10,
     "warn_events_total": 79,
     "top_events": [
@@ -3389,10 +3408,10 @@
         "extras": {}
       },
       {
-        "id": "befcf69d5cd72bf5",
+        "id": "6bcae4dc781354d7",
         "ts": "2026-12-02T08:00:00Z",
         "source": "news_layoffs",
-        "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZkczUkNUZjlwb2JXbGtjY216TTM5NXVpSmI0UXZ3bXppTlhkZ3dtRldtZU9hSnBONmNsbW5WNnl0U0dRbEdNcnh4d0paVUJ6MExSX0JnQXMyVFNZazVzak9UTXZEeVAzVGhJMnRTdk8yR1N5Q19oeHQ1RGdYQ245TWVnTTdOZDFkTTdaWDhYRkcxNldFaGpzWl95RDNUN1RVcG9obTFWdHVFUzdzMUppUg?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZloteEI3b0xrdXpFaHF5TXphYlVDS2tiNEVRVWNFRjRaV19SaVRSd3dZOXQtSGtKcUV4emlmWjkwUUtnRnp0andBdDdGX1JYaGVKOFc0RlUtdVF2M3ROMncxd3R3S0dvWEI2V3ZiX3c3cmZmdmtZd1p3eWZPVzNDODZVRTEyLWJiczFIVzVNU05ocXRRQmtNVjdJWmpIbVYtcmVzUHRETVk4QWttd3hDbnZqRktsM1p6NDZDVnI1RDNuN29sdHhhSWhudDlPU0xrRUhwYldGVUNDeGFvQlHSAeMBQVVfeXFMTXRySmlPR0NjdWRwYmg2LXp5RV9VdElUOEVLWjhPUU9DeFJicFFHMVJCckxzMDBNYjJnakpuWXRkaXNvcU16RHgxT181R3ZtSXZoOGYzM2xHQzFXeUs5dGd1aUd0SldpcE1na2daYzE5cGRmMjZ2enJWY0hLOHdkZzl0bW5JUk5NWUlGbmcxUk9ZQXlTU2FFdEp4R0Fka0FsMDBjNjVtVThDeXZuZ3RNMkxCeGZ6S2xIY2hoa2xlcjJUTzh4TS1GU05wc295SEE1NzJBMnZReC15X3lkcmU0bWtmcUU?oc=5",
         "type": "layoff",
         "company": {
           "name": "Amazon",
@@ -3404,7 +3423,7 @@
         },
         "magnitude": 1000.0,
         "unit": "people",
-        "raw_text": "Amazon Announces Fresh Layoffs, Cuts 1,000 Roles In Kindle, Books And HR Teams",
+        "raw_text": "Amazon cuts nearly 1,000 jobs, employees say repeated layoffs are hurting morale",
         "tags": [
           "layoff",
           "retail"
@@ -3510,41 +3529,35 @@
         }
       },
       {
-        "id": "d4fe5c06c401c55a",
-        "ts": "2026-11-23T00:00:00Z",
-        "source": "state_warn",
-        "source_url": "https://data.texas.gov/d/8w53-c4f6",
+        "id": "09d2a05e69f46c56",
+        "ts": "2026-11-27T08:00:00Z",
+        "source": "news_layoffs",
+        "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeXlXbHhtQzQxRWRhZWlJelR4ekhheXFrcUJ2aHl2OGlzdmNKdjBDREV4ZEQ1QlF2djhBZC1fOWtxR1UtR2lpSUZvblVMWTV0QU9HMm5DMS1PMXlMMk1sVmhKVlBiR3cxeUdVNWJnTzNKcFMwQlhwZVBmdTZNaXRGRGY5TGowT3BFWlEzZzc2T0VBejBWMm9PS25KYWhCSTU4TEk1X1VFeEtsWlZjUFV6RHp5YWZvcG5ORzJmRVB4bGhFLUNvSmZ5N2RiX1NueW8xWFNCSHdrWUEwa18tRFZ4N2V30gHnAUFVX3lxTE9ObUZ5QmVHUGt0VV9WbkN4Z0pnNVhlQXBxQ19yRlpGUGVkT20weVp4QWExd0g3QWtTT21hRjRVQ1A4c29RdWtCVHdjMDA2cmNac3RlRXFsZGZTUllNdExueXYycjBxbGN6TGZjTGk3anpGemJ5UVo5MXlNM0NlOUZzcmNZck5PUzJmN0I0eWRpbVNLRTEtWmxlZXc5M3ItN3hPOVNoVS1zM29DRjBQUWRhWEY4TkttaG9xdTNEWkYzZDYwbFJoVGNmNnRXWmZYLVFEQnFDdmhIVXJtU2hGREJzRy1mX0xlcw?oc=5",
         "type": "layoff",
         "company": {
-          "name": "CPC Special Logistics West, LLC",
+          "name": "Swiggy's Instamart",
           "ticker": null,
           "industry": null,
-          "sector": "Logistics",
-          "hq_region": "TX",
+          "sector": "Other",
+          "hq_region": null,
           "size_band": "unknown"
         },
-        "magnitude": 153.0,
+        "magnitude": 340.0,
         "unit": "people",
-        "raw_text": "CPC Special Logistics West, LLC filed a WARN notice for 153 jobs in Waxahachie, TX.",
+        "raw_text": "Swiggy's Instamart to cut 340 jobs as AI adoption reshapes operations",
         "tags": [
           "layoff",
-          "warn",
-          "tx",
-          "logistics"
+          "other"
         ],
-        "extras": {
-          "state": "TX",
-          "city": "Waxahachie",
-          "warn": true
-        }
+        "extras": {}
       }
     ],
     "by_sector_30d": {
-      "Other": 14,
+      "Other": 18,
       "Logistics": 5,
+      "Healthcare": 4,
       "Manufacturing": 4,
       "Retail": 3,
-      "Healthcare": 2,
       "Technology": 2,
       "Media": 1,
       "Finance": 1,
