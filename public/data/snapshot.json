@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T04:27:17.829874Z",
+  "generated_at": "2026-12-18T12:10:23.813858Z",
   "next_ingest_at": null,
-  "total_events": 4206,
-  "events_7d": 1616,
+  "total_events": 4204,
+  "events_7d": 1621,
   "sources": [
     {
       "source": "greenhouse",
@@ -10,9 +10,9 @@
       "url": "https://boards-api.greenhouse.io",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-18T04:27:17.948444Z",
-      "last_attempted": "2026-12-18T04:27:17.948444Z",
-      "record_count": 3679,
+      "last_ok": "2026-12-18T12:10:23.903860Z",
+      "last_attempted": "2026-12-18T12:10:23.903860Z",
+      "record_count": 3681,
       "ok": true,
       "errors": [
         "DoorDash (doordash): GET https://boards-api.greenhouse.io/v1/boards/doordash/jobs failed: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/doordash/jobs?content=true'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
@@ -32,8 +32,8 @@
       "url": "https://api.lever.co/v0/postings",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-18T04:27:46.111270Z",
-      "last_attempted": "2026-12-18T04:27:46.111270Z",
+      "last_ok": "2026-12-18T12:10:49.035620Z",
+      "last_attempted": "2026-12-18T12:10:49.035620Z",
       "record_count": 0,
       "ok": true,
       "errors": [
@@ -49,9 +49,9 @@
       "url": "https://api.ashbyhq.com/posting-api",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-18T04:27:55.826659Z",
-      "last_attempted": "2026-12-18T04:27:55.826659Z",
-      "record_count": 183,
+      "last_ok": "2026-12-18T12:11:08.280226Z",
+      "last_attempted": "2026-12-18T12:11:08.280226Z",
+      "record_count": 184,
       "ok": true,
       "errors": [
         "Replicate (replicate): GET https://api.ashbyhq.com/posting-api/job-board/replicate failed: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/replicate'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
@@ -64,8 +64,8 @@
       "url": "https://techcrunch.com/tag/layoffs/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-18T04:27:59.598990Z",
-      "last_attempted": "2026-12-18T04:27:59.598990Z",
+      "last_ok": "2026-12-18T12:11:12.013226Z",
+      "last_attempted": "2026-12-18T12:11:12.013226Z",
       "record_count": 1,
       "ok": true,
       "errors": []
@@ -76,11 +76,13 @@
       "url": "https://news.google.com/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-18T04:27:59.918010Z",
-      "last_attempted": "2026-12-18T04:27:59.918010Z",
-      "record_count": 43,
+      "last_ok": "2026-12-18T12:11:12.392509Z",
+      "last_attempted": "2026-12-18T12:11:12.392509Z",
+      "record_count": 27,
       "ok": true,
-      "errors": []
+      "errors": [
+        "'company layoffs announced': Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=company+layoffs+announced+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+      ]
     },
     {
       "source": "state_warn",
@@ -88,8 +90,8 @@
       "url": "https://data.texas.gov/d/8w53-c4f6",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-18T04:28:03.040530Z",
-      "last_attempted": "2026-12-18T04:28:03.040530Z",
+      "last_ok": "2026-12-18T12:11:15.357365Z",
+      "last_attempted": "2026-12-18T12:11:15.357365Z",
       "record_count": 78,
       "ok": true,
       "errors": []
@@ -100,8 +102,8 @@
       "url": "https://techcrunch.com/category/venture/feed/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-18T04:28:04.634016Z",
-      "last_attempted": "2026-12-18T04:28:04.634016Z",
+      "last_ok": "2026-12-18T12:11:16.568111Z",
+      "last_attempted": "2026-12-18T12:11:16.568111Z",
       "record_count": 15,
       "ok": true,
       "errors": []
@@ -112,9 +114,9 @@
       "url": "https://efts.sec.gov/LATEST/search-index",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-18T04:28:05.661849Z",
-      "last_attempted": "2026-12-18T04:28:05.661849Z",
-      "record_count": 117,
+      "last_ok": "2026-12-18T12:11:17.055193Z",
+      "last_attempted": "2026-12-18T12:11:17.055193Z",
+      "record_count": 122,
       "ok": true,
       "errors": []
     },
@@ -124,8 +126,8 @@
       "url": "https://www.bls.gov/oes/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-18T04:28:06.486228Z",
-      "last_attempted": "2026-12-18T04:28:06.486228Z",
+      "last_ok": "2026-12-18T12:11:18.966377Z",
+      "last_attempted": "2026-12-18T12:11:18.966377Z",
       "record_count": 24,
       "ok": true,
       "errors": []
@@ -136,8 +138,8 @@
       "url": "https://www.bls.gov/ces/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-18T04:28:06.843766Z",
-      "last_attempted": "2026-12-18T04:28:06.843766Z",
+      "last_ok": "2026-12-18T12:11:19.312633Z",
+      "last_attempted": "2026-12-18T12:11:19.312633Z",
       "record_count": 48,
       "ok": true,
       "errors": []
@@ -148,8 +150,8 @@
       "url": "https://www.bls.gov/developers/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-18T04:28:07.060125Z",
-      "last_attempted": "2026-12-18T04:28:07.060125Z",
+      "last_ok": "2026-12-18T12:11:19.437259Z",
+      "last_attempted": "2026-12-18T12:11:19.437259Z",
       "record_count": 30,
       "ok": true,
       "errors": []
@@ -157,13 +159,13 @@
   ],
   "recent_signals": [
     {
-      "id": "ede045a6255c7a5e",
-      "ts": "2026-12-17T22:57:19-05:00",
+      "id": "67ac83a94b732444",
+      "ts": "2026-12-18T07:10:01-05:00",
       "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8476108?gh_jid=8476108",
+      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002",
       "type": "posting",
       "company": {
-        "name": "Airbnb",
+        "name": "GitLab",
         "ticker": null,
         "industry": null,
         "sector": "Technology",
@@ -172,26 +174,32 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Airbnb | Marketing Lead, APAC ( Strategy & Operations) | Singapore",
+      "raw_text": "GitLab | Intermediate Backend Engineer (Python), AI Platform: Evaluations | Remote, Canada; Remote, United States",
       "tags": [
         "hiring",
         "greenhouse",
-        "technology"
+        "technology",
+        "Software Engineering"
       ],
       "extras": {
-        "role": "Marketing Lead, APAC ( Strategy & Operations)",
-        "location": "Singapore",
-        "seniority": "lead"
+        "role": "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
+        "location": "Remote, Canada; Remote, United States",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "mid",
+        "stack": [
+          "python"
+        ]
       }
     },
     {
-      "id": "9305025ba5c0b06f",
-      "ts": "2026-12-17T21:33:30-05:00",
+      "id": "0a76001d9ced0e87",
+      "ts": "2026-12-18T07:06:58-05:00",
       "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8498326?gh_jid=8498326",
+      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8976624002",
       "type": "posting",
       "company": {
-        "name": "Airbnb",
+        "name": "GitLab",
         "ticker": null,
         "industry": null,
         "sector": "Technology",
@@ -200,7 +208,133 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Airbnb | Business Operations and Growth Lead | Japan",
+      "raw_text": "GitLab | Engineering Manager, Gitlab Ecosystem | Remote, United Kingdom",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Engineering Management"
+      ],
+      "extras": {
+        "role": "Engineering Manager, Gitlab Ecosystem",
+        "location": "Remote, United Kingdom",
+        "function": "Engineering Management",
+        "soc": "11-9041",
+        "seniority": "manager",
+        "stack": [
+          "rust"
+        ]
+      }
+    },
+    {
+      "id": "7e8671b883ccfbc0",
+      "ts": "2026-12-18T07:02:04-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8303985?t=gh_src=&gh_jid=8303985",
+      "type": "posting",
+      "company": {
+        "name": "Robinhood",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": "IL",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Robinhood | Senior Manager, Strategic Partnerships & Integrations | Chicago, IL; Clearwater, FL; Westlake, TX",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance",
+        "IL"
+      ],
+      "extras": {
+        "role": "Senior Manager, Strategic Partnerships & Integrations",
+        "location": "Chicago, IL; Clearwater, FL; Westlake, TX",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "02d66bdcf3900ce3",
+      "ts": "2026-12-18T06:58:39-05:00",
+      "source": "greenhouse",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8468513",
+      "type": "posting",
+      "company": {
+        "name": "Stripe",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Stripe | Business Systems Engineer, ProServ Operations | Dublin",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Business Systems Engineer, ProServ Operations",
+        "location": "Dublin",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "5db0b52921f06ec1",
+      "ts": "2026-12-18T06:53:10-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/7997547?t=gh_src=&gh_jid=7997547",
+      "type": "posting",
+      "company": {
+        "name": "Robinhood",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Robinhood | Assistant General Counsel, Derivatives | Menlo Park, CA; New York, NY; Washington, DC",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance",
+        "CA",
+        "Legal / Compliance"
+      ],
+      "extras": {
+        "role": "Assistant General Counsel, Derivatives",
+        "location": "Menlo Park, CA; New York, NY; Washington, DC",
+        "function": "Legal / Compliance",
+        "soc": "23-1011",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "b94218f61126c741",
+      "ts": "2026-12-18T04:57:33-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/figma/jobs/6295398004?gh_jid=6295398004",
+      "type": "posting",
+      "company": {
+        "name": "Figma",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Figma | Sales Operations Manager (London, United Kingdom) | London, England",
       "tags": [
         "hiring",
         "greenhouse",
@@ -208,16 +342,227 @@
         "Operations"
       ],
       "extras": {
-        "role": "Business Operations and Growth Lead",
-        "location": "Japan",
+        "role": "Sales Operations Manager (London, United Kingdom)",
+        "location": "London, England",
         "function": "Operations",
         "soc": "11-1021",
+        "seniority": "manager"
+      }
+    },
+    {
+      "id": "1d4a96d1a5ea15a8",
+      "ts": "2026-12-18T04:41:43-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8725981002",
+      "type": "posting",
+      "company": {
+        "name": "GitLab",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "GitLab | Senior Engagement Manager, PS Sales - DACH | Remote, Austria; Remote, Germany",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Senior Engagement Manager, PS Sales - DACH",
+        "location": "Remote, Austria; Remote, Germany",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "fa7038ba1b7d287c",
+      "ts": "2026-12-18T09:34:30.790000Z",
+      "source": "ashby",
+      "source_url": "https://jobs.ashbyhq.com/Perplexity/cb38c5e7-b3ec-449c-ab4b-b749cc735863",
+      "type": "posting",
+      "company": {
+        "name": "Perplexity AI",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "NY",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Perplexity AI | Sr. Technical Recruiter | New York City | Recruiting",
+      "tags": [
+        "hiring",
+        "ashby",
+        "technology",
+        "NY",
+        "People / HR / Recruiting"
+      ],
+      "extras": {
+        "role": "Sr. Technical Recruiter",
+        "location": "New York City",
+        "department": "Recruiting",
+        "employment_type": "FullTime",
+        "function": "People / HR / Recruiting",
+        "soc": "13-1071",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "3ad331b2ab4dbe49",
+      "ts": "2026-12-18T04:32:32-05:00",
+      "source": "greenhouse",
+      "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430190",
+      "type": "posting",
+      "company": {
+        "name": "Pinterest",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Pinterest | Payroll Analyst, EMEA & APAC | Dublin, IE",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Payroll Analyst, EMEA & APAC",
+        "location": "Dublin, IE",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "0083d8a0d27760fc",
+      "ts": "2026-12-18T04:10:26-05:00",
+      "source": "greenhouse",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8466019",
+      "type": "posting",
+      "company": {
+        "name": "Stripe",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Stripe | Commercial Counsel | Singapore , Australia , Tokyo",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Commercial Counsel",
+        "location": "Singapore , Australia , Tokyo",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "44e6e8f5abe84efb",
+      "ts": "2026-12-18T03:48:07-05:00",
+      "source": "greenhouse",
+      "source_url": "https://careers.airbnb.com/positions/8336959?gh_jid=8336959",
+      "type": "posting",
+      "company": {
+        "name": "Airbnb",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Airbnb | Team Lead, Account Management | London, United Kingdom",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Engineering Management"
+      ],
+      "extras": {
+        "role": "Team Lead, Account Management",
+        "location": "London, United Kingdom",
+        "function": "Engineering Management",
+        "soc": "11-9041",
         "seniority": "lead"
       }
     },
     {
+      "id": "c52c71bea78456a8",
+      "ts": "2026-12-18T03:36:37-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8930224002",
+      "type": "posting",
+      "company": {
+        "name": "GitLab",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "GitLab | Staff Software Engineer, Security Platform: Authentication | Bangalore, India",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Staff Software Engineer, Security Platform: Authentication",
+        "location": "Bangalore, India",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "staff"
+      }
+    },
+    {
+      "id": "355a49a017adb0f2",
+      "ts": "2026-12-18T03:25:04-05:00",
+      "source": "greenhouse",
+      "source_url": "https://careers.airbnb.com/positions/8496460?gh_jid=8496460",
+      "type": "posting",
+      "company": {
+        "name": "Airbnb",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Airbnb | Account Executive, Hotels | Sydney, Australia",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Sales"
+      ],
+      "extras": {
+        "role": "Account Executive, Hotels",
+        "location": "Sydney, Australia",
+        "function": "Sales",
+        "soc": "41-3091",
+        "seniority": "mid"
+      }
+    },
+    {
       "id": "e53e135355e88939",
-      "ts": "2026-12-17T20:51:30-05:00",
+      "ts": "2026-12-18T03:14:11-05:00",
       "source": "greenhouse",
       "source_url": "https://careers.airbnb.com/positions/8490917?gh_jid=8490917",
       "type": "posting",
@@ -231,152 +576,144 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Airbnb | Marketing Program Manager Lead, APAC | Singapore",
+      "raw_text": "Airbnb | Lead Program Manager, Marketing, APAC | Singapore",
       "tags": [
         "hiring",
         "greenhouse",
         "technology"
       ],
       "extras": {
-        "role": "Marketing Program Manager Lead, APAC",
+        "role": "Lead Program Manager, Marketing, APAC",
         "location": "Singapore",
         "seniority": "manager"
       }
     },
     {
-      "id": "44393ad6132bcd41",
-      "ts": "2026-12-17T20:42:23-05:00",
+      "id": "8193630c58da83d2",
+      "ts": "2026-12-18T03:02:31-05:00",
       "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8355470?gh_jid=8355470",
-      "type": "posting",
-      "company": {
-        "name": "Cloudflare",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Cloudflare | Senior Territory Account Executive, iGaming (ASEAN) - 2027 | Hybrid",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Sales"
-      ],
-      "extras": {
-        "role": "Senior Territory Account Executive, iGaming (ASEAN) - 2027",
-        "location": "Hybrid",
-        "function": "Sales",
-        "soc": "41-3091",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "18a640d97e188190",
-      "ts": "2026-12-17T20:35:38-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8466464?gh_jid=8466464",
-      "type": "posting",
-      "company": {
-        "name": "Cloudflare",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Cloudflare | Presales Customer Engineer (based in New Zealand) | Distributed",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology"
-      ],
-      "extras": {
-        "role": "Presales Customer Engineer (based in New Zealand)",
-        "location": "Distributed",
-        "seniority": "mid",
-        "stack": [
-          "go"
-        ]
-      }
-    },
-    {
-      "id": "92e36acdd396ecb2",
-      "ts": "2026-12-17T20:34:36-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8329091?t=gh_src=&gh_jid=8329091",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8496628?t=gh_src=&gh_jid=8496628",
       "type": "posting",
       "company": {
         "name": "Robinhood",
         "ticker": null,
         "industry": null,
         "sector": "Finance",
-        "hq_region": "CA",
+        "hq_region": null,
         "size_band": "unknown"
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Robinhood | Software Engineer, Developer Infrastructure | Menlo Park, CA",
+      "raw_text": "Robinhood | Software Developer, Compute | Toronto, Canada",
       "tags": [
         "hiring",
         "greenhouse",
         "finance",
-        "CA",
         "Software Engineering"
       ],
       "extras": {
-        "role": "Software Engineer, Developer Infrastructure",
-        "location": "Menlo Park, CA",
+        "role": "Software Developer, Compute",
+        "location": "Toronto, Canada",
         "function": "Software Engineering",
         "soc": "15-1252",
+        "seniority": "mid",
+        "stack": [
+          "kubernetes"
+        ]
+      }
+    },
+    {
+      "id": "9545356ea69aa096",
+      "ts": "2026-12-18T02:18:21-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8311376?gh_jid=8311376",
+      "type": "posting",
+      "company": {
+        "name": "Cloudflare",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Cloudflare | Network Operations Engineer | Hybrid",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Network Operations Engineer",
+        "location": "Hybrid",
         "seniority": "mid"
       }
     },
     {
-      "id": "6a957506572e2686",
-      "ts": "2026-12-17T20:32:25-05:00",
+      "id": "8397eb1f3773bb49",
+      "ts": "2026-12-18T02:00:03-05:00",
       "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5491596008",
+      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5412724008",
       "type": "posting",
       "company": {
         "name": "Anthropic",
         "ticker": null,
         "industry": null,
         "sector": "Technology",
-        "hq_region": "CA",
+        "hq_region": null,
         "size_band": "unknown"
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Anthropic | Incentive Operations Manager | San Francisco, CA | New York City, NY",
+      "raw_text": "Anthropic | Head of APAC Recruiting | Sydney, Australia",
       "tags": [
         "hiring",
         "greenhouse",
         "technology",
-        "CA",
-        "Operations"
+        "People / HR / Recruiting"
       ],
       "extras": {
-        "role": "Incentive Operations Manager",
-        "location": "San Francisco, CA | New York City, NY",
-        "function": "Operations",
-        "soc": "11-1021",
-        "seniority": "manager",
-        "stack": [
-          "rest"
-        ]
+        "role": "Head of APAC Recruiting",
+        "location": "Sydney, Australia",
+        "function": "People / HR / Recruiting",
+        "soc": "13-1071",
+        "seniority": "mid"
       }
     },
     {
-      "id": "d1300ba5cff0dc44",
-      "ts": "2026-12-17T20:12:19-05:00",
+      "id": "cc732a320d6ac3e8",
+      "ts": "2026-12-18T01:12:18-05:00",
       "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8382057?gh_jid=8382057",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8140704?gh_jid=8140704",
+      "type": "posting",
+      "company": {
+        "name": "Cloudflare",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Cloudflare | Manager, Presales Customer Engineering | Hybrid",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Manager, Presales Customer Engineering",
+        "location": "Hybrid",
+        "seniority": "manager"
+      }
+    },
+    {
+      "id": "9305025ba5c0b06f",
+      "ts": "2026-12-18T01:08:11-05:00",
+      "source": "greenhouse",
+      "source_url": "https://careers.airbnb.com/positions/8498326?gh_jid=8498326",
       "type": "posting",
       "company": {
         "name": "Airbnb",
@@ -388,395 +725,386 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Airbnb | Market Manager, Indonesia | Bali, Indonesia",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology"
-      ],
-      "extras": {
-        "role": "Market Manager, Indonesia",
-        "location": "Bali, Indonesia",
-        "seniority": "manager"
-      }
-    },
-    {
-      "id": "da641a6eba74f430",
-      "ts": "2026-12-17T20:08:10-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5506708008",
-      "type": "posting",
-      "company": {
-        "name": "Anthropic",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Anthropic | GTM Strategy & Ops, Frontier - Market Intelligence | San Francisco, CA",
+      "raw_text": "Airbnb | Business Operations and Growth Lead | Tokyo, Japan",
       "tags": [
         "hiring",
         "greenhouse",
         "technology",
-        "CA"
+        "Operations"
       ],
       "extras": {
-        "role": "GTM Strategy & Ops, Frontier - Market Intelligence",
-        "location": "San Francisco, CA",
-        "seniority": "mid"
+        "role": "Business Operations and Growth Lead",
+        "location": "Tokyo, Japan",
+        "function": "Operations",
+        "soc": "11-1021",
+        "seniority": "lead"
       }
     },
     {
-      "id": "d223814c9a071224",
-      "ts": "2026-12-17T19:30:30-05:00",
+      "id": "647aca98e3cab550",
+      "ts": "2026-12-18T00:51:47-05:00",
       "source": "greenhouse",
-      "source_url": "https://www.coinbase.com/careers/positions/8485330?gh_jid=8485330",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8484185?gh_jid=8484185",
       "type": "posting",
       "company": {
-        "name": "Coinbase",
+        "name": "Cloudflare",
         "ticker": null,
         "industry": null,
-        "sector": "Finance",
+        "sector": "Technology",
         "hq_region": null,
         "size_band": "unknown"
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Coinbase | Senior Manager, US Policy | Remote - USA",
+      "raw_text": "Cloudflare | Senior Territory Account Executive, iGaming (Taiwan) | Hybrid",
       "tags": [
         "hiring",
         "greenhouse",
-        "finance"
-      ],
-      "extras": {
-        "role": "Senior Manager, US Policy",
-        "location": "Remote - USA",
-        "seniority": "senior",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "4a8d7434e070cc55",
-      "ts": "2026-12-17T19:13:07-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8444116",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "NY",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Client Account Executive, Mid-Market (B2C Services) | New York City, NY",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "NY",
+        "technology",
         "Sales"
       ],
       "extras": {
-        "role": "Client Account Executive, Mid-Market (B2C Services)",
-        "location": "New York City, NY",
-        "function": "Sales",
-        "soc": "41-3091",
-        "seniority": "mid"
-      }
-    },
-    {
-      "id": "81c9e82e89fca53d",
-      "ts": "2026-12-17T19:13:07-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8329278",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Client Account Manager, Startups | San Francisco, CA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "CA",
-        "Customer Success"
-      ],
-      "extras": {
-        "role": "Client Account Manager, Startups",
-        "location": "San Francisco, CA",
-        "function": "Customer Success",
-        "soc": "13-1161",
-        "seniority": "manager"
-      }
-    },
-    {
-      "id": "b9d5d8732fa6b420",
-      "ts": "2026-12-17T19:13:07-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8429659",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "NY",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Director, Mid-Market Sales (B2B Services) | New York City, NY",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "NY",
-        "Engineering Management"
-      ],
-      "extras": {
-        "role": "Director, Mid-Market Sales (B2B Services)",
-        "location": "New York City, NY",
-        "function": "Engineering Management",
-        "soc": "11-9041",
-        "seniority": "director"
-      }
-    },
-    {
-      "id": "7c60385633e2274c",
-      "ts": "2026-12-17T19:13:07-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8429734",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Director, Mid-Market Sales (B2B Services) | San Francisco, CA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "CA",
-        "Engineering Management"
-      ],
-      "extras": {
-        "role": "Director, Mid-Market Sales (B2B Services)",
-        "location": "San Francisco, CA",
-        "function": "Engineering Management",
-        "soc": "11-9041",
-        "seniority": "director"
-      }
-    },
-    {
-      "id": "b04aff4c9b900f5b",
-      "ts": "2026-12-17T19:13:07-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8429757",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Director, Mid-Market Sales (Signature Goods) | San Francisco, CA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "CA",
-        "Engineering Management"
-      ],
-      "extras": {
-        "role": "Director, Mid-Market Sales (Signature Goods)",
-        "location": "San Francisco, CA",
-        "function": "Engineering Management",
-        "soc": "11-9041",
-        "seniority": "director"
-      }
-    },
-    {
-      "id": "fc1d360e79b18c9a",
-      "ts": "2026-12-17T19:13:07-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8429663",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "NY",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Director, Mid-Market Sales (Signature Goods) | New York City, NY",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "NY",
-        "Engineering Management"
-      ],
-      "extras": {
-        "role": "Director, Mid-Market Sales (Signature Goods)",
-        "location": "New York City, NY",
-        "function": "Engineering Management",
-        "soc": "11-9041",
-        "seniority": "director"
-      }
-    },
-    {
-      "id": "eb6a6cf96331a488",
-      "ts": "2026-12-17T19:13:07-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8448397",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Client Account Executive, Mid-Market (B2C Services) | Los Angeles, CA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "CA",
-        "Sales"
-      ],
-      "extras": {
-        "role": "Senior Client Account Executive, Mid-Market (B2C Services)",
-        "location": "Los Angeles, CA",
+        "role": "Senior Territory Account Executive, iGaming (Taiwan)",
+        "location": "Hybrid",
         "function": "Sales",
         "soc": "41-3091",
         "seniority": "senior"
       }
     },
     {
-      "id": "cfc533eaa7cd765e",
-      "ts": "2026-12-17T19:13:07-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8444505",
-      "type": "posting",
+      "id": "f96f7e6018a7f9d7",
+      "ts": "2026-12-18T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171113&type=&dateb=&owner=include&count=40",
+      "type": "funding",
       "company": {
-        "name": "Reddit",
+        "name": "Maine Hospitality Collective LLC",
         "ticker": null,
         "industry": null,
-        "sector": "Media",
-        "hq_region": "NY",
+        "sector": "Hospitality",
+        "hq_region": null,
         "size_band": "unknown"
       },
       "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Client Account Executive, Mid-Market (Shopping Goods) | New York City, NY",
+      "unit": null,
+      "raw_text": "Maine Hospitality Collective LLC filed a Form D securities offering with the SEC on 2026-12-18.",
       "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "NY",
-        "Sales"
+        "funding",
+        "form_d",
+        "hospitality"
       ],
       "extras": {
-        "role": "Senior Client Account Executive, Mid-Market (Shopping Goods)",
-        "location": "New York City, NY",
-        "function": "Sales",
-        "soc": "41-3091",
-        "seniority": "senior"
+        "adsh": "0002171113-26-000001",
+        "cik": "0002171113",
+        "file_date": "2026-12-18"
       }
     },
     {
-      "id": "1748a50aa33dc7c3",
-      "ts": "2026-12-17T19:13:07-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8442276",
-      "type": "posting",
+      "id": "afa826115b24b3c5",
+      "ts": "2026-12-18T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171093&type=&dateb=&owner=include&count=40",
+      "type": "funding",
       "company": {
-        "name": "Reddit",
+        "name": "nudaLabs, LLC",
         "ticker": null,
         "industry": null,
-        "sector": "Media",
-        "hq_region": "NY",
+        "sector": "Other",
+        "hq_region": null,
         "size_band": "unknown"
       },
       "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Client Account Manager, App Dev Enterprise | New York City, NY",
+      "unit": null,
+      "raw_text": "nudaLabs, LLC filed a Form D securities offering with the SEC on 2026-12-18.",
       "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "NY",
-        "Customer Success"
+        "funding",
+        "form_d",
+        "other"
       ],
       "extras": {
-        "role": "Senior Client Account Manager, App Dev Enterprise",
-        "location": "New York City, NY",
-        "function": "Customer Success",
-        "soc": "13-1161",
-        "seniority": "senior"
+        "adsh": "0002171093-26-000001",
+        "cik": "0002171093",
+        "file_date": "2026-12-18"
       }
     },
     {
-      "id": "30cf20f07f53e250",
-      "ts": "2026-12-17T19:13:07-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8351484",
-      "type": "posting",
+      "id": "cc97f191cbf56a79",
+      "ts": "2026-12-18T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171081&type=&dateb=&owner=include&count=40",
+      "type": "funding",
       "company": {
-        "name": "Reddit",
+        "name": "PulsePoint Gulf ASC, LLC",
         "ticker": null,
         "industry": null,
-        "sector": "Media",
-        "hq_region": "NY",
+        "sector": "Other",
+        "hq_region": null,
         "size_band": "unknown"
       },
       "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Client Account Manager, Mid-Market (Goods - Shopping) | New York City, NY",
+      "unit": null,
+      "raw_text": "PulsePoint Gulf ASC, LLC filed a Form D securities offering with the SEC on 2026-12-18.",
       "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "NY",
-        "Customer Success"
+        "funding",
+        "form_d",
+        "other"
       ],
       "extras": {
-        "role": "Senior Client Account Manager, Mid-Market (Goods - Shopping)",
-        "location": "New York City, NY",
-        "function": "Customer Success",
-        "soc": "13-1161",
-        "seniority": "senior",
-        "remote": "onsite"
+        "adsh": "0002171081-26-000001",
+        "cik": "0002171081",
+        "file_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "f047769e55516635",
+      "ts": "2026-12-18T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170416&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Pageport Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Pageport Inc. filed a Form D securities offering with the SEC on 2026-12-18.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170416-26-000001",
+        "cik": "0002170416",
+        "file_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "d205f7e446096a7a",
+      "ts": "2026-12-18T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169893&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Talus Teller Street Partners LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Talus Teller Street Partners LLC filed a Form D securities offering with the SEC on 2026-12-18.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002169893-26-000001",
+        "cik": "0002169893",
+        "file_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "fa36544242b15943",
+      "ts": "2026-12-18T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168982&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "TwinStar Entertainment, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "TwinStar Entertainment, LLC filed a Form D securities offering with the SEC on 2026-12-18.",
+      "tags": [
+        "funding",
+        "form_d",
+        "media"
+      ],
+      "extras": {
+        "adsh": "0002168982-26-000001",
+        "cik": "0002168982",
+        "file_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "bf0959e3de84c8a3",
+      "ts": "2026-12-18T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168894&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Binapa Ltd",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Binapa Ltd filed a Form D securities offering with the SEC on 2026-12-18.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002168894-26-000003",
+        "cik": "0002168894",
+        "file_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "6f5ab29a3d44ace3",
+      "ts": "2026-12-18T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168826&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "CUgentic Corp",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "CUgentic Corp filed a Form D securities offering with the SEC on 2026-12-18.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002168826-26-000001",
+        "cik": "0002168826",
+        "file_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "4999037fac951e3b",
+      "ts": "2026-12-18T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2150472&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Opgate Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Opgate Inc. filed a Form D securities offering with the SEC on 2026-12-18.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002150472-26-000002",
+        "cik": "0002150472",
+        "file_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "1ea5ef6e76837c37",
+      "ts": "2026-12-18T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1685567&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "EdenRoc Sciences LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "EdenRoc Sciences LLC filed a Form D securities offering with the SEC on 2026-12-18.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0001685567-26-000003",
+        "cik": "0001685567",
+        "file_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "22053512de2b6386",
+      "ts": "2026-12-18T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1685567&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "EdenRoc Sciences LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "EdenRoc Sciences LLC filed a Form D securities offering with the SEC on 2026-12-18.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0001685567-26-000002",
+        "cik": "0001685567",
+        "file_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "047f3c8309f1840b",
+      "ts": "2026-12-18T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2069950&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Rythm Health, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Healthcare",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Rythm Health, Inc. filed a Form D securities offering with the SEC on 2026-12-18.",
+      "tags": [
+        "funding",
+        "form_d",
+        "healthcare"
+      ],
+      "extras": {
+        "adsh": "0001123292-26-001703",
+        "cik": "0002069950",
+        "file_date": "2026-12-18"
       }
     },
     {
@@ -799,29 +1127,6 @@
       "tags": [
         "layoff",
         "manufacturing"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "8a668deadc54ef80",
-      "ts": "2026-12-17T11:04:09Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb3hXdUZhdVJFY3dtRUxMdHY3VmRqMlk5STEwSXJJWHp2YVNaZjBXX00wbWJiWV9iZVNqZFJkRU1tUm9OeWR4NnUxN0tWYWh0ZXNYbTQ1b09QZHZsX3hjM3hzOHR4cDdWbmNoY1ZJZ19nS2I5amJDNlVVODRKQ1BlZW84QkhfNEx3bEdKVmpVR3pOeDZVdTE2dmhGUDVtcUxUT1BvUGJfXzZrX2VpRVd6VlMyNGktc1YzMXNJWlQyZGdjRzM0eHFpdURNWE5UTV9pZzBZVHRlQkNKLWFycUE?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "GameMaker",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "GameMaker announces layoffs as it says it needs 'to change our business model and restructure the company'",
-      "tags": [
-        "layoff",
-        "other"
       ],
       "extras": {}
     },
@@ -1325,388 +1630,6 @@
       }
     },
     {
-      "id": "abab5fa16864dfd2",
-      "ts": "2026-12-17T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170774&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "VIP Health Cardio LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Healthcare",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "VIP Health Cardio LLC filed a Form D securities offering with the SEC on 2026-12-17.",
-      "tags": [
-        "funding",
-        "form_d",
-        "healthcare"
-      ],
-      "extras": {
-        "adsh": "0002170774-26-000001",
-        "cik": "0002170774",
-        "file_date": "2026-12-17"
-      }
-    },
-    {
-      "id": "4b23fb6992df2ac2",
-      "ts": "2026-12-17T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170770&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Deployment Company, Inc",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Deployment Company, Inc filed a Form D securities offering with the SEC on 2026-12-17.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170770-26-000001",
-        "cik": "0002170770",
-        "file_date": "2026-12-17"
-      }
-    },
-    {
-      "id": "86e6d24332821151",
-      "ts": "2026-12-17T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170767&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Condra, Inc",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Condra, Inc filed a Form D securities offering with the SEC on 2026-12-17.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170767-26-000001",
-        "cik": "0002170767",
-        "file_date": "2026-12-17"
-      }
-    },
-    {
-      "id": "0b1777f766fb5ec5",
-      "ts": "2026-12-17T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170740&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Lotus Hospitality LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Hospitality",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Lotus Hospitality LLC filed a Form D securities offering with the SEC on 2026-12-17.",
-      "tags": [
-        "funding",
-        "form_d",
-        "hospitality"
-      ],
-      "extras": {
-        "adsh": "0002170740-26-000001",
-        "cik": "0002170740",
-        "file_date": "2026-12-17"
-      }
-    },
-    {
-      "id": "73f9016b16878a78",
-      "ts": "2026-12-17T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170725&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Auraphase Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Auraphase Inc. filed a Form D securities offering with the SEC on 2026-12-17.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170725-26-000001",
-        "cik": "0002170725",
-        "file_date": "2026-12-17"
-      }
-    },
-    {
-      "id": "27f8bd18f857a7e1",
-      "ts": "2026-12-17T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170635&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Ross Lane Development, LLC - Lakepointe Series",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Ross Lane Development, LLC - Lakepointe Series filed a Form D securities offering with the SEC on 2026-12-17.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170635-26-000002",
-        "cik": "0002170635",
-        "file_date": "2026-12-17"
-      }
-    },
-    {
-      "id": "f3c41712f21a31f1",
-      "ts": "2026-12-17T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170635&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Ross Lane Development, LLC - Lakepointe Series",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Ross Lane Development, LLC - Lakepointe Series filed a Form D securities offering with the SEC on 2026-12-17.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170635-26-000001",
-        "cik": "0002170635",
-        "file_date": "2026-12-17"
-      }
-    },
-    {
-      "id": "5dcb26b6e2294439",
-      "ts": "2026-12-17T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170631&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "StringBee Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "StringBee Inc. filed a Form D securities offering with the SEC on 2026-12-17.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170631-26-000001",
-        "cik": "0002170631",
-        "file_date": "2026-12-17"
-      }
-    },
-    {
-      "id": "b0932cd7f37774ec",
-      "ts": "2026-12-17T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170594&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "OCA Jpaf LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "OCA Jpaf LLC filed a Form D securities offering with the SEC on 2026-12-17.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170594-26-000001",
-        "cik": "0002170594",
-        "file_date": "2026-12-17"
-      }
-    },
-    {
-      "id": "79c23debdca599cc",
-      "ts": "2026-12-17T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170593&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Longleaf Angels, LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Longleaf Angels, LLC filed a Form D securities offering with the SEC on 2026-12-17.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170593-26-000001",
-        "cik": "0002170593",
-        "file_date": "2026-12-17"
-      }
-    },
-    {
-      "id": "7e0485051f4e3f0f",
-      "ts": "2026-12-17T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170537&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "BXREX Crossroads DST",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "BXREX Crossroads DST filed a Form D securities offering with the SEC on 2026-12-17.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170537-26-000001",
-        "cik": "0002170537",
-        "file_date": "2026-12-17"
-      }
-    },
-    {
-      "id": "e91b684c015012d5",
-      "ts": "2026-12-17T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170501&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Henry Humphry Holdings, LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Henry Humphry Holdings, LLC filed a Form D securities offering with the SEC on 2026-12-17.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170501-26-000001",
-        "cik": "0002170501",
-        "file_date": "2026-12-17"
-      }
-    },
-    {
-      "id": "156604239988b000",
-      "ts": "2026-12-16T23:06:50Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLUEtdXdkc3RYXzFjMTdDM3kzRnJPVW1CMUdUbS1EcnlFd0VqaWpRSGNIYlV1SldveFVmcjdsUEhzQXI0WFpwSXlLTXpXNGhHVFk4SUEwN3lPSmZCbDZiX0NSVVJEUUVINUQ1aHlaNXJpLWlpLUwxVlVzVktWcmphb3FIUUw?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "United Coal Company",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "United Coal Company announces closure, 309 laid off",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "69974d91f5ba4ca7",
-      "ts": "2026-12-16T17:30:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZk9rbkh6WjJ0VThhOTFqblhXMTlYODBvcWM5aG53NWhpdWFyQ1JsMXk0WWFVX2hfcFRFY2x3VkxkSmFEWUx4TG1vZ2NxZHdST2pWU3hWNUlyclhzUzhmMlMzd2trMXR2LTlOWHBpMmRGOXhJZF9DTV91YmJaek5VaU1XSUdKQ1pBNXloRWVR?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "GameMaker",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "GameMaker announces layoffs and restructuring",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
       "id": "acc69710c0a38486",
       "ts": "2026-12-16T16:59:10Z",
       "source": "news_layoffs",
@@ -2085,29 +2008,6 @@
       }
     },
     {
-      "id": "1f9103e74fec1bd6",
-      "ts": "2026-12-14T21:30:15Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xYU5MR0pJYUwxeTVOUW56Y0UtUnY0b21TVDFpNjY4RkFsZzJZdnVNc1loa3NOcERZTmlWc2t3ZUJ1QXkzbURQbDJsZHpSVTN3U2FhUi1iVDRfbFhsQ1R6V0FFM184TEQ0?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "GoPro Plans",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 75.0,
-      "unit": "people",
-      "raw_text": "GoPro Plans to Cut Approximately 75 Jobs in Next Restructuring Phase",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
       "id": "91630354cb4fb1ac",
       "ts": "2026-12-14T19:49:56Z",
       "source": "news_layoffs",
@@ -2219,29 +2119,6 @@
       "tags": [
         "layoff",
         "media"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "f4f31bcaac61170c",
-      "ts": "2026-12-08T18:33:17Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZUJJamFnMm1WX1dwT2t1NzR2WldoT3JQMzZkNjJhNDRMdHpOZVFTTVVZN0hUdlJFOGNybGNjVkVTbUZrYm93bTRqZHdYR1VYdFEtOEYxd2RNckpGdnFxbzlaeW96YkxHTGFEd1JLWnRabS1fVms1UHBmdmJhVEszd3NDMGdoYklPc3pUel9BWl9qR190TlgydFhiSTdJVzg2dm81YTdFZGhpLTJi?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Flock Safety",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Flock Safety announces second round of mass layoffs amid massive pushback",
-      "tags": [
-        "layoff",
-        "other"
       ],
       "extras": {}
     },
@@ -2360,6 +2237,127 @@
       "magnitude": null,
       "unit": null,
       "raw_text": "Walgreens laid off U.S. workers, but it\u2019s not like Kroger\u2019s layoff",
+      "tags": [
+        "layoff",
+        "healthcare"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "b26f4bfce7174cae",
+      "ts": "2026-12-04T08:00:00Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcGtlUjdmbHNGbndyOXRNd05WU1VsYnlwZU1NWFV6X0RYSmV4V3ZMVjNhaVA3Yjdpc3FuemJsNUlZQWR5Z3U3QURUc2hQNktnLVVPODAwZm1HZ3BXTm1BUnJ0dHlIWFREVjFnRU5YY2h2THVfOHdqUlVaRjRGbDRKNDh1WXFtNG9vb3U0NHJPNmxrWkFTRGpKbVppLTM3NVk1UHNRbllEaVNyUQ?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Business Insider",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Business Insider to cut nearly half of staff in Singapore in global layoffs",
+      "tags": [
+        "layoff",
+        "other"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "50be2d9d6a331a40",
+      "ts": "2026-12-04T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "ExpressPoint Technology Services, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 27.0,
+      "unit": "people",
+      "raw_text": "ExpressPoint Technology Services, Inc. filed a WARN notice for 27 jobs in El Paso, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "technology"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "El Paso",
+        "warn": true
+      }
+    },
+    {
+      "id": "f22c49062dfff107",
+      "ts": "2026-12-03T08:00:00Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMk9OdkNMc0VxODNFSldnWkRwdzQzR1FhaUVranNNMXVSb1BJUVhhR05kVUhYb25EcExUY3JlaXJKUFAzZV9WTEFCZXJWNk9TRWdUQmZlTmx2SGY3bWE1S3pHWWtybk0zeXdLa1pJZ1hQNlN1V25yNTRGOW9kdG1SRA?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Business Insider",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Business Insider to cut a quarter of staff as AI disrupts website traffic",
+      "tags": [
+        "layoff",
+        "other"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "fa04043d456e4e68",
+      "ts": "2026-12-02T08:00:00Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBlRGNJRnlwVWhmQWpCWUlQbzloUlhzbmpadHJZMVhzcVFuZjNNYnlCemw5QUJocGJWaHFIUnJvVkNGS2RCUEpaU2RSTHBtMC1SUXVkZUdsbk03LXVreHl3VjdraFlHQ21WUGc?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Stillwater Medical",
+        "ticker": null,
+        "industry": null,
+        "sector": "Healthcare",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 44.0,
+      "unit": "people",
+      "raw_text": "Stillwater Medical announces 44 job cuts as health care costs rise",
+      "tags": [
+        "layoff",
+        "healthcare"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "d8326d05877e514a",
+      "ts": "2026-12-02T08:00:00Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOEloVEJacTNBeUdqTGJHVmJ3aGM5WE82a3I1ak9YTFpRa2VRUnpqNEgxOEpyU2l4Q0pxQnFUallDUHgxZUMzTW5DZ3ZTWmtYZzc5X1d4c21tbmU4bmoydUY4MEZmcmhxb01DT0YxaVExVE9LZnJuSTZrV1Bpa3JnelMzQVhBLUlvNEdUTGRGemU?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Stillwater Medical Center",
+        "ticker": null,
+        "industry": null,
+        "sector": "Healthcare",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 44.0,
+      "unit": "people",
+      "raw_text": "Stillwater Medical Center eliminates 44 positions due to rising costs",
       "tags": [
         "layoff",
         "healthcare"
@@ -2820,7 +2818,7 @@
     }
   ],
   "sector_matrix": {
-    "generated_at": "2026-12-18T04:27:17.829874Z",
+    "generated_at": "2026-12-18T12:10:23.813858Z",
     "cells": [
       {
         "sector": "Technology",
@@ -2834,11 +2832,11 @@
       {
         "sector": "Technology",
         "signal_type": "posting",
-        "count_7d": 1198,
-        "count_30d": 2638,
+        "count_7d": 1200,
+        "count_30d": 2642,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 23.48
+        "z_score": 23.5
       },
       {
         "sector": "Technology",
@@ -2879,11 +2877,11 @@
       {
         "sector": "Finance",
         "signal_type": "posting",
-        "count_7d": 189,
-        "count_30d": 347,
+        "count_7d": 191,
+        "count_30d": 349,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 12.01
+        "z_score": 12.14
       },
       {
         "sector": "Finance",
@@ -2942,11 +2940,11 @@
       {
         "sector": "Healthcare",
         "signal_type": "funding",
-        "count_7d": 3,
-        "count_30d": 3,
+        "count_7d": 4,
+        "count_30d": 4,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 2.3
+        "z_score": 3.07
       },
       {
         "sector": "Healthcare",
@@ -3122,11 +3120,11 @@
       {
         "sector": "Media",
         "signal_type": "funding",
-        "count_7d": 0,
-        "count_30d": 0,
+        "count_7d": 1,
+        "count_30d": 1,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": null
+        "z_score": 0.77
       },
       {
         "sector": "Media",
@@ -3212,11 +3210,11 @@
       {
         "sector": "Hospitality",
         "signal_type": "funding",
-        "count_7d": 1,
-        "count_30d": 1,
+        "count_7d": 2,
+        "count_30d": 2,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 0.77
+        "z_score": 1.53
       },
       {
         "sector": "Hospitality",
@@ -3365,20 +3363,20 @@
     ]
   },
   "layoff_pulse": {
-    "events_7d": 11,
-    "events_30d": 38,
+    "events_7d": 7,
+    "events_30d": 28,
     "events_prev_30d": 10,
-    "companies_30d": 31,
-    "disclosed_jobs_30d": 3999,
-    "disclosed_events_30d": 17,
+    "companies_30d": 23,
+    "disclosed_jobs_30d": 3184,
+    "disclosed_events_30d": 14,
     "warn_events_30d": 6,
     "warn_events_total": 78,
     "top_events": [
       {
-        "id": "d48e725cdd5a6cee",
+        "id": "6bcae4dc781354d7",
         "ts": "2026-12-02T08:00:00Z",
         "source": "news_layoffs",
-        "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZ3h5bjhPbkdsZW5lUUplb1gyR3NfdWRBdXg0VWJzRC02a1dlOTN1eHJaVGplbnhZa0tyZ2NwcVNORWxEQUdHMENvOVlWREY3a1pCcjlHWjJxLUx3SmdoNXJzNVhJcm1vNkU5RnFHVEpJQmtMZWhTRjRNVThYMkZGUUhZaFl5RVBKODJEcWRjd1duNURmVGt5SnlHVlh0bVo2S0JNdG1jaUxfM1dYb1I4MXAxNG5FSEdBdnRUeFNUQThtdWVfMEJFTlNyMXd2a1lsbVg1ZHZzNktJekJiVVBOc0pEZjJoS3FDdnUycDV1T0NzeGxU0gH6AUFVX3lxTE4wOVd5Rm5MUFpuYXh3RXZQWVhOa2x2ODh6UEc4S3lMeUxfT0VqMEZwQlJSWWJ4OU8xMzBqWXFyNFNlandjcE9lM096dnRPMkd5NksxNjNHa2xURHpsXzRXd0hfRzNxXy1fbU9CR1gtMlF1bFcwQUYwQmJRVWZWdE96ekswX3daSVBMR3d1V056SE1HeWF4dFVCNGd0eWUtWDBRc0ZCWkl4RHltWW5Pa0hYWG1YWGc1Q1Bpc29yNzdZcW5jR01PTG1mV05uaGZyaUIwYjBNMzBTS0dDQTQyN0lpeExQTXNnQmR0WkdFbFU0Z3hidGx6NGpWSlE?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZloteEI3b0xrdXpFaHF5TXphYlVDS2tiNEVRVWNFRjRaV19SaVRSd3dZOXQtSGtKcUV4emlmWjkwUUtnRnp0andBdDdGX1JYaGVKOFc0RlUtdVF2M3ROMncxd3R3S0dvWEI2V3ZiX3c3cmZmdmtZd1p3eWZPVzNDODZVRTEyLWJiczFIVzVNU05ocXRRQmtNVjdJWmpIbVYtcmVzUHRETVk4QWttd3hDbnZqRktsM1p6NDZDVnI1RDNuN29sdHhhSWhudDlPU0xrRUhwYldGVUNDeGFvQlHSAeMBQVVfeXFMTXRySmlPR0NjdWRwYmg2LXp5RV9VdElUOEVLWjhPUU9DeFJicFFHMVJCckxzMDBNYjJnakpuWXRkaXNvcU16RHgxT181R3ZtSXZoOGYzM2xHQzFXeUs5dGd1aUd0SldpcE1na2daYzE5cGRmMjZ2enJWY0hLOHdkZzl0bW5JUk5NWUlGbmcxUk9ZQXlTU2FFdEp4R0Fka0FsMDBjNjVtVThDeXZuZ3RNMkxCeGZ6S2xIY2hoa2xlcjJUTzh4TS1GU05wc295SEE1NzJBMnZReC15X3lkcmU0bWtmcUU?oc=5",
         "type": "layoff",
         "company": {
           "name": "Amazon",
@@ -3390,7 +3388,7 @@
         },
         "magnitude": 1000.0,
         "unit": "people",
-        "raw_text": "Amazon Cuts Nearly 1,000 Jobs Across Kindle, Books, Retail And HR Teams Amid Ongoing Workforce Restructuring",
+        "raw_text": "Amazon cuts nearly 1,000 jobs, employees say repeated layoffs are hurting morale",
         "tags": [
           "layoff",
           "retail"
@@ -3444,54 +3442,8 @@
         "extras": {}
       },
       {
-        "id": "457f2e509669d957",
-        "ts": "2026-12-02T08:00:00Z",
-        "source": "news_layoffs",
-        "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUElXVEl5d3Rmb0gxbnRqSkNQMlBLb3Z3RGFwbl9xSjB0eFFuTTE1VDFFMGtKSEJjSm1HZzRzVDRKWEstQlRxUWlPMlJ6U28xZXpvZ3F6UGlTaVVLR3VqNUJpLW16OFBpblpRdHF1YVJYWmNBR1Z0UXgwTmY4QmNOUUFpbkNQUmp1NTJvWVhJMmNlZGdseHZjdU9qbjdTX29mZTAwbmJpMkx2OE5ORHYybV9ERkNrWGItUy1rYTVkY3B1VHUyQ1otM2ZVVGF3azBwczg3RWt3R254WUVvWmNYWURwa2dwbFR6bTBF0gH_AUFVX3lxTE90bHRWQ0ZFWlVpVXJtYVRFSnJJQVdvVV9lTnZIbmFuS3dCTm5kVk51WEJub042WWhydGNpaDNTN0R6a3dJZ3BMb2JCT2dsc3d2cHZYWnEzbDk5V3pJTVgtSXhoSTVQTU43WXZqV1VoRmZvWUpSUUpqQmFScFBnTnktQm9OMkZCclJiQ19sdjgwY2FSVkFxMm9YdzZLVWRPWnRwMmRQRlNQQjktMFl0SmZQZC1IcHpTcHdneGJXY0pkUTZrcGVtTnNtX3U4NjczUmtralNITnhDUFFhNC1qWkYxWTVqcWdJVkQxZmlVNktuaHFWRzVCUjJ6b2ZPUG1DMA?oc=5",
-        "type": "layoff",
-        "company": {
-          "name": "Flock",
-          "ticker": null,
-          "industry": null,
-          "sector": "Other",
-          "hq_region": null,
-          "size_band": "unknown"
-        },
-        "magnitude": 400.0,
-        "unit": "people",
-        "raw_text": "Flock announces layoffs, nearly 400 positions gone, citing \u2018most challenging year\u2019 it\u2019s had - WSB-TV",
-        "tags": [
-          "layoff",
-          "other"
-        ],
-        "extras": {}
-      },
-      {
-        "id": "2646874124784255",
-        "ts": "2026-11-27T08:00:00Z",
-        "source": "news_layoffs",
-        "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeTZiazRGa3JYRy02alVDZDNPdlAyQ1hjRDdjMVQwS0U0a2IxTFBUTzdhOUdvS0xMNFUtVGZ1d0tnTWdRemc4YWRaS2JpTlR3blJrWlQ5QmpXNmNZUXZnclRwdjdMUVFHYldlQXRybG8zbnI0alFPY2J4QzJSUnhhZEU0RHhveWk0Y1c4UFlWZHRLM01Gc3hOMWZzd21xcGVTVDNiRThmU1JaY1dYWUV4TG1jQnhkX2VKclE3NGhLSHBEckhDNE83Ml80azBXTlpiUTBfZEdxaE1YekRYYVHSAeMBQVVfeXFMTkV1Z2FGS08tM2piOXhmTG5EVlE4YU9Yd3ByZVdjVmdwZE1ZMVZENDVqZGJ4R0hIaG9vR2xOczI1NlRRb2xUM3lKUEp1Q1ZkSlg1NGFteWtrZmdNbUVORWJfcDlTYldiNDNzXzBSYno0TnJLT1kxWHBSZ1ItNEo3SFRIQW5uejV0b21sZ3Y1Y2lkd3VUbUszajNaVUQxZXMwQXdjZkhENUpVRks2dERUSVFZNDJtOFd6cTE0RkwwcnZQWk11Smx4TTJsU2F0RmE1OUkwb1NveEdsaWg0M2lieUNqZDg?oc=5",
-        "type": "layoff",
-        "company": {
-          "name": "Swiggy",
-          "ticker": null,
-          "industry": null,
-          "sector": "Other",
-          "hq_region": null,
-          "size_band": "unknown"
-        },
-        "magnitude": 340.0,
-        "unit": "people",
-        "raw_text": "Swiggy to lay off 340 Instamart employees as part of restructuring",
-        "tags": [
-          "layoff",
-          "other"
-        ],
-        "extras": {}
-      },
-      {
         "id": "09d2a05e69f46c56",
-        "ts": "2026-11-27T08:00:00Z",
+        "ts": "2026-11-28T08:00:00Z",
         "source": "news_layoffs",
         "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeXlXbHhtQzQxRWRhZWlJelR4ekhheXFrcUJ2aHl2OGlzdmNKdjBDREV4ZEQ1QlF2djhBZC1fOWtxR1UtR2lpSUZvblVMWTV0QU9HMm5DMS1PMXlMMk1sVmhKVlBiR3cxeUdVNWJnTzNKcFMwQlhwZVBmdTZNaXRGRGY5TGowT3BFWlEzZzc2T0VBejBWMm9PS25KYWhCSTU4TEk1X1VFeEtsWlZjUFV6RHp5YWZvcG5ORzJmRVB4bGhFLUNvSmZ5N2RiX1NueW8xWFNCSHdrWUEwa18tRFZ4N2V30gHnAUFVX3lxTE9ObUZ5QmVHUGt0VV9WbkN4Z0pnNVhlQXBxQ19yRlpGUGVkT20weVp4QWExd0g3QWtTT21hRjRVQ1A4c29RdWtCVHdjMDA2cmNac3RlRXFsZGZTUllNdExueXYycjBxbGN6TGZjTGk3anpGemJ5UVo5MXlNM0NlOUZzcmNZck5PUzJmN0I0eWRpbVNLRTEtWmxlZXc5M3ItN3hPOVNoVS1zM29DRjBQUWRhWEY4TkttaG9xdTNEWkYzZDYwbFJoVGNmNnRXWmZYLVFEQnFDdmhIVXJtU2hGREJzRy1mX0xlcw?oc=5",
         "type": "layoff",
@@ -3563,10 +3515,68 @@
           "manufacturing"
         ],
         "extras": {}
+      },
+      {
+        "id": "03da2e7efb61087a",
+        "ts": "2026-12-08T00:00:00Z",
+        "source": "state_warn",
+        "source_url": "https://data.texas.gov/d/8w53-c4f6",
+        "type": "layoff",
+        "company": {
+          "name": "Summit BHC Egypt, LLC-Great Oaks Recovery Center",
+          "ticker": null,
+          "industry": null,
+          "sector": "Other",
+          "hq_region": "TX",
+          "size_band": "unknown"
+        },
+        "magnitude": 53.0,
+        "unit": "people",
+        "raw_text": "Summit BHC Egypt, LLC-Great Oaks Recovery Center filed a WARN notice for 53 jobs in Egypt, TX.",
+        "tags": [
+          "layoff",
+          "warn",
+          "tx",
+          "other"
+        ],
+        "extras": {
+          "state": "TX",
+          "city": "Egypt",
+          "warn": true
+        }
+      },
+      {
+        "id": "add4754d8be10496",
+        "ts": "2026-11-23T00:00:00Z",
+        "source": "state_warn",
+        "source_url": "https://data.texas.gov/d/8w53-c4f6",
+        "type": "layoff",
+        "company": {
+          "name": "Interface Security Systems",
+          "ticker": null,
+          "industry": null,
+          "sector": "Technology",
+          "hq_region": "TX",
+          "size_band": "unknown"
+        },
+        "magnitude": 49.0,
+        "unit": "people",
+        "raw_text": "Interface Security Systems filed a WARN notice for 49 jobs in Plano, TX.",
+        "tags": [
+          "layoff",
+          "warn",
+          "tx",
+          "technology"
+        ],
+        "extras": {
+          "state": "TX",
+          "city": "Plano",
+          "warn": true
+        }
       }
     ],
     "by_sector_30d": {
-      "Other": 21,
+      "Other": 11,
       "Healthcare": 5,
       "Manufacturing": 3,
       "Retail": 2,
