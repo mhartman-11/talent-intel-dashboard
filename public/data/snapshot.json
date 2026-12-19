@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T04:21:25.186425Z",
+  "generated_at": "2026-12-19T11:38:16.605401Z",
   "next_ingest_at": null,
-  "total_events": 4207,
-  "events_7d": 1944,
+  "total_events": 4201,
+  "events_7d": 1936,
   "sources": [
     {
       "source": "greenhouse",
@@ -10,9 +10,9 @@
       "url": "https://boards-api.greenhouse.io",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-19T04:21:25.278282Z",
-      "last_attempted": "2026-12-19T04:21:25.278282Z",
-      "record_count": 3680,
+      "last_ok": "2026-12-19T11:38:16.736893Z",
+      "last_attempted": "2026-12-19T11:38:16.736893Z",
+      "record_count": 3677,
       "ok": true,
       "errors": [
         "DoorDash (doordash): GET https://boards-api.greenhouse.io/v1/boards/doordash/jobs failed: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/doordash/jobs?content=true'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
@@ -32,8 +32,8 @@
       "url": "https://api.lever.co/v0/postings",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-19T04:21:53.408122Z",
-      "last_attempted": "2026-12-19T04:21:53.408122Z",
+      "last_ok": "2026-12-19T11:38:45.621682Z",
+      "last_attempted": "2026-12-19T11:38:45.621682Z",
       "record_count": 0,
       "ok": true,
       "errors": [
@@ -49,8 +49,8 @@
       "url": "https://api.ashbyhq.com/posting-api",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-19T04:22:17.663311Z",
-      "last_attempted": "2026-12-19T04:22:17.663311Z",
+      "last_ok": "2026-12-19T11:38:55.772536Z",
+      "last_attempted": "2026-12-19T11:38:55.772536Z",
       "record_count": 184,
       "ok": true,
       "errors": [
@@ -64,8 +64,8 @@
       "url": "https://techcrunch.com/tag/layoffs/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-19T04:22:21.588566Z",
-      "last_attempted": "2026-12-19T04:22:21.588566Z",
+      "last_ok": "2026-12-19T11:38:59.752121Z",
+      "last_attempted": "2026-12-19T11:38:59.752121Z",
       "record_count": 1,
       "ok": true,
       "errors": []
@@ -76,11 +76,13 @@
       "url": "https://news.google.com/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-19T04:22:22.001801Z",
-      "last_attempted": "2026-12-19T04:22:22.001801Z",
-      "record_count": 53,
+      "last_ok": "2026-12-19T11:39:00.129042Z",
+      "last_attempted": "2026-12-19T11:39:00.129042Z",
+      "record_count": 51,
       "ok": true,
-      "errors": []
+      "errors": [
+        "'bank layoffs': Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=bank+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+      ]
     },
     {
       "source": "state_warn",
@@ -88,8 +90,8 @@
       "url": "https://data.texas.gov/d/8w53-c4f6",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-19T04:22:24.859864Z",
-      "last_attempted": "2026-12-19T04:22:24.859864Z",
+      "last_ok": "2026-12-19T11:39:03.641249Z",
+      "last_attempted": "2026-12-19T11:39:03.641249Z",
       "record_count": 72,
       "ok": true,
       "errors": []
@@ -100,8 +102,8 @@
       "url": "https://techcrunch.com/category/venture/feed/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-19T04:22:26.248060Z",
-      "last_attempted": "2026-12-19T04:22:26.248060Z",
+      "last_ok": "2026-12-19T11:39:04.672626Z",
+      "last_attempted": "2026-12-19T11:39:04.672626Z",
       "record_count": 14,
       "ok": true,
       "errors": []
@@ -112,8 +114,8 @@
       "url": "https://efts.sec.gov/LATEST/search-index",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-19T04:22:26.978715Z",
-      "last_attempted": "2026-12-19T04:22:26.978715Z",
+      "last_ok": "2026-12-19T11:39:05.200913Z",
+      "last_attempted": "2026-12-19T11:39:05.200913Z",
       "record_count": 120,
       "ok": true,
       "errors": []
@@ -124,8 +126,8 @@
       "url": "https://www.bls.gov/oes/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-19T04:22:28.353766Z",
-      "last_attempted": "2026-12-19T04:22:28.353766Z",
+      "last_ok": "2026-12-19T11:39:07.595651Z",
+      "last_attempted": "2026-12-19T11:39:07.595651Z",
       "record_count": 24,
       "ok": true,
       "errors": []
@@ -136,8 +138,8 @@
       "url": "https://www.bls.gov/ces/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-19T04:22:28.664173Z",
-      "last_attempted": "2026-12-19T04:22:28.664173Z",
+      "last_ok": "2026-12-19T11:39:07.899372Z",
+      "last_attempted": "2026-12-19T11:39:07.899372Z",
       "record_count": 48,
       "ok": true,
       "errors": []
@@ -148,14 +150,78 @@
       "url": "https://www.bls.gov/developers/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-19T04:22:28.845939Z",
-      "last_attempted": "2026-12-19T04:22:28.845939Z",
+      "last_ok": "2026-12-19T11:39:08.059542Z",
+      "last_attempted": "2026-12-19T11:39:08.059542Z",
       "record_count": 30,
       "ok": true,
       "errors": []
     }
   ],
   "recent_signals": [
+    {
+      "id": "0178a9fa05ef9188",
+      "ts": "2026-12-19T03:46:03-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8498950?t=gh_src=&gh_jid=8498950",
+      "type": "posting",
+      "company": {
+        "name": "Robinhood",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": "CO",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Robinhood | Support Engineer | Denver, CO",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance",
+        "CO",
+        "Support"
+      ],
+      "extras": {
+        "role": "Support Engineer",
+        "location": "Denver, CO",
+        "function": "Support",
+        "soc": "43-4051",
+        "seniority": "mid",
+        "remote": "remote"
+      }
+    },
+    {
+      "id": "8098b1d431ee9559",
+      "ts": "2026-12-19T03:22:56-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8478405002",
+      "type": "posting",
+      "company": {
+        "name": "GitLab",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "GitLab | Engineering Manager, SSCS: Supply Chain | Bangalore, India; Remote, India; Remote, Israel; Remote, Poland; Remote, United Kingdom",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Engineering Management"
+      ],
+      "extras": {
+        "role": "Engineering Manager, SSCS: Supply Chain",
+        "location": "Bangalore, India; Remote, India; Remote, Israel; Remote, Poland; Remote, United Kingdom",
+        "function": "Engineering Management",
+        "soc": "11-9041",
+        "seniority": "manager"
+      }
+    },
     {
       "id": "c3f9910bd212810b",
       "ts": "2026-12-18T22:59:25-05:00",
@@ -696,67 +762,6 @@
         "stack": [
           "go"
         ]
-      }
-    },
-    {
-      "id": "947b248b258bbbbb",
-      "ts": "2026-12-18T18:46:51-05:00",
-      "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8495898?gh_jid=8495898",
-      "type": "posting",
-      "company": {
-        "name": "Airbnb",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Airbnb | Market Associate (12 Month Fixed-Term Contract) | Milan, Italy",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology"
-      ],
-      "extras": {
-        "role": "Market Associate (12 Month Fixed-Term Contract)",
-        "location": "Milan, Italy",
-        "seniority": "junior",
-        "remote": "hybrid"
-      }
-    },
-    {
-      "id": "92aa322e0ab431e6",
-      "ts": "2026-12-18T18:45:27-05:00",
-      "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8501301?gh_jid=8501301",
-      "type": "posting",
-      "company": {
-        "name": "Airbnb",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Airbnb | Market Coordinator (12 Month Fixed-Term Contract) | Paris, France",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Operations"
-      ],
-      "extras": {
-        "role": "Market Coordinator (12 Month Fixed-Term Contract)",
-        "location": "Paris, France",
-        "function": "Operations",
-        "soc": "11-1021",
-        "seniority": "mid",
-        "remote": "hybrid"
       }
     },
     {
@@ -1860,29 +1865,6 @@
       "extras": {}
     },
     {
-      "id": "6f1de182d739e161",
-      "ts": "2026-12-17T11:42:01Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pXzVzX3pFTGtueHZhb2NyTWktV2ZQSjlnUHZ5VFhaRVJ1M0RnMk1keWQ5RUdrN1p3UjVXdkhwYkdIa1A0REQ2ZUFISjJWRDFHTTlWSk9Oa0loengxTEs1eXBhcjNDVVRqYnh1MFNDNjg?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "EyePoint Plans",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "EyePoint Plans to Cut Approximately 59% of Its Existing Workforce",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
       "id": "8a668deadc54ef80",
       "ts": "2026-12-17T11:04:09Z",
       "source": "news_layoffs",
@@ -2111,10 +2093,10 @@
       "extras": {}
     },
     {
-      "id": "06671dde2ba78a20",
-      "ts": "2026-12-16T06:58:26Z",
+      "id": "4f1eac912361f159",
+      "ts": "2026-12-15T16:56:22Z",
       "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORWVMNGJqVlFMQWtrUVphbGpqYUJsRGNPcXBJNVRjRHE3VVVUVEhVOHRleEk5VllOZWljdmp0VkdMUWJGT1dIVHR0eGNlcGdNUGVhM250bG52X2dIdGw4eWpKY21HWXNacGxsRmV1RGpONjFGU0pCTG0wNjN5TTBWbXM5czlnWHBRdEVUbGloTjRhbGxPY3dFR1YzUFVPa3ptY2JCUmpnS09QdWNSVHZuZTA2Tm1LNm9nbG1XVzhjM21CZ2VpLTNYb1B1TVlFc2RRNll0cA?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX25GMGdFd0ZpaVdrMUI3TUoyWXpVNTJ4NlVXYkdlMXByQUg5enl3QjFyMnZwcjFfdy1HVXVhUmlWTFVZOTFjcVBGd1pzUDFtcmxMQ19oSURoVWtJekY3bHZDWGZyRHdRN3BfRWNEeG9rYS1LeXg0S0F2Z3VhcWgyQjI4enJ0TVRja3BjUTYyMnlRc2VmTU0wVGYxWnh0V09YcFB2VldxT0pHMDFoVG5RNVVaVUZGa2ptUXQtdVprdUllRHpWTW5fZQ?oc=5",
       "type": "layoff",
       "company": {
         "name": "Santander",
@@ -2126,30 +2108,7 @@
       },
       "magnitude": null,
       "unit": null,
-      "raw_text": "Santander cuts proposed layoffs at technology subsidiary to fewer than 2,000, UGT says",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "fc3ba7ac1475d893",
-      "ts": "2026-12-15T16:09:43Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORkM0NmxQLTR3RGN0MzRaQW50M0hDX2pLVkNXU25MdVpkbHlLczRwRzBWb3RxcF9POWNzQnlxa3l0ZXhJVjhITUk3aVllSmhMSDFRdWFTRHNUWUJWaUdRRVlPUHR3VENGbzF6TTUtZmRTc0VhM3phS0QyYVNxRDJCS3lxVkZVWldMM3dxX0JqMkd1TmJZMExERGxWbU1DQ2d0QWlnam0xVWNxVFlYM0R1R1dIV0ZWZ3piLWtFaFppSGw1dGtS?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Santander",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Santander reduces proposed job cuts at tech unit to below 2,000, union says",
+      "raw_text": "Santander cuts proposed layoffs number in Spain's tech unit - report",
       "tags": [
         "layoff",
         "other"
@@ -2339,6 +2298,58 @@
         "healthcare"
       ],
       "extras": {}
+    },
+    {
+      "id": "d00488a8308e9e3c",
+      "ts": "2026-12-08T08:00:00Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVVhN1VVUXVCd01zQVd6ZEsySm1zQ1ExcThZMDB6RW5lMjNpUnl1V3h6R1Z4T1A4VWZPbG42RkxJUGJ5am81ZmxWaGREYmtNV1kteEJxdEYxNklzejZnTXA0Ymt3VHkzbkFRM01aRjRNT3BwTzBtdEN1XzRyOGpKdUExeDRGaXRiX1d1VWVmRkhHYnJRX1dhYVR2ZDN6NWZDZHJYMm83WQ?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Manufacturer",
+        "ticker": null,
+        "industry": null,
+        "sector": "Manufacturing",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 131.0,
+      "unit": "people",
+      "raw_text": "Manufacturer to cut 131 jobs in Pierce County amid operational shift",
+      "tags": [
+        "layoff",
+        "manufacturing"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "03da2e7efb61087a",
+      "ts": "2026-12-08T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Summit BHC Egypt, LLC-Great Oaks Recovery Center",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 53.0,
+      "unit": "people",
+      "raw_text": "Summit BHC Egypt, LLC-Great Oaks Recovery Center filed a WARN notice for 53 jobs in Egypt, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Egypt",
+        "warn": true
+      }
     },
     {
       "id": "c07270f1da4847a3",
@@ -2794,7 +2805,7 @@
     }
   ],
   "sector_matrix": {
-    "generated_at": "2026-12-19T04:21:25.186425Z",
+    "generated_at": "2026-12-19T11:38:16.605401Z",
     "cells": [
       {
         "sector": "Technology",
@@ -2808,11 +2819,11 @@
       {
         "sector": "Technology",
         "signal_type": "posting",
-        "count_7d": 1508,
-        "count_30d": 2763,
+        "count_7d": 1507,
+        "count_30d": 2761,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 34.0
+        "z_score": 33.99
       },
       {
         "sector": "Technology",
@@ -2853,11 +2864,11 @@
       {
         "sector": "Finance",
         "signal_type": "posting",
-        "count_7d": 185,
+        "count_7d": 180,
         "count_30d": 349,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 11.48
+        "z_score": 10.92
       },
       {
         "sector": "Finance",
@@ -3079,10 +3090,10 @@
         "sector": "Media",
         "signal_type": "posting",
         "count_7d": 111,
-        "count_30d": 176,
+        "count_30d": 175,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 10.91
+        "z_score": 10.98
       },
       {
         "sector": "Media",
@@ -3339,12 +3350,12 @@
     ]
   },
   "layoff_pulse": {
-    "events_7d": 14,
-    "events_30d": 40,
+    "events_7d": 12,
+    "events_30d": 37,
     "events_prev_30d": 11,
-    "companies_30d": 31,
-    "disclosed_jobs_30d": 3612,
-    "disclosed_events_30d": 15,
+    "companies_30d": 29,
+    "disclosed_jobs_30d": 3272,
+    "disclosed_events_30d": 14,
     "warn_events_30d": 5,
     "warn_events_total": 72,
     "top_events": [
@@ -3441,29 +3452,6 @@
         "extras": {}
       },
       {
-        "id": "09d2a05e69f46c56",
-        "ts": "2026-11-28T08:00:00Z",
-        "source": "news_layoffs",
-        "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeXlXbHhtQzQxRWRhZWlJelR4ekhheXFrcUJ2aHl2OGlzdmNKdjBDREV4ZEQ1QlF2djhBZC1fOWtxR1UtR2lpSUZvblVMWTV0QU9HMm5DMS1PMXlMMk1sVmhKVlBiR3cxeUdVNWJnTzNKcFMwQlhwZVBmdTZNaXRGRGY5TGowT3BFWlEzZzc2T0VBejBWMm9PS25KYWhCSTU4TEk1X1VFeEtsWlZjUFV6RHp5YWZvcG5ORzJmRVB4bGhFLUNvSmZ5N2RiX1NueW8xWFNCSHdrWUEwa18tRFZ4N2V30gHnAUFVX3lxTE9ObUZ5QmVHUGt0VV9WbkN4Z0pnNVhlQXBxQ19yRlpGUGVkT20weVp4QWExd0g3QWtTT21hRjRVQ1A4c29RdWtCVHdjMDA2cmNac3RlRXFsZGZTUllNdExueXYycjBxbGN6TGZjTGk3anpGemJ5UVo5MXlNM0NlOUZzcmNZck5PUzJmN0I0eWRpbVNLRTEtWmxlZXc5M3ItN3hPOVNoVS1zM29DRjBQUWRhWEY4TkttaG9xdTNEWkYzZDYwbFJoVGNmNnRXWmZYLVFEQnFDdmhIVXJtU2hGREJzRy1mX0xlcw?oc=5",
-        "type": "layoff",
-        "company": {
-          "name": "Swiggy's Instamart",
-          "ticker": null,
-          "industry": null,
-          "sector": "Other",
-          "hq_region": null,
-          "size_band": "unknown"
-        },
-        "magnitude": 340.0,
-        "unit": "people",
-        "raw_text": "Swiggy's Instamart to cut 340 jobs as AI adoption reshapes operations",
-        "tags": [
-          "layoff",
-          "other"
-        ],
-        "extras": {}
-      },
-      {
         "id": "d4fe5c06c401c55a",
         "ts": "2026-11-23T00:00:00Z",
         "source": "state_warn",
@@ -3537,10 +3525,39 @@
           "other"
         ],
         "extras": {}
+      },
+      {
+        "id": "03da2e7efb61087a",
+        "ts": "2026-12-08T00:00:00Z",
+        "source": "state_warn",
+        "source_url": "https://data.texas.gov/d/8w53-c4f6",
+        "type": "layoff",
+        "company": {
+          "name": "Summit BHC Egypt, LLC-Great Oaks Recovery Center",
+          "ticker": null,
+          "industry": null,
+          "sector": "Other",
+          "hq_region": "TX",
+          "size_band": "unknown"
+        },
+        "magnitude": 53.0,
+        "unit": "people",
+        "raw_text": "Summit BHC Egypt, LLC-Great Oaks Recovery Center filed a WARN notice for 53 jobs in Egypt, TX.",
+        "tags": [
+          "layoff",
+          "warn",
+          "tx",
+          "other"
+        ],
+        "extras": {
+          "state": "TX",
+          "city": "Egypt",
+          "warn": true
+        }
       }
     ],
     "by_sector_30d": {
-      "Other": 24,
+      "Other": 21,
       "Healthcare": 5,
       "Manufacturing": 3,
       "Technology": 3,
