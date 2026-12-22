@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:33:16.542727+00:00",
+  "generated_at": "2026-12-22T00:12:24.879590+00:00",
   "sources": [
     {
       "source": "greenhouse",
@@ -7,9 +7,9 @@
       "url": "https://boards-api.greenhouse.io",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-21T18:32:07.683836Z",
-      "last_attempted": "2026-12-21T18:32:07.683836Z",
-      "record_count": 3645,
+      "last_ok": "2026-12-22T00:10:25.277925Z",
+      "last_attempted": "2026-12-22T00:10:25.277925Z",
+      "record_count": 3660,
       "ok": true,
       "errors": [
         "DoorDash (doordash): GET https://boards-api.greenhouse.io/v1/boards/doordash/jobs failed: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/doordash/jobs?content=true'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
@@ -29,8 +29,8 @@
       "url": "https://api.lever.co/v0/postings",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-21T18:32:30.892048Z",
-      "last_attempted": "2026-12-21T18:32:30.892048Z",
+      "last_ok": "2026-12-22T00:10:50.471557Z",
+      "last_attempted": "2026-12-22T00:10:50.471557Z",
       "record_count": 0,
       "ok": true,
       "errors": [
@@ -46,9 +46,9 @@
       "url": "https://api.ashbyhq.com/posting-api",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-21T18:33:06.088501Z",
-      "last_attempted": "2026-12-21T18:33:06.088501Z",
-      "record_count": 183,
+      "last_ok": "2026-12-22T00:11:16.503925Z",
+      "last_attempted": "2026-12-22T00:11:16.503925Z",
+      "record_count": 184,
       "ok": true,
       "errors": [
         "Replicate (replicate): GET https://api.ashbyhq.com/posting-api/job-board/replicate failed: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/replicate'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
@@ -61,8 +61,8 @@
       "url": "https://techcrunch.com/tag/layoffs/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-21T18:33:09.688128Z",
-      "last_attempted": "2026-12-21T18:33:09.688128Z",
+      "last_ok": "2026-12-22T00:11:20.313502Z",
+      "last_attempted": "2026-12-22T00:11:20.313502Z",
       "record_count": 1,
       "ok": true,
       "errors": []
@@ -73,11 +73,19 @@
       "url": "https://news.google.com/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-21T18:33:10.025440Z",
-      "last_attempted": "2026-12-21T18:33:10.025440Z",
-      "record_count": 53,
-      "ok": true,
-      "errors": []
+      "last_ok": null,
+      "last_attempted": "2026-12-22T00:11:20.843937Z",
+      "record_count": 0,
+      "ok": false,
+      "errors": [
+        "'tech layoffs': Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search?q=tech+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+        "'bank layoffs': Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search?q=bank+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+        "'healthcare layoffs': Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search?q=healthcare+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+        "'retail layoffs': Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search?q=retail+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+        "'manufacturing layoffs': Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search?q=manufacturing+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+        "'media layoffs': Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search?q=media+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+        "'company layoffs announced': Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search?q=company+layoffs+announced+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+      ]
     },
     {
       "source": "state_warn",
@@ -85,8 +93,8 @@
       "url": "https://data.texas.gov/d/8w53-c4f6",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-21T18:33:12.989019Z",
-      "last_attempted": "2026-12-21T18:33:12.989019Z",
+      "last_ok": "2026-12-22T00:12:18.630710Z",
+      "last_attempted": "2026-12-22T00:12:18.630710Z",
       "record_count": 72,
       "ok": true,
       "errors": []
@@ -97,9 +105,9 @@
       "url": "https://techcrunch.com/category/venture/feed/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-21T18:33:13.688972Z",
-      "last_attempted": "2026-12-21T18:33:13.688972Z",
-      "record_count": 14,
+      "last_ok": "2026-12-22T00:12:20.215360Z",
+      "last_attempted": "2026-12-22T00:12:20.215360Z",
+      "record_count": 13,
       "ok": true,
       "errors": []
     },
@@ -109,9 +117,9 @@
       "url": "https://efts.sec.gov/LATEST/search-index",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-21T18:33:14.603473Z",
-      "last_attempted": "2026-12-21T18:33:14.603473Z",
-      "record_count": 115,
+      "last_ok": "2026-12-22T00:12:20.862450Z",
+      "last_attempted": "2026-12-22T00:12:20.862450Z",
+      "record_count": 112,
       "ok": true,
       "errors": []
     },
@@ -121,8 +129,8 @@
       "url": "https://www.bls.gov/oes/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-21T18:33:15.963350Z",
-      "last_attempted": "2026-12-21T18:33:15.963350Z",
+      "last_ok": "2026-12-22T00:12:23.827344Z",
+      "last_attempted": "2026-12-22T00:12:23.827344Z",
       "record_count": 24,
       "ok": true,
       "errors": []
@@ -133,8 +141,8 @@
       "url": "https://www.bls.gov/ces/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-21T18:33:16.257041Z",
-      "last_attempted": "2026-12-21T18:33:16.257041Z",
+      "last_ok": "2026-12-22T00:12:24.492018Z",
+      "last_attempted": "2026-12-22T00:12:24.492018Z",
       "record_count": 48,
       "ok": true,
       "errors": []
@@ -145,8 +153,8 @@
       "url": "https://www.bls.gov/developers/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-21T18:33:16.384514Z",
-      "last_attempted": "2026-12-21T18:33:16.384514Z",
+      "last_ok": "2026-12-22T00:12:24.657945Z",
+      "last_attempted": "2026-12-22T00:12:24.657945Z",
       "record_count": 30,
       "ok": true,
       "errors": []

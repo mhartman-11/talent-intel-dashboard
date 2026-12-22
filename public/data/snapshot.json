@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T18:32:07.605011Z",
+  "generated_at": "2026-12-22T00:10:25.146421Z",
   "next_ingest_at": null,
-  "total_events": 4167,
+  "total_events": 4144,
   "events_7d": 1857,
   "sources": [
     {
@@ -10,9 +10,9 @@
       "url": "https://boards-api.greenhouse.io",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-21T18:32:07.683836Z",
-      "last_attempted": "2026-12-21T18:32:07.683836Z",
-      "record_count": 3645,
+      "last_ok": "2026-12-22T00:10:25.277925Z",
+      "last_attempted": "2026-12-22T00:10:25.277925Z",
+      "record_count": 3660,
       "ok": true,
       "errors": [
         "DoorDash (doordash): GET https://boards-api.greenhouse.io/v1/boards/doordash/jobs failed: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/doordash/jobs?content=true'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
@@ -32,8 +32,8 @@
       "url": "https://api.lever.co/v0/postings",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-21T18:32:30.892048Z",
-      "last_attempted": "2026-12-21T18:32:30.892048Z",
+      "last_ok": "2026-12-22T00:10:50.471557Z",
+      "last_attempted": "2026-12-22T00:10:50.471557Z",
       "record_count": 0,
       "ok": true,
       "errors": [
@@ -49,9 +49,9 @@
       "url": "https://api.ashbyhq.com/posting-api",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-21T18:33:06.088501Z",
-      "last_attempted": "2026-12-21T18:33:06.088501Z",
-      "record_count": 183,
+      "last_ok": "2026-12-22T00:11:16.503925Z",
+      "last_attempted": "2026-12-22T00:11:16.503925Z",
+      "record_count": 184,
       "ok": true,
       "errors": [
         "Replicate (replicate): GET https://api.ashbyhq.com/posting-api/job-board/replicate failed: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/replicate'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
@@ -64,8 +64,8 @@
       "url": "https://techcrunch.com/tag/layoffs/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-21T18:33:09.688128Z",
-      "last_attempted": "2026-12-21T18:33:09.688128Z",
+      "last_ok": "2026-12-22T00:11:20.313502Z",
+      "last_attempted": "2026-12-22T00:11:20.313502Z",
       "record_count": 1,
       "ok": true,
       "errors": []
@@ -76,11 +76,19 @@
       "url": "https://news.google.com/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-21T18:33:10.025440Z",
-      "last_attempted": "2026-12-21T18:33:10.025440Z",
-      "record_count": 53,
-      "ok": true,
-      "errors": []
+      "last_ok": null,
+      "last_attempted": "2026-12-22T00:11:20.843937Z",
+      "record_count": 0,
+      "ok": false,
+      "errors": [
+        "'tech layoffs': Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search?q=tech+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+        "'bank layoffs': Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search?q=bank+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+        "'healthcare layoffs': Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search?q=healthcare+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+        "'retail layoffs': Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search?q=retail+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+        "'manufacturing layoffs': Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search?q=manufacturing+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+        "'media layoffs': Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search?q=media+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+        "'company layoffs announced': Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search?q=company+layoffs+announced+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+      ]
     },
     {
       "source": "state_warn",
@@ -88,8 +96,8 @@
       "url": "https://data.texas.gov/d/8w53-c4f6",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-21T18:33:12.989019Z",
-      "last_attempted": "2026-12-21T18:33:12.989019Z",
+      "last_ok": "2026-12-22T00:12:18.630710Z",
+      "last_attempted": "2026-12-22T00:12:18.630710Z",
       "record_count": 72,
       "ok": true,
       "errors": []
@@ -100,9 +108,9 @@
       "url": "https://techcrunch.com/category/venture/feed/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-21T18:33:13.688972Z",
-      "last_attempted": "2026-12-21T18:33:13.688972Z",
-      "record_count": 14,
+      "last_ok": "2026-12-22T00:12:20.215360Z",
+      "last_attempted": "2026-12-22T00:12:20.215360Z",
+      "record_count": 13,
       "ok": true,
       "errors": []
     },
@@ -112,9 +120,9 @@
       "url": "https://efts.sec.gov/LATEST/search-index",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-21T18:33:14.603473Z",
-      "last_attempted": "2026-12-21T18:33:14.603473Z",
-      "record_count": 115,
+      "last_ok": "2026-12-22T00:12:20.862450Z",
+      "last_attempted": "2026-12-22T00:12:20.862450Z",
+      "record_count": 112,
       "ok": true,
       "errors": []
     },
@@ -124,8 +132,8 @@
       "url": "https://www.bls.gov/oes/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-21T18:33:15.963350Z",
-      "last_attempted": "2026-12-21T18:33:15.963350Z",
+      "last_ok": "2026-12-22T00:12:23.827344Z",
+      "last_attempted": "2026-12-22T00:12:23.827344Z",
       "record_count": 24,
       "ok": true,
       "errors": []
@@ -136,8 +144,8 @@
       "url": "https://www.bls.gov/ces/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-21T18:33:16.257041Z",
-      "last_attempted": "2026-12-21T18:33:16.257041Z",
+      "last_ok": "2026-12-22T00:12:24.492018Z",
+      "last_attempted": "2026-12-22T00:12:24.492018Z",
       "record_count": 48,
       "ok": true,
       "errors": []
@@ -148,8 +156,8 @@
       "url": "https://www.bls.gov/developers/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-21T18:33:16.384514Z",
-      "last_attempted": "2026-12-21T18:33:16.384514Z",
+      "last_ok": "2026-12-22T00:12:24.657945Z",
+      "last_attempted": "2026-12-22T00:12:24.657945Z",
       "record_count": 30,
       "ok": true,
       "errors": []
@@ -157,10 +165,10 @@
   ],
   "recent_signals": [
     {
-      "id": "66ceeade5b110fe8",
-      "ts": "2026-12-21T13:31:28-05:00",
+      "id": "df3ff24b92cbaf9f",
+      "ts": "2026-12-21T19:08:53-05:00",
       "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5515594008",
+      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5517700008",
       "type": "posting",
       "company": {
         "name": "Anthropic",
@@ -172,58 +180,24 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Anthropic | Applied AI Architect, Public Sector (National Laboratories) | New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+      "raw_text": "Anthropic | Community Platform & Analytics Architect | San Francisco, CA | New York City, NY",
       "tags": [
         "hiring",
         "greenhouse",
         "technology",
-        "CA",
-        "Engineering Management"
+        "CA"
       ],
       "extras": {
-        "role": "Applied AI Architect, Public Sector (National Laboratories)",
-        "location": "New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
-        "function": "Engineering Management",
-        "soc": "11-9041",
+        "role": "Community Platform & Analytics Architect",
+        "location": "San Francisco, CA | New York City, NY",
         "seniority": "mid"
       }
     },
     {
-      "id": "e3316f5463117fb6",
-      "ts": "2026-12-21T13:27:11-05:00",
+      "id": "75410336cd0cd397",
+      "ts": "2026-12-21T19:03:29-05:00",
       "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8494821?gh_jid=8494821",
-      "type": "posting",
-      "company": {
-        "name": "Cloudflare",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Cloudflare | Systems Reliability Engineer (SRE), Edge | Hybrid",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "DevOps / SRE"
-      ],
-      "extras": {
-        "role": "Systems Reliability Engineer (SRE), Edge",
-        "location": "Hybrid",
-        "function": "DevOps / SRE",
-        "soc": "15-1244",
-        "seniority": "mid"
-      }
-    },
-    {
-      "id": "920abb4decca6ffc",
-      "ts": "2026-12-21T13:25:16-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5455627008",
+      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5515849008",
       "type": "posting",
       "company": {
         "name": "Anthropic",
@@ -235,62 +209,27 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Anthropic | Applied AI Architect, Public Sector (Federal Civilian) | New York City, NY; San Francisco, CA; Washington, DC",
+      "raw_text": "Anthropic | Lead Privacy Counsel | New York City, NY; San Francisco, CA",
       "tags": [
         "hiring",
         "greenhouse",
         "technology",
         "CA",
-        "Engineering Management"
+        "Legal / Compliance"
       ],
       "extras": {
-        "role": "Applied AI Architect, Public Sector (Federal Civilian)",
-        "location": "New York City, NY; San Francisco, CA; Washington, DC",
-        "function": "Engineering Management",
-        "soc": "11-9041",
-        "seniority": "mid",
-        "stack": [
-          "llm"
-        ]
+        "role": "Lead Privacy Counsel",
+        "location": "New York City, NY; San Francisco, CA",
+        "function": "Legal / Compliance",
+        "soc": "23-1011",
+        "seniority": "lead"
       }
     },
     {
-      "id": "bb290ee653f3c2c7",
-      "ts": "2026-12-21T13:14:19-05:00",
+      "id": "5389aa763ccf9900",
+      "ts": "2026-12-21T19:02:38-05:00",
       "source": "greenhouse",
-      "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8470928",
-      "type": "posting",
-      "company": {
-        "name": "Pinterest",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Pinterest | Sr. Systems Engineer, Procurement Team | San Francisco, CA, US; Remote, US",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "CA",
-        "Software Engineering"
-      ],
-      "extras": {
-        "role": "Sr. Systems Engineer, Procurement Team",
-        "location": "San Francisco, CA, US; Remote, US",
-        "function": "Software Engineering",
-        "soc": "15-1252",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "27a487b619db81cb",
-      "ts": "2026-12-21T13:13:26-05:00",
-      "source": "greenhouse",
-      "source_url": "https://www.coinbase.com/careers/positions/8144772?gh_jid=8144772",
+      "source_url": "https://www.coinbase.com/careers/positions/8508296?gh_jid=8508296",
       "type": "posting",
       "company": {
         "name": "Coinbase",
@@ -302,86 +241,27 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Coinbase | Sr. Staff Technical Architect, Unified Trading | Remote - USA",
+      "raw_text": "Coinbase | Senior Threat Intelligence Platform Engineer | Remote - USA",
       "tags": [
         "hiring",
         "greenhouse",
-        "finance"
+        "finance",
+        "Software Engineering"
       ],
       "extras": {
-        "role": "Sr. Staff Technical Architect, Unified Trading",
+        "role": "Senior Threat Intelligence Platform Engineer",
         "location": "Remote - USA",
-        "seniority": "staff",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "senior",
         "remote": "remote"
       }
     },
     {
-      "id": "f8e6c9c2c031de7d",
-      "ts": "2026-12-21T13:08:12-05:00",
+      "id": "16cd8a2e611dbb81",
+      "ts": "2026-12-21T19:00:23-05:00",
       "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8506828?t=gh_src=&gh_jid=8506828",
-      "type": "posting",
-      "company": {
-        "name": "Robinhood",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Robinhood | Senior Manager of Design, Brokerage | Menlo Park, CA; New York, NY",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "finance",
-        "CA"
-      ],
-      "extras": {
-        "role": "Senior Manager of Design, Brokerage",
-        "location": "Menlo Park, CA; New York, NY",
-        "seniority": "senior",
-        "remote": "onsite",
-        "stack": [
-          "spark"
-        ]
-      }
-    },
-    {
-      "id": "8252358cfd1326f6",
-      "ts": "2026-12-21T13:06:04-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8457759?t=gh_src=&gh_jid=8457759",
-      "type": "posting",
-      "company": {
-        "name": "Robinhood",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": "IL",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Robinhood | Manager of Quality & Supervision | Chicago, IL; Denver, CO; Lake Mary, FL; Westlake, TX",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "finance",
-        "IL"
-      ],
-      "extras": {
-        "role": "Manager of Quality & Supervision",
-        "location": "Chicago, IL; Denver, CO; Lake Mary, FL; Westlake, TX",
-        "seniority": "manager"
-      }
-    },
-    {
-      "id": "62c4d861ebc38cd4",
-      "ts": "2026-12-21T13:04:41-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8147174?gh_jid=8147174",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8476153?gh_jid=8476153",
       "type": "posting",
       "company": {
         "name": "Cloudflare",
@@ -393,23 +273,333 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Cloudflare | Senior Network Hardware Engineer | Hybrid",
+      "raw_text": "Cloudflare | Senior Software Engineer | Hybrid",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Senior Software Engineer",
+        "location": "Hybrid",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "senior",
+        "remote": "hybrid"
+      }
+    },
+    {
+      "id": "48352e7d80c7bc36",
+      "ts": "2026-12-21T18:59:34-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8456893?gh_jid=8456893",
+      "type": "posting",
+      "company": {
+        "name": "Cloudflare",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Cloudflare | Principal Software Engineer | Hybrid",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Principal Software Engineer",
+        "location": "Hybrid",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "principal"
+      }
+    },
+    {
+      "id": "96a2374e4ce6a3ef",
+      "ts": "2026-12-21T18:44:18-05:00",
+      "source": "greenhouse",
+      "source_url": "https://careers.airbnb.com/positions/8501266?gh_jid=8501266",
+      "type": "posting",
+      "company": {
+        "name": "Airbnb",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Airbnb | Senior Performance and Rewards Manager | San Francisco, United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "Senior Performance and Rewards Manager",
+        "location": "San Francisco, United States",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "133a3ba355e32753",
+      "ts": "2026-12-21T18:33:31-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8508235?t=gh_src=&gh_jid=8508235",
+      "type": "posting",
+      "company": {
+        "name": "Robinhood",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Robinhood | Crypto Compliance Lead, Marketing Communications | Menlo Park, CA; New York, NY",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance",
+        "CA"
+      ],
+      "extras": {
+        "role": "Crypto Compliance Lead, Marketing Communications",
+        "location": "Menlo Park, CA; New York, NY",
+        "seniority": "lead",
+        "remote": "onsite"
+      }
+    },
+    {
+      "id": "1591a175c817f570",
+      "ts": "2026-12-21T18:29:22-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5513336008",
+      "type": "posting",
+      "company": {
+        "name": "Anthropic",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Anthropic | Product Operations Manager, Safeguards | San Francisco, CA | New York City, NY",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "Operations"
+      ],
+      "extras": {
+        "role": "Product Operations Manager, Safeguards",
+        "location": "San Francisco, CA | New York City, NY",
+        "function": "Operations",
+        "soc": "11-1021",
+        "seniority": "manager",
+        "stack": [
+          "go",
+          "rest"
+        ]
+      }
+    },
+    {
+      "id": "9049f3d1481c15c1",
+      "ts": "2026-12-21T18:28:09-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5515416008",
+      "type": "posting",
+      "company": {
+        "name": "Anthropic",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Anthropic | Product Support Specialist | San Francisco, CA | New York City, NY",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "Support"
+      ],
+      "extras": {
+        "role": "Product Support Specialist",
+        "location": "San Francisco, CA | New York City, NY",
+        "function": "Support",
+        "soc": "43-4051",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "c1b326558195b95f",
+      "ts": "2026-12-21T18:16:28-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8329758?gh_jid=8329758",
+      "type": "posting",
+      "company": {
+        "name": "Cloudflare",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Cloudflare | Technical Support Engineer, Zero Trust | Hybrid",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "Support"
+      ],
+      "extras": {
+        "role": "Technical Support Engineer, Zero Trust",
+        "location": "Hybrid",
+        "function": "Support",
+        "soc": "43-4051",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "2bc87bb4156f25d1",
+      "ts": "2026-12-21T18:15:48-05:00",
+      "source": "greenhouse",
+      "source_url": "https://careers.airbnb.com/positions/8501658?gh_jid=8501658",
+      "type": "posting",
+      "company": {
+        "name": "Airbnb",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Airbnb | Legal Intern, Policy | United States",
       "tags": [
         "hiring",
         "greenhouse",
         "technology"
       ],
       "extras": {
-        "role": "Senior Network Hardware Engineer",
-        "location": "Hybrid",
-        "seniority": "senior"
+        "role": "Legal Intern, Policy",
+        "location": "United States",
+        "seniority": "intern"
       }
     },
     {
-      "id": "61d5da1a8f4812e8",
-      "ts": "2026-12-21T12:57:54-05:00",
+      "id": "323c66da0d5337ef",
+      "ts": "2026-12-21T17:57:37-05:00",
       "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8922249002",
+      "source_url": "https://careers.airbnb.com/positions/8507536?gh_jid=8507536",
+      "type": "posting",
+      "company": {
+        "name": "Airbnb",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Airbnb | Senior Staff Software Engineer, Services & Experiences | San Francisco, CA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Senior Staff Software Engineer, Services & Experiences",
+        "location": "San Francisco, CA",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "staff"
+      }
+    },
+    {
+      "id": "a86281d75325d389",
+      "ts": "2026-12-21T17:52:36-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5515838008",
+      "type": "posting",
+      "company": {
+        "name": "Anthropic",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Anthropic | Privacy Governance Lead | Dublin, IE",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Privacy Governance Lead",
+        "location": "Dublin, IE",
+        "seniority": "lead"
+      }
+    },
+    {
+      "id": "3b9d9f55d3f0e245",
+      "ts": "2026-12-21T17:50:46-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5515831008",
+      "type": "posting",
+      "company": {
+        "name": "Anthropic",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Anthropic | Privacy Governance Lead | San Francisco, CA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "Privacy Governance Lead",
+        "location": "San Francisco, CA",
+        "seniority": "lead"
+      }
+    },
+    {
+      "id": "4076afc38f4d7551",
+      "ts": "2026-12-21T17:44:10-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8987314002",
       "type": "posting",
       "company": {
         "name": "GitLab",
@@ -421,29 +611,29 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "GitLab | Intermediate Fullstack Engineer, Subscription Lifecycle | Remote, Canada; Remote, United States",
+      "raw_text": "GitLab | Principal Product Manager, AI Software Factory | Remote Ireland; Remote, United Kingdom",
       "tags": [
         "hiring",
         "greenhouse",
         "technology",
-        "Software Engineering"
+        "Product"
       ],
       "extras": {
-        "role": "Intermediate Fullstack Engineer, Subscription Lifecycle",
-        "location": "Remote, Canada; Remote, United States",
-        "function": "Software Engineering",
-        "soc": "15-1252",
-        "seniority": "mid"
+        "role": "Principal Product Manager, AI Software Factory",
+        "location": "Remote Ireland; Remote, United Kingdom",
+        "function": "Product",
+        "soc": "11-2021",
+        "seniority": "principal"
       }
     },
     {
-      "id": "50e60b1a32a1ca97",
-      "ts": "2026-12-21T12:45:46-05:00",
+      "id": "fbcb13bd2f4aef54",
+      "ts": "2026-12-21T17:41:46-05:00",
       "source": "greenhouse",
-      "source_url": "https://stripe.com/jobs/search?gh_jid=8502393",
+      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8981301002",
       "type": "posting",
       "company": {
-        "name": "Stripe",
+        "name": "GitLab",
         "ticker": null,
         "industry": null,
         "sector": "Technology",
@@ -452,26 +642,56 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Stripe | Licensing & Expansion Manager | US-SF",
+      "raw_text": "GitLab | Counsel, Senior Compliance Specialist | Remote, Netherlands",
       "tags": [
         "hiring",
         "greenhouse",
         "technology"
       ],
       "extras": {
-        "role": "Licensing & Expansion Manager",
-        "location": "US-SF",
-        "seniority": "manager",
-        "stack": [
-          "go"
-        ]
+        "role": "Counsel, Senior Compliance Specialist",
+        "location": "Remote, Netherlands",
+        "seniority": "senior",
+        "remote": "remote"
       }
     },
     {
-      "id": "3b722e13f7b98149",
-      "ts": "2026-12-21T12:41:52-05:00",
+      "id": "a71ddc023c2fe476",
+      "ts": "2026-12-21T17:27:22-05:00",
       "source": "greenhouse",
-      "source_url": "https://stripe.com/jobs/search?gh_jid=7277406",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8495265?t=gh_src=&gh_jid=8495265",
+      "type": "posting",
+      "company": {
+        "name": "Robinhood",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": "CO",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Robinhood | Customer Experience Manager, Core Services | Denver, CO; Westlake, TX",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance",
+        "CO",
+        "Customer Success"
+      ],
+      "extras": {
+        "role": "Customer Experience Manager, Core Services",
+        "location": "Denver, CO; Westlake, TX",
+        "function": "Customer Success",
+        "soc": "13-1161",
+        "seniority": "manager"
+      }
+    },
+    {
+      "id": "4be28173264c63c4",
+      "ts": "2026-12-21T17:26:34-05:00",
+      "source": "greenhouse",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8279867",
       "type": "posting",
       "company": {
         "name": "Stripe",
@@ -483,94 +703,27 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Stripe | Account Executive, Commercial (Hunter) | Chicago ",
+      "raw_text": "Stripe | Program Manager, Commercial Solutions (Product Integration) | SF, NYC, Seattle, Chicago, Remote",
       "tags": [
         "hiring",
         "greenhouse",
         "technology",
-        "IL",
-        "Sales"
+        "IL"
       ],
       "extras": {
-        "role": "Account Executive, Commercial (Hunter)",
-        "location": "Chicago ",
-        "function": "Sales",
-        "soc": "41-3091",
-        "seniority": "mid",
+        "role": "Program Manager, Commercial Solutions (Product Integration)",
+        "location": "SF, NYC, Seattle, Chicago, Remote",
+        "seniority": "manager",
         "stack": [
           "go"
         ]
       }
     },
     {
-      "id": "1775fc94f1357cd3",
-      "ts": "2026-12-21T12:41:52-05:00",
+      "id": "9c1ac9994b8c45b6",
+      "ts": "2026-12-21T17:24:24-05:00",
       "source": "greenhouse",
-      "source_url": "https://stripe.com/jobs/search?gh_jid=6042172",
-      "type": "posting",
-      "company": {
-        "name": "Stripe",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Stripe | Backend Engineer, Core Technology | US-Remote, Chicago, Seattle, San Francisco",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "CA",
-        "Software Engineering"
-      ],
-      "extras": {
-        "role": "Backend Engineer, Core Technology",
-        "location": "US-Remote, Chicago, Seattle, San Francisco",
-        "function": "Software Engineering",
-        "soc": "15-1252",
-        "seniority": "mid",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "21205a16fd6df1ef",
-      "ts": "2026-12-21T12:41:52-05:00",
-      "source": "greenhouse",
-      "source_url": "https://stripe.com/jobs/search?gh_jid=5416444",
-      "type": "posting",
-      "company": {
-        "name": "Stripe",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Stripe | Data Analyst | Canada",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Data / ML"
-      ],
-      "extras": {
-        "role": "Data Analyst",
-        "location": "Canada",
-        "function": "Data / ML",
-        "soc": "15-2051",
-        "seniority": "mid"
-      }
-    },
-    {
-      "id": "1109062fcc892011",
-      "ts": "2026-12-21T12:32:48-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8985068002",
+      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8974387002",
       "type": "posting",
       "company": {
         "name": "GitLab",
@@ -582,229 +735,75 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "GitLab | Account Executive, Netherlands Public Sector | Remote, Netherlands",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Engineering Management"
-      ],
-      "extras": {
-        "role": "Account Executive, Netherlands Public Sector",
-        "location": "Remote, Netherlands",
-        "function": "Engineering Management",
-        "soc": "11-9041",
-        "seniority": "mid"
-      }
-    },
-    {
-      "id": "0d6dc552113df668",
-      "ts": "2026-12-21T12:32:48-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8955474002",
-      "type": "posting",
-      "company": {
-        "name": "GitLab",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "GitLab | Associate Backend Engineer | Remote, United Kingdom",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Software Engineering"
-      ],
-      "extras": {
-        "role": "Associate Backend Engineer",
-        "location": "Remote, United Kingdom",
-        "function": "Software Engineering",
-        "soc": "15-1252",
-        "seniority": "junior"
-      }
-    },
-    {
-      "id": "83be724a711ba7be",
-      "ts": "2026-12-21T12:32:48-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8962191002",
-      "type": "posting",
-      "company": {
-        "name": "GitLab",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "GitLab | Backend Engineer (Go), Primitives: Workflow Engine | Remote, United Kingdom",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Software Engineering"
-      ],
-      "extras": {
-        "role": "Backend Engineer (Go), Primitives: Workflow Engine",
-        "location": "Remote, United Kingdom",
-        "function": "Software Engineering",
-        "soc": "15-1252",
-        "seniority": "mid",
-        "stack": [
-          "go"
-        ]
-      }
-    },
-    {
-      "id": "3b2bc536c4f0bbb4",
-      "ts": "2026-12-21T12:32:48-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8912709002",
-      "type": "posting",
-      "company": {
-        "name": "GitLab",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "GitLab | Backend Engineer, Source Code: Repository Services (Ruby) | Remote, United Kingdom",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Software Engineering"
-      ],
-      "extras": {
-        "role": "Backend Engineer, Source Code: Repository Services (Ruby)",
-        "location": "Remote, United Kingdom",
-        "function": "Software Engineering",
-        "soc": "15-1252",
-        "seniority": "mid"
-      }
-    },
-    {
-      "id": "db77245d0f9e7fcc",
-      "ts": "2026-12-21T12:32:48-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8922427002",
-      "type": "posting",
-      "company": {
-        "name": "GitLab",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "GitLab | Backend Engineer, Source Code: Repository Services (Ruby) | Remote, Canada",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Software Engineering"
-      ],
-      "extras": {
-        "role": "Backend Engineer, Source Code: Repository Services (Ruby)",
-        "location": "Remote, Canada",
-        "function": "Software Engineering",
-        "soc": "15-1252",
-        "seniority": "mid"
-      }
-    },
-    {
-      "id": "e6fa41398a9cdd0b",
-      "ts": "2026-12-21T12:32:48-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8935315002",
-      "type": "posting",
-      "company": {
-        "name": "GitLab",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "GitLab | Backend Engineer, Trusted Agentic Development | Remote, Poland",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Software Engineering"
-      ],
-      "extras": {
-        "role": "Backend Engineer, Trusted Agentic Development",
-        "location": "Remote, Poland",
-        "function": "Software Engineering",
-        "soc": "15-1252",
-        "seniority": "mid"
-      }
-    },
-    {
-      "id": "eea17ad79b38f1f3",
-      "ts": "2026-12-21T12:32:48-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8532274002",
-      "type": "posting",
-      "company": {
-        "name": "GitLab",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "GitLab | Business Development Representative | Remote, Ireland; Remote, Spain; Remote, United Kingdom",
+      "raw_text": "GitLab | Community & Belonging Partner | Remote",
       "tags": [
         "hiring",
         "greenhouse",
         "technology"
       ],
       "extras": {
-        "role": "Business Development Representative",
-        "location": "Remote, Ireland; Remote, Spain; Remote, United Kingdom",
-        "seniority": "mid"
+        "role": "Community & Belonging Partner",
+        "location": "Remote",
+        "seniority": "mid",
+        "remote": "remote"
       }
     },
     {
-      "id": "0519e564ebc3b0ef",
-      "ts": "2026-12-21T05:54:02Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMFhfNlpDanlJVVFiX2FlOWotdUFRNUdVQmk3eWlGbWRzeDNLNlBKSUdtNkphMHEtUk1nTkN2RWxRbVVtWjJaMWJfV0ZFS2dNVVRCVjlTUGkycUNvdWtTUTlYS3BqV3JtQk5DYTE2TU1sdF95WEEzd0FmUVNvT2ZDeFpfcC1Ld9IBhgFBVV95cUxNdjRJZjg0RkpZbzlGTHdPWEF6WHFVOU1pRUk4dE1rcXdIWHlGcGlacnRyWEctc2U4UTNqMUdUQ3ZIbldrYmdyeHFHQzFTMmFsWHluNUFVV1FJRUlsZTBIaU5qTDVoMUFUcEQ0TFppZE5lM25DTzMwc05YU0s0LVh6cmVLYm1GUQ?oc=5",
-      "type": "layoff",
+      "id": "e3f6313692d14c33",
+      "ts": "2026-12-21T17:23:49-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8974434002",
+      "type": "posting",
       "company": {
-        "name": "Volkswagen",
+        "name": "GitLab",
         "ticker": null,
         "industry": null,
-        "sector": "Manufacturing",
+        "sector": "Technology",
         "hq_region": null,
         "size_band": "unknown"
       },
-      "magnitude": 100000.0,
-      "unit": "people",
-      "raw_text": "Volkswagen to cut 100,000 jobs by end of decade",
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "GitLab | Community & Belonging Partner | Remote",
       "tags": [
-        "layoff",
-        "manufacturing"
+        "hiring",
+        "greenhouse",
+        "technology"
       ],
-      "extras": {}
+      "extras": {
+        "role": "Community & Belonging Partner",
+        "location": "Remote",
+        "seniority": "mid",
+        "remote": "remote"
+      }
+    },
+    {
+      "id": "edf6d729fd9ab4b1",
+      "ts": "2026-12-21T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=23197&type=&dateb=&owner=include&count=40",
+      "type": "exec_move",
+      "company": {
+        "name": "Comtech Telecommunications Corp",
+        "ticker": null,
+        "industry": null,
+        "sector": "Telecom",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Comtech Telecommunications Corp reported an executive or board change in an 8-K filing on 2026-12-21.",
+      "tags": [
+        "exec_move",
+        "sec_8k",
+        "telecom"
+      ],
+      "extras": {
+        "adsh": "0000023197-26-000138",
+        "cik": "0000023197",
+        "file_date": "2026-12-21"
+      }
     },
     {
       "id": "31d0e8825c71960b",
@@ -835,6 +834,90 @@
       }
     },
     {
+      "id": "5c3bbd4b9f8a1bee",
+      "ts": "2026-12-21T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1676163&type=&dateb=&owner=include&count=40",
+      "type": "exec_move",
+      "company": {
+        "name": "SS Innovations International, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "SS Innovations International, Inc. reported an executive or board change in an 8-K filing on 2026-12-21.",
+      "tags": [
+        "exec_move",
+        "sec_8k",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0001213900-26-131356",
+        "cik": "0001676163",
+        "file_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "779ddabe5b08728d",
+      "ts": "2026-12-21T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1115864&type=&dateb=&owner=include&count=40",
+      "type": "exec_move",
+      "company": {
+        "name": "Ecominas Corp.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Ecominas Corp. reported an executive or board change in an 8-K filing on 2026-12-21.",
+      "tags": [
+        "exec_move",
+        "sec_8k",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0001477932-26-007661",
+        "cik": "0001115864",
+        "file_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5602dadf49a91319",
+      "ts": "2026-12-21T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1043337&type=&dateb=&owner=include&count=40",
+      "type": "exec_move",
+      "company": {
+        "name": "Stoneridge INC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Stoneridge INC reported an executive or board change in an 8-K filing on 2026-12-21.",
+      "tags": [
+        "exec_move",
+        "sec_8k",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0001043337-26-000095",
+        "cik": "0001043337",
+        "file_date": "2026-12-21"
+      }
+    },
+    {
       "id": "2affd8bb74cb4b22",
       "ts": "2026-12-21T00:00:00Z",
       "source": "sec_edgar",
@@ -859,6 +942,202 @@
       "extras": {
         "adsh": "0001175454-26-000071",
         "cik": "0001175454",
+        "file_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8fe979c284ceb0bc",
+      "ts": "2026-12-21T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1624512&type=&dateb=&owner=include&count=40",
+      "type": "exec_move",
+      "company": {
+        "name": "Boxlight Corp",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Boxlight Corp reported an executive or board change in an 8-K filing on 2026-12-21.",
+      "tags": [
+        "exec_move",
+        "sec_8k",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0001437749-26-040494",
+        "cik": "0001624512",
+        "file_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "86bdb48f9c4ec6b1",
+      "ts": "2026-12-21T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1799191&type=&dateb=&owner=include&count=40",
+      "type": "exec_move",
+      "company": {
+        "name": "Starling Oncology, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Starling Oncology, Inc. reported an executive or board change in an 8-K filing on 2026-12-21.",
+      "tags": [
+        "exec_move",
+        "sec_8k",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0001079973-26-001645",
+        "cik": "0001799191",
+        "file_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "d0b23ee5918dea71",
+      "ts": "2026-12-21T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1089819&type=&dateb=&owner=include&count=40",
+      "type": "exec_move",
+      "company": {
+        "name": "Cleco Corporate Holdings LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Cleco Corporate Holdings LLC reported an executive or board change in an 8-K filing on 2026-12-21.",
+      "tags": [
+        "exec_move",
+        "sec_8k",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0001089819-26-000023",
+        "cik": "0001089819",
+        "file_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "d1174e95f7a2d5d8",
+      "ts": "2026-12-21T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1571776&type=&dateb=&owner=include&count=40",
+      "type": "exec_move",
+      "company": {
+        "name": "Cherry Hill Mortgage Investment Corp",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Cherry Hill Mortgage Investment Corp reported an executive or board change in an 8-K filing on 2026-12-21.",
+      "tags": [
+        "exec_move",
+        "sec_8k",
+        "finance"
+      ],
+      "extras": {
+        "adsh": "0001140361-26-049043",
+        "cik": "0001571776",
+        "file_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "12f798f39187771f",
+      "ts": "2026-12-21T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326771&type=&dateb=&owner=include&count=40",
+      "type": "exec_move",
+      "company": {
+        "name": "Federal Home Loan Bank of Cincinnati",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Federal Home Loan Bank of Cincinnati reported an executive or board change in an 8-K filing on 2026-12-21.",
+      "tags": [
+        "exec_move",
+        "sec_8k",
+        "finance"
+      ],
+      "extras": {
+        "adsh": "0001326771-26-000205",
+        "cik": "0001326771",
+        "file_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5e9cd52c7881b02d",
+      "ts": "2026-12-21T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171374&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "PSSF I Seattle Side Car, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "PSSF I Seattle Side Car, LLC filed a Form D securities offering with the SEC on 2026-12-21.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171374-26-000001",
+        "cik": "0002171374",
+        "file_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4909a74a914526f7",
+      "ts": "2026-12-21T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171332&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Hammad LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Hammad LLC filed a Form D securities offering with the SEC on 2026-12-21.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171332-26-000001",
+        "cik": "0002171332",
         "file_date": "2026-12-21"
       }
     },
@@ -943,6 +1222,34 @@
       "extras": {
         "adsh": "0002171290-26-000001",
         "cik": "0002171290",
+        "file_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "704a347bc37534a9",
+      "ts": "2026-12-21T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171276&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Complexe, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Complexe, Inc. filed a Form D securities offering with the SEC on 2026-12-21.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171276-26-000001",
+        "cik": "0002171276",
         "file_date": "2026-12-21"
       }
     },
@@ -1283,6 +1590,34 @@
       }
     },
     {
+      "id": "2ba80bd8f9eb176c",
+      "ts": "2026-12-21T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170664&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Huckleberry Signals, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Huckleberry Signals, Inc. filed a Form D securities offering with the SEC on 2026-12-21.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170664-26-000001",
+        "cik": "0002170664",
+        "file_date": "2026-12-21"
+      }
+    },
+    {
       "id": "b7264d1d0270d32c",
       "ts": "2026-12-21T00:00:00Z",
       "source": "sec_edgar",
@@ -1309,256 +1644,6 @@
         "cik": "0002170636",
         "file_date": "2026-12-21"
       }
-    },
-    {
-      "id": "fc8b454b800d3ff8",
-      "ts": "2026-12-21T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170327&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "WAGMI 212 - WAGMI Master LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "WAGMI 212 - WAGMI Master LLC filed a Form D securities offering with the SEC on 2026-12-21.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170327-26-000001",
-        "cik": "0002170327",
-        "file_date": "2026-12-21"
-      }
-    },
-    {
-      "id": "fcec5decf0edfc1e",
-      "ts": "2026-12-21T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170112&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Avid Holdings LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Avid Holdings LLC filed a Form D securities offering with the SEC on 2026-12-21.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170112-26-000003",
-        "cik": "0002170112",
-        "file_date": "2026-12-21"
-      }
-    },
-    {
-      "id": "ffe8f67c8b82f31f",
-      "ts": "2026-12-21T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170043&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Ability.AI Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Ability.AI Inc. filed a Form D securities offering with the SEC on 2026-12-21.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170043-26-000002",
-        "cik": "0002170043",
-        "file_date": "2026-12-21"
-      }
-    },
-    {
-      "id": "4fed6b71d31f1e13",
-      "ts": "2026-12-21T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169963&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "ARAME, Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "ARAME, Inc. filed a Form D securities offering with the SEC on 2026-12-21.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002169963-26-000001",
-        "cik": "0002169963",
-        "file_date": "2026-12-21"
-      }
-    },
-    {
-      "id": "bd9e67724fc6f6da",
-      "ts": "2026-12-20T17:54:22Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KUEpHdWVFT3NqWENRbkRDQ2tfUlc4dmRuNzBGSE0xV240b09VaDhSbnZ1c0Uxa29EckFVT29lN0phYjFyTnNzanBTQ1Y5SlhsMVJoZDBuWDE1YURCZnhxWFQxaGh0OXJpOEZV?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Novo Nordisk",
-        "ticker": null,
-        "industry": null,
-        "sector": "Healthcare",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Novo Nordisk Announces More US and Denmark Layoffs After 13,000 Departures",
-      "tags": [
-        "layoff",
-        "healthcare"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "98460080c3d4327c",
-      "ts": "2026-12-20T14:08:22Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3N0lqMWRHcEozSHE3b1dIejV6OXN0dkpOSXhYNnFjMkxkdGhzMy0wd2tMTUJrTU5kWlpDczZtZjh4WTRvVXBiLXlLS2JTeGJRYTBSN3ZNYkpOVmxoN2cwNGRpNTE5cDVtQWRKamdMdllHUGREN3hnaERCZVd1UQ?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Ozempic Maker Novo Nordisk",
-        "ticker": null,
-        "industry": null,
-        "sector": "Healthcare",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 13000.0,
-      "unit": "people",
-      "raw_text": "Ozempic Maker Novo Nordisk Announces More Layoffs in US and Denmark After 13,000 Employee Departures",
-      "tags": [
-        "layoff",
-        "healthcare"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "d4995ac536d3517d",
-      "ts": "2026-12-19T17:03:13Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQUhsc0x5bEh3QlFjS2pGdWVyRGdnbTZld0hEWnFteHJrekNmV0wwb1pmc0ZFWTBCeXViTGluLUlSenhPMFRiVVNLRFhRdWZydlJ0SDVlRzZPbE9PZW1PR29vUUY5WGgzYTVUb2p2WTVqRGVkbjlWaXYwaFl3ZzJaMTRSbTRabU5wZ0JVa1lqMlFVbk54dUo2NlA5cXk4UQ?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Spotify",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 400.0,
-      "unit": "people",
-      "raw_text": "Spotify Cuts 400 Jobs, Meta 8,000: Tech Layoffs Tracker",
-      "tags": [
-        "layoff",
-        "media"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "f6ee100c5ddad105",
-      "ts": "2026-12-18T21:01:44Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMFFQcVlUVXlhMUFRWHJlcnJGZ1lnelpLa0NVeEU3S0JubklKLU5sME9IS1BJNUowVGFyaTBUVHZCZERuQlRnY3dQN1NVMTY4LUE4MW9DdUxlRUhDY0VXSHI0ZW9kWk1mOEliTklpTmxCN25IS0ptd1hUUm1CMXVObUdWTWhyRW1YSzJLSF81N2xYcTNXYjNkOWdJMGJzU3pNUXhJY29CWEdqbWthVVlqdTZRWUV3dUtzbmwyc1JLSUlLRVpOR0VRQkJyZU94aGFPM1E?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "GameMaker",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "GameMaker Announces Layoffs as It Restructures for a More Sustainable Future",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "4ebcc0afd3fbbe2c",
-      "ts": "2026-12-18T17:00:39Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR05vNkZUTldvSU5qMjEyREVsSEZuTFZ6WXc5SlNuVVJYZ0hyNUVadUhRMGRqT2ZtY2pfc2JOMnZRUlNHU2VibmUtdDNBc0plRk9MNEk0X2FHVDNXNldXcFBfVERwOVFrcUEwZFdKU3FBekRUcHNmUFZ1RllzTDNZUjJRNGlPaTZNaExFZ2xkTk1UMnI2RnhEM00zYnZlNkVBMDRN?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Companies Are",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Companies Are Cutting Jobs While Spending More on AI \u2014 Which Workers Are Exposed To AI Layoffs?",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "a24aa37f275b2f0d",
-      "ts": "2026-12-18T08:36:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUDdGUmI2ektSZkUyT1R0NGtPOFBadHRFTjl2WktJSkdyQi1QeXRWaWJ0MU5qUGp4OGJMQUg5Z2FQcDlyX3c0a3N0aDlBT1hwSVp5eElCd19uTVcxczQyN0ZmcFpmdTFVNlN1aDBvRGROZ2FCWmdHNXp4Q2ZqRkZrd25vSFhQU1I3M01VZw?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Qualcomm",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Qualcomm announces company-wide layoffs",
-      "tags": [
-        "layoff",
-        "technology"
-      ],
-      "extras": {}
     },
     {
       "id": "74662a4151f93399",
@@ -1813,493 +1898,10 @@
       }
     },
     {
-      "id": "c5f6882ca0745935",
-      "ts": "2026-12-18T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=99302&type=&dateb=&owner=include&count=40",
-      "type": "exec_move",
-      "company": {
-        "name": "Transcat INC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Transcat INC reported an executive or board change in an 8-K filing on 2026-12-18.",
-      "tags": [
-        "exec_move",
-        "sec_8k",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0001206774-26-000645",
-        "cik": "0000099302",
-        "file_date": "2026-12-18"
-      }
-    },
-    {
-      "id": "766a4ae83d34d5eb",
-      "ts": "2026-12-18T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1839285&type=&dateb=&owner=include&count=40",
-      "type": "exec_move",
-      "company": {
-        "name": "Healthcare Triangle, Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Healthcare",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Healthcare Triangle, Inc. reported an executive or board change in an 8-K filing on 2026-12-18.",
-      "tags": [
-        "exec_move",
-        "sec_8k",
-        "healthcare"
-      ],
-      "extras": {
-        "adsh": "0001213900-26-130992",
-        "cik": "0001839285",
-        "file_date": "2026-12-18"
-      }
-    },
-    {
-      "id": "cab65a002d89cfd1",
-      "ts": "2026-12-18T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=31791&type=&dateb=&owner=include&count=40",
-      "type": "exec_move",
-      "company": {
-        "name": "Revvity, Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Revvity, Inc. reported an executive or board change in an 8-K filing on 2026-12-18.",
-      "tags": [
-        "exec_move",
-        "sec_8k",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0001193125-26-502187",
-        "cik": "0000031791",
-        "file_date": "2026-12-18"
-      }
-    },
-    {
-      "id": "7f6ee137966fb438",
-      "ts": "2026-12-18T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1605301&type=&dateb=&owner=include&count=40",
-      "type": "exec_move",
-      "company": {
-        "name": "CB Financial Services, Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "CB Financial Services, Inc. reported an executive or board change in an 8-K filing on 2026-12-18.",
-      "tags": [
-        "exec_move",
-        "sec_8k",
-        "finance"
-      ],
-      "extras": {
-        "adsh": "0001605301-26-000047",
-        "cik": "0001605301",
-        "file_date": "2026-12-18"
-      }
-    },
-    {
-      "id": "2eccb848a90290f5",
-      "ts": "2026-12-18T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1780312&type=&dateb=&owner=include&count=40",
-      "type": "exec_move",
-      "company": {
-        "name": "AST SpaceMobile, Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "AST SpaceMobile, Inc. reported an executive or board change in an 8-K filing on 2026-12-18.",
-      "tags": [
-        "exec_move",
-        "sec_8k",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0001493152-26-057290",
-        "cik": "0001780312",
-        "file_date": "2026-12-18"
-      }
-    },
-    {
-      "id": "c80bacaa5d49364a",
-      "ts": "2026-12-18T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=94344&type=&dateb=&owner=include&count=40",
-      "type": "exec_move",
-      "company": {
-        "name": "Stewart Information Services Corp",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Stewart Information Services Corp reported an executive or board change in an 8-K filing on 2026-12-18.",
-      "tags": [
-        "exec_move",
-        "sec_8k",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0001104659-26-139152",
-        "cik": "0000094344",
-        "file_date": "2026-12-18"
-      }
-    },
-    {
-      "id": "1688f3eb886ac328",
-      "ts": "2026-12-17T17:42:59Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdGkySjVFUmtESkkzXzhfMU9zRWdQT1Q5WVBqMlhhQ2dYRzYteW5vbmZXREhJTWVTWlZYOUVvdHI3SUUzT2Fhc2VyNzhUUE5mY0J6c3YybTBGcnY5MXo2cVMxeUpxbWhoWi0xUUNIQ0pDU1VpOU1vQzR0OVV0eHVYR2w2ZmJtUmNycGJxTkd3?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Boeing",
-        "ticker": null,
-        "industry": null,
-        "sector": "Manufacturing",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Boeing announces layoffs in Puget Sound and Gresham",
-      "tags": [
-        "layoff",
-        "manufacturing"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "8a668deadc54ef80",
-      "ts": "2026-12-17T11:04:09Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb3hXdUZhdVJFY3dtRUxMdHY3VmRqMlk5STEwSXJJWHp2YVNaZjBXX00wbWJiWV9iZVNqZFJkRU1tUm9OeWR4NnUxN0tWYWh0ZXNYbTQ1b09QZHZsX3hjM3hzOHR4cDdWbmNoY1ZJZ19nS2I5amJDNlVVODRKQ1BlZW84QkhfNEx3bEdKVmpVR3pOeDZVdTE2dmhGUDVtcUxUT1BvUGJfXzZrX2VpRVd6VlMyNGktc1YzMXNJWlQyZGdjRzM0eHFpdURNWE5UTV9pZzBZVHRlQkNKLWFycUE?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "GameMaker",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "GameMaker announces layoffs as it says it needs 'to change our business model and restructure the company'",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "6e72e62fde804ba0",
-      "ts": "2026-12-17T09:58:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqb3ZESDJSNm5nTExDdVN1LU1yRlphQ1NFUVB6TERWYm9zMVZyaDdscHRGTmd4VlJBTWhVNjVXUlp5UjV1MmlVczRIQXRYbzhLMWJ2RVZtSVRuTGo2UGV6UUFrNVdQdG8?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Deel",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Deel launches 'layoffs as a service,' raising questions about who it really protects",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "5cca5d20c9b16e04",
-      "ts": "2026-12-17T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1051512&type=&dateb=&owner=include&count=40",
-      "type": "exec_move",
-      "company": {
-        "name": "Telephone & Data Systems INC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Telephone & Data Systems INC reported an executive or board change in an 8-K filing on 2026-12-17.",
-      "tags": [
-        "exec_move",
-        "sec_8k",
-        "technology"
-      ],
-      "extras": {
-        "adsh": "0001051512-26-000082",
-        "cik": "0001051512",
-        "file_date": "2026-12-17"
-      }
-    },
-    {
-      "id": "c91c3d3dd9bda482",
-      "ts": "2026-12-17T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1849635&type=&dateb=&owner=include&count=40",
-      "type": "exec_move",
-      "company": {
-        "name": "Trump Media & Technology Group Corp.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Trump Media & Technology Group Corp. reported an executive or board change in an 8-K filing on 2026-12-17.",
-      "tags": [
-        "exec_move",
-        "sec_8k",
-        "technology"
-      ],
-      "extras": {
-        "adsh": "0001437749-26-040069",
-        "cik": "0001849635",
-        "file_date": "2026-12-17"
-      }
-    },
-    {
-      "id": "3909ee78c30821e8",
-      "ts": "2026-12-17T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=833640&type=&dateb=&owner=include&count=40",
-      "type": "exec_move",
-      "company": {
-        "name": "Power Integrations INC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Power Integrations INC reported an executive or board change in an 8-K filing on 2026-12-17.",
-      "tags": [
-        "exec_move",
-        "sec_8k",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0001213900-26-130504",
-        "cik": "0000833640",
-        "file_date": "2026-12-17"
-      }
-    },
-    {
-      "id": "156604239988b000",
-      "ts": "2026-12-16T23:06:50Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLUEtdXdkc3RYXzFjMTdDM3kzRnJPVW1CMUdUbS1EcnlFd0VqaWpRSGNIYlV1SldveFVmcjdsUEhzQXI0WFpwSXlLTXpXNGhHVFk4SUEwN3lPSmZCbDZiX0NSVVJEUUVINUQ1aHlaNXJpLWlpLUwxVlVzVktWcmphb3FIUUw?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "United Coal Company",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "United Coal Company announces closure, 309 laid off",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "acc69710c0a38486",
-      "ts": "2026-12-16T16:59:10Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb3Baam9NQV9QYm1CNFAtOG53QXJxMGRmZTlfN2I3QzR5MjVDbE81TWhRV2EybEhuRkJmNzVacjQ3RmUyUXFlbEstdlVXNDE4c3NaU2ZKbXhPb3J1enBmVnAxVkVHRG1DTkNrRlJEQlZZRFIteW5jeWxKSjFKMXhKeTFZOXREaUtaTDFxeXF0NFRUWFg4Y0hj0gGyAUFVX3lxTE91YmlkdW9oZnRPbENTN2hiRkx3VjVOQW0xdk9nQlFSU24zTjlhaVVrbmVsc0FhRW1XVTlIUWZLWGpPUjB5ZlpNam1qRlpYS2JjQUgyWlR0Z0xVSzBIQjNTZUVHZEx1c0dxN3ZmbndjUnpFeEMyQXRydjhkTXlYekM5MHZLREZCcVNtSnhsQldOSWdYRHF2V0duWUVyaUNDb0hHS3c5TUJOeG54RWRFSzdOdFE?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "These MN Companies",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": "MN",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "These MN Companies Announced The Biggest Layoffs Of 2026: List",
-      "tags": [
-        "layoff",
-        "other",
-        "MN"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "fc3ba7ac1475d893",
-      "ts": "2026-12-15T16:09:43Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORkM0NmxQLTR3RGN0MzRaQW50M0hDX2pLVkNXU25MdVpkbHlLczRwRzBWb3RxcF9POWNzQnlxa3l0ZXhJVjhITUk3aVllSmhMSDFRdWFTRHNUWUJWaUdRRVlPUHR3VENGbzF6TTUtZmRTc0VhM3phS0QyYVNxRDJCS3lxVkZVWldMM3dxX0JqMkd1TmJZMExERGxWbU1DQ2d0QWlnam0xVWNxVFlYM0R1R1dIV0ZWZ3piLWtFaFppSGw1dGtS?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Santander",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Santander reduces proposed job cuts at tech unit to below 2,000, union says",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "91630354cb4fb1ac",
-      "ts": "2026-12-14T19:49:56Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb1hwcDRxbVZJZ2E5RGtoNDIzdDd6NlkzSldyMS1ScEJjX0Rqb0swUGlhNlBSSXFudnZGdHVONzc4QWstQjc2Ukk4cndQN1lwV0xoaml2OWxET3poaDFHN0c2OG9IS2xJV3JHR3VNRmhkOW5xU1ZTYy12YTFBQmR3VmVrSjFsZWtROXJuT1BhbVhGR3BLdUN3N21aSC1tX2tyYVozQ19aVnFsdw?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Boeing",
-        "ticker": null,
-        "industry": null,
-        "sector": "Manufacturing",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 835.0,
-      "unit": "people",
-      "raw_text": "Boeing announces layoffs of 835 employees; including South County - Enumclaw Courier-Herald",
-      "tags": [
-        "layoff",
-        "manufacturing"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "db17e78759db55f8",
-      "ts": "2026-12-11T08:00:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVXJSQy1kemZXNUl4cXBpWG1tbzFpTWZJbjRzZFJINFg0cTlaU1lHVlBQbURRcjB4MUFZQlR4V19SNmlPWXI4Wk9xMjBNOE9xYUU4Ym92R1dFbXhpUjZQUUUxUUVLcWpSeXJ4dkRzblFPUDF4YXpLWlRIRnNscVhORllvX0V4S1I3ME94WDVrcWN0YXBSVGstSEVLVlYxTnN3VFJIaUZpZjJRa05B?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Goldman Sachs Plans To",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Goldman Sachs Plans To Cut Junior Hires By 10% Amid AI Push",
-      "tags": [
-        "layoff",
-        "finance"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "d869dcf10d2a0f79",
-      "ts": "2026-12-10T08:00:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX3dySWFoaXV0Y0kwYm5kazlvTGpZX2c0ZFVzZnl2V3VMZzEzLV9wQ05GcWFYejRfYTlpOTRHZmNPX3RGSXAtMGNmSzh3Z0FpWnNoRlJuSDMtei1UR2ZBMlc5cG1GVXRKTExJMWJ2WTRsb3M1dl9wNTdxQUpKNWpyMnZwTEh0Ylhia1dpNVFscUwxMkdJTHdPNkVjSzU5Y2czMUowNlZJbFdyazNlcEUzS3ZmWWduTWNzVlE?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Aptly Match",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Aptly Match Launches Career-Matching Platform Founded After Layoff",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "547f12b0596f9695",
-      "ts": "2026-12-10T08:00:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObXVwd05wNy1pdjVkV2gtaGp2QTNSN2M5eWpVSVFyU2hhOFpiUmdxdzNfOG95dUxmd19Qdl92eTJZM25CTlpxWlFvQnhvampENHFFcnRrdnJHM1gxS01MdVBPV2hLRkZ0Y3lqMVpkZVVQdW5pa1AyNGtRWDFod1NUUExIRndJVUdnY2loTy1QT3ZWaU1NMVhRSTBQWi12S0swN1E?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Two Companies",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Two Companies Announce 177 Layoffs Amid Permanent Tennessee Closure",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "59ce0d22c8425128",
-      "ts": "2026-12-09T08:00:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ2ppai1SV040cW8zM2pxcGNub2s0cnc4U0JkNEh0UXozOUNaMGRDbEViN1lRNzVmTlNvZ3Z2djdDOHdEZjhzYVYyS1FRaU5naEhvZ0ZFZ21KZ0pPbDhIUzk1TFI0SFdUcDVDcklmSDVXaTNVdVcyS1lHd2N5bVFRQW80RW9xM0Zna1JQUXRtNGhBTUtGR09jaGJWT0xxV1BPdVdYdA?oc=5",
+      "id": "255a638d08e4e963",
+      "ts": "2026-12-09T12:15:01Z",
+      "source": "layoffs_fyi",
+      "source_url": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
       "type": "layoff",
       "company": {
         "name": "Spotify",
@@ -2319,50 +1921,381 @@
       "extras": {}
     },
     {
-      "id": "f4f31bcaac61170c",
-      "ts": "2026-12-08T18:33:17Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZUJJamFnMm1WX1dwT2t1NzR2WldoT3JQMzZkNjJhNDRMdHpOZVFTTVVZN0hUdlJFOGNybGNjVkVTbUZrYm93bTRqZHdYR1VYdFEtOEYxd2RNckpGdnFxbzlaeW96YkxHTGFEd1JLWnRabS1fVms1UHBmdmJhVEszd3NDMGdoYklPc3pUel9BWl9qR190TlgydFhiSTdJVzg2dm81YTdFZGhpLTJi?oc=5",
+      "id": "03da2e7efb61087a",
+      "ts": "2026-12-08T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
       "type": "layoff",
       "company": {
-        "name": "Flock Safety",
+        "name": "Summit BHC Egypt, LLC-Great Oaks Recovery Center",
         "ticker": null,
         "industry": null,
         "sector": "Other",
-        "hq_region": null,
+        "hq_region": "TX",
         "size_band": "unknown"
       },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Flock Safety announces second round of mass layoffs amid massive pushback",
+      "magnitude": 53.0,
+      "unit": "people",
+      "raw_text": "Summit BHC Egypt, LLC-Great Oaks Recovery Center filed a WARN notice for 53 jobs in Egypt, TX.",
       "tags": [
         "layoff",
+        "warn",
+        "tx",
         "other"
       ],
-      "extras": {}
+      "extras": {
+        "state": "TX",
+        "city": "Egypt",
+        "warn": true
+      }
     },
     {
-      "id": "b8101f634f4f58a6",
-      "ts": "2026-12-08T08:00:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY2RVS09CajNiSDBSOS1IRGZKVVgyMDQwZ1NwNFE3NDlRcUZOZUhobERlVVhmdk0tZXhJRUtQMjVHOUxVdHZEMnBSTy1WRWo4WXFPYzYtYkZYck5FZU1EQ1IzZkJQUzdCcXZianl2MmFXMnZYbFI5ZGQxTW9BQWlkWlJJOHljMnE3WmFucWpaYVA3VlB2SU9WN0hvbGVhRjhjZHlHN3l3ZUFOUQ?oc=5",
+      "id": "50be2d9d6a331a40",
+      "ts": "2026-12-04T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
       "type": "layoff",
       "company": {
-        "name": "Canva",
+        "name": "ExpressPoint Technology Services, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 27.0,
+      "unit": "people",
+      "raw_text": "ExpressPoint Technology Services, Inc. filed a WARN notice for 27 jobs in El Paso, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "technology"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "El Paso",
+        "warn": true
+      }
+    },
+    {
+      "id": "d4fe5c06c401c55a",
+      "ts": "2026-11-23T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "CPC Special Logistics West, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Logistics",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 153.0,
+      "unit": "people",
+      "raw_text": "CPC Special Logistics West, LLC filed a WARN notice for 153 jobs in Waxahachie, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "logistics"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Waxahachie",
+        "warn": true
+      }
+    },
+    {
+      "id": "3fbe63b91d7e7e84",
+      "ts": "2026-11-23T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "CPC Special Logistics South, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Logistics",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 17.0,
+      "unit": "people",
+      "raw_text": "CPC Special Logistics South, LLC filed a WARN notice for 17 jobs in Waxahachie, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "logistics"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Waxahachie",
+        "warn": true
+      }
+    },
+    {
+      "id": "add4754d8be10496",
+      "ts": "2026-11-23T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Interface Security Systems",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 49.0,
+      "unit": "people",
+      "raw_text": "Interface Security Systems filed a WARN notice for 49 jobs in Plano, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "technology"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Plano",
+        "warn": true
+      }
+    },
+    {
+      "id": "ba136862d6889910",
+      "ts": "2026-11-19T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "KVP Energy Services",
+        "ticker": null,
+        "industry": null,
+        "sector": "Energy",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 47.0,
+      "unit": "people",
+      "raw_text": "KVP Energy Services filed a WARN notice for 47 jobs in Andrews, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "energy"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Andrews",
+        "warn": true
+      }
+    },
+    {
+      "id": "659f6da77e1bfe78",
+      "ts": "2026-11-17T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "M&M Manufacturing, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Manufacturing",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 110.0,
+      "unit": "people",
+      "raw_text": "M&M Manufacturing, Inc. filed a WARN notice for 110 jobs in Garland, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "manufacturing"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Garland",
+        "warn": true
+      }
+    },
+    {
+      "id": "9565e3be80f60e82",
+      "ts": "2026-11-17T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Penske Logistics LLC (Laredo)",
+        "ticker": null,
+        "industry": null,
+        "sector": "Logistics",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 89.0,
+      "unit": "people",
+      "raw_text": "Penske Logistics LLC (Laredo) filed a WARN notice for 89 jobs in Laredo, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "logistics"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Laredo",
+        "warn": true
+      }
+    },
+    {
+      "id": "b422c1935a4a458c",
+      "ts": "2026-11-17T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Penske Logistics LLC (El Paso)",
+        "ticker": null,
+        "industry": null,
+        "sector": "Logistics",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 110.0,
+      "unit": "people",
+      "raw_text": "Penske Logistics LLC (El Paso) filed a WARN notice for 110 jobs in El Paso, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "logistics"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "El Paso",
+        "warn": true
+      }
+    },
+    {
+      "id": "30a633330efcb620",
+      "ts": "2026-11-17T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Catholic Charities of the Archdiocese of Galveston-Houston (Houston)",
         "ticker": null,
         "industry": null,
         "sector": "Other",
-        "hq_region": null,
+        "hq_region": "TX",
         "size_band": "unknown"
       },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "magnitude": 380.0,
+      "unit": "people",
+      "raw_text": "Catholic Charities of the Archdiocese of Galveston-Houston (Houston) filed a WARN notice for 380 jobs in Houston, TX.",
       "tags": [
         "layoff",
+        "warn",
+        "tx",
         "other"
       ],
-      "extras": {}
+      "extras": {
+        "state": "TX",
+        "city": "Houston",
+        "warn": true
+      }
+    },
+    {
+      "id": "590e22e686d9e4f7",
+      "ts": "2026-11-03T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Family Endeavors, Inc. (\u201cEndeavors\u201d)",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 153.0,
+      "unit": "people",
+      "raw_text": "Family Endeavors, Inc. (\u201cEndeavors\u201d) filed a WARN notice for 153 jobs in San Antonio, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "San Antonio",
+        "warn": true
+      }
+    },
+    {
+      "id": "3c567fb7b3417a75",
+      "ts": "2026-11-03T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "MV Transportation, Inc (Corpus Christi)",
+        "ticker": null,
+        "industry": null,
+        "sector": "Logistics",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 96.0,
+      "unit": "people",
+      "raw_text": "MV Transportation, Inc (Corpus Christi) filed a WARN notice for 96 jobs in Corpus Christi, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "logistics"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Corpus Christi",
+        "warn": true
+      }
+    },
+    {
+      "id": "0f86af3cd85cb870",
+      "ts": "2026-11-03T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "ECAM Technologies Corp",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 89.0,
+      "unit": "people",
+      "raw_text": "ECAM Technologies Corp filed a WARN notice for 89 jobs in San Antonio, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "technology"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "San Antonio",
+        "warn": true
+      }
     },
     {
       "id": "c07270f1da4847a3",
@@ -2589,6 +2522,180 @@
         "ces0500000003"
       ],
       "extras": {}
+    },
+    {
+      "id": "5c9795c3cc615d2b",
+      "ts": "2026-10-27T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Herzog Contracting Corp",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 15.0,
+      "unit": "people",
+      "raw_text": "Herzog Contracting Corp filed a WARN notice for 15 jobs in Austin, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Austin",
+        "warn": true
+      }
+    },
+    {
+      "id": "35d601c51f2d0260",
+      "ts": "2026-10-27T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Herzog Technologies, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 10.0,
+      "unit": "people",
+      "raw_text": "Herzog Technologies, Inc. filed a WARN notice for 10 jobs in Austin, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "technology"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Austin",
+        "warn": true
+      }
+    },
+    {
+      "id": "e8dec12f8f42fdd1",
+      "ts": "2026-10-27T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Herzog Transit Services , Inc",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 84.0,
+      "unit": "people",
+      "raw_text": "Herzog Transit Services , Inc filed a WARN notice for 84 jobs in Austin, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Austin",
+        "warn": true
+      }
+    },
+    {
+      "id": "84561985c22933a7",
+      "ts": "2026-10-07T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Provider Partner Care Management L.P",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 79.0,
+      "unit": "people",
+      "raw_text": "Provider Partner Care Management L.P filed a WARN notice for 79 jobs in Fort Worth, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Fort Worth",
+        "warn": true
+      }
+    },
+    {
+      "id": "bce39a47d72fc6a4",
+      "ts": "2026-10-06T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Cayuga Home for Children",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 18.0,
+      "unit": "people",
+      "raw_text": "Cayuga Home for Children filed a WARN notice for 18 jobs in Arlington, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "Arlington",
+        "warn": true
+      }
+    },
+    {
+      "id": "68db18dde7b7bc2a",
+      "ts": "2026-10-02T00:00:00Z",
+      "source": "state_warn",
+      "source_url": "https://data.texas.gov/d/8w53-c4f6",
+      "type": "layoff",
+      "company": {
+        "name": "Grunt Style, LLC (San Antonio)",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "TX",
+        "size_band": "unknown"
+      },
+      "magnitude": 19.0,
+      "unit": "people",
+      "raw_text": "Grunt Style, LLC (San Antonio) filed a WARN notice for 19 jobs in San Antonio, TX.",
+      "tags": [
+        "layoff",
+        "warn",
+        "tx",
+        "other"
+      ],
+      "extras": {
+        "state": "TX",
+        "city": "San Antonio",
+        "warn": true
+      }
     },
     {
       "id": "3e78eb8710c11559",
@@ -2818,34 +2925,34 @@
     }
   ],
   "sector_matrix": {
-    "generated_at": "2026-12-21T18:32:07.605011Z",
+    "generated_at": "2026-12-22T00:10:25.146421Z",
     "cells": [
       {
         "sector": "Technology",
         "signal_type": "layoff",
-        "count_7d": 1,
-        "count_30d": 3,
+        "count_7d": 0,
+        "count_30d": 2,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 0.3
+        "z_score": -0.47
       },
       {
         "sector": "Technology",
         "signal_type": "posting",
-        "count_7d": 1487,
-        "count_30d": 2733,
+        "count_7d": 1499,
+        "count_30d": 2749,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 33.63
+        "z_score": 33.86
       },
       {
         "sector": "Technology",
         "signal_type": "exec_move",
-        "count_7d": 5,
+        "count_7d": 4,
         "count_30d": 6,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 3.04
+        "z_score": 2.2
       },
       {
         "sector": "Technology",
@@ -2869,28 +2976,28 @@
         "sector": "Finance",
         "signal_type": "layoff",
         "count_7d": 0,
-        "count_30d": 1,
+        "count_30d": 0,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": -0.23
+        "z_score": null
       },
       {
         "sector": "Finance",
         "signal_type": "posting",
         "count_7d": 129,
-        "count_30d": 335,
+        "count_30d": 342,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 5.75
+        "z_score": 5.51
       },
       {
         "sector": "Finance",
         "signal_type": "exec_move",
-        "count_7d": 5,
-        "count_30d": 11,
+        "count_7d": 7,
+        "count_30d": 12,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 1.52
+        "z_score": 2.51
       },
       {
         "sector": "Finance",
@@ -2913,20 +3020,20 @@
       {
         "sector": "Healthcare",
         "signal_type": "layoff",
-        "count_7d": 2,
-        "count_30d": 7,
-        "magnitude_7d": 13000.0,
+        "count_7d": 0,
+        "count_30d": 0,
+        "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 0.29
+        "z_score": null
       },
       {
         "sector": "Healthcare",
         "signal_type": "posting",
         "count_7d": 37,
-        "count_30d": 164,
+        "count_30d": 165,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": -0.2
+        "z_score": -0.24
       },
       {
         "sector": "Healthcare",
@@ -2985,11 +3092,11 @@
       {
         "sector": "CPG",
         "signal_type": "funding",
-        "count_7d": 0,
-        "count_30d": 0,
+        "count_7d": 1,
+        "count_30d": 1,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": null
+        "z_score": 0.77
       },
       {
         "sector": "CPG",
@@ -3003,11 +3110,11 @@
       {
         "sector": "Manufacturing",
         "signal_type": "layoff",
-        "count_7d": 3,
-        "count_30d": 4,
-        "magnitude_7d": 100835.0,
+        "count_7d": 0,
+        "count_30d": 0,
+        "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 2.07
+        "z_score": null
       },
       {
         "sector": "Manufacturing",
@@ -3049,10 +3156,10 @@
         "sector": "Retail",
         "signal_type": "layoff",
         "count_7d": 0,
-        "count_30d": 3,
+        "count_30d": 0,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": -0.7
+        "z_score": null
       },
       {
         "sector": "Retail",
@@ -3093,11 +3200,11 @@
       {
         "sector": "Media",
         "signal_type": "layoff",
-        "count_7d": 1,
-        "count_30d": 2,
-        "magnitude_7d": 400.0,
+        "count_7d": 0,
+        "count_30d": 1,
+        "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 0.53
+        "z_score": -0.23
       },
       {
         "sector": "Media",
@@ -3336,11 +3443,11 @@
       {
         "sector": "Telecom",
         "signal_type": "exec_move",
-        "count_7d": 0,
-        "count_30d": 0,
+        "count_7d": 1,
+        "count_30d": 1,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": null
+        "z_score": 0.77
       },
       {
         "sector": "Telecom",
@@ -3363,112 +3470,20 @@
     ]
   },
   "layoff_pulse": {
-    "events_7d": 14,
-    "events_30d": 41,
+    "events_7d": 0,
+    "events_30d": 6,
     "events_prev_30d": 11,
-    "companies_30d": 32,
-    "disclosed_jobs_30d": 116597,
-    "disclosed_events_30d": 16,
+    "companies_30d": 6,
+    "disclosed_jobs_30d": 699,
+    "disclosed_events_30d": 6,
     "warn_events_30d": 5,
     "warn_events_total": 72,
     "top_events": [
       {
-        "id": "0519e564ebc3b0ef",
-        "ts": "2026-12-21T05:54:02Z",
-        "source": "news_layoffs",
-        "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMFhfNlpDanlJVVFiX2FlOWotdUFRNUdVQmk3eWlGbWRzeDNLNlBKSUdtNkphMHEtUk1nTkN2RWxRbVVtWjJaMWJfV0ZFS2dNVVRCVjlTUGkycUNvdWtTUTlYS3BqV3JtQk5DYTE2TU1sdF95WEEzd0FmUVNvT2ZDeFpfcC1Ld9IBhgFBVV95cUxNdjRJZjg0RkpZbzlGTHdPWEF6WHFVOU1pRUk4dE1rcXdIWHlGcGlacnRyWEctc2U4UTNqMUdUQ3ZIbldrYmdyeHFHQzFTMmFsWHluNUFVV1FJRUlsZTBIaU5qTDVoMUFUcEQ0TFppZE5lM25DTzMwc05YU0s0LVh6cmVLYm1GUQ?oc=5",
-        "type": "layoff",
-        "company": {
-          "name": "Volkswagen",
-          "ticker": null,
-          "industry": null,
-          "sector": "Manufacturing",
-          "hq_region": null,
-          "size_band": "unknown"
-        },
-        "magnitude": 100000.0,
-        "unit": "people",
-        "raw_text": "Volkswagen to cut 100,000 jobs by end of decade",
-        "tags": [
-          "layoff",
-          "manufacturing"
-        ],
-        "extras": {}
-      },
-      {
-        "id": "98460080c3d4327c",
-        "ts": "2026-12-20T14:08:22Z",
-        "source": "news_layoffs",
-        "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3N0lqMWRHcEozSHE3b1dIejV6OXN0dkpOSXhYNnFjMkxkdGhzMy0wd2tMTUJrTU5kWlpDczZtZjh4WTRvVXBiLXlLS2JTeGJRYTBSN3ZNYkpOVmxoN2cwNGRpNTE5cDVtQWRKamdMdllHUGREN3hnaERCZVd1UQ?oc=5",
-        "type": "layoff",
-        "company": {
-          "name": "Ozempic Maker Novo Nordisk",
-          "ticker": null,
-          "industry": null,
-          "sector": "Healthcare",
-          "hq_region": null,
-          "size_band": "unknown"
-        },
-        "magnitude": 13000.0,
-        "unit": "people",
-        "raw_text": "Ozempic Maker Novo Nordisk Announces More Layoffs in US and Denmark After 13,000 Employee Departures",
-        "tags": [
-          "layoff",
-          "healthcare"
-        ],
-        "extras": {}
-      },
-      {
-        "id": "d48e725cdd5a6cee",
-        "ts": "2026-12-02T08:00:00Z",
-        "source": "news_layoffs",
-        "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZ3h5bjhPbkdsZW5lUUplb1gyR3NfdWRBdXg0VWJzRC02a1dlOTN1eHJaVGplbnhZa0tyZ2NwcVNORWxEQUdHMENvOVlWREY3a1pCcjlHWjJxLUx3SmdoNXJzNVhJcm1vNkU5RnFHVEpJQmtMZWhTRjRNVThYMkZGUUhZaFl5RVBKODJEcWRjd1duNURmVGt5SnlHVlh0bVo2S0JNdG1jaUxfM1dYb1I4MXAxNG5FSEdBdnRUeFNUQThtdWVfMEJFTlNyMXd2a1lsbVg1ZHZzNktJekJiVVBOc0pEZjJoS3FDdnUycDV1T0NzeGxU0gH6AUFVX3lxTE4wOVd5Rm5MUFpuYXh3RXZQWVhOa2x2ODh6UEc4S3lMeUxfT0VqMEZwQlJSWWJ4OU8xMzBqWXFyNFNlandjcE9lM096dnRPMkd5NksxNjNHa2xURHpsXzRXd0hfRzNxXy1fbU9CR1gtMlF1bFcwQUYwQmJRVWZWdE96ekswX3daSVBMR3d1V056SE1HeWF4dFVCNGd0eWUtWDBRc0ZCWkl4RHltWW5Pa0hYWG1YWGc1Q1Bpc29yNzdZcW5jR01PTG1mV05uaGZyaUIwYjBNMzBTS0dDQTQyN0lpeExQTXNnQmR0WkdFbFU0Z3hidGx6NGpWSlE?oc=5",
-        "type": "layoff",
-        "company": {
-          "name": "Amazon",
-          "ticker": null,
-          "industry": null,
-          "sector": "Retail",
-          "hq_region": null,
-          "size_band": "unknown"
-        },
-        "magnitude": 1000.0,
-        "unit": "people",
-        "raw_text": "Amazon Cuts Nearly 1,000 Jobs Across Kindle, Books, Retail And HR Teams Amid Ongoing Workforce Restructuring",
-        "tags": [
-          "layoff",
-          "retail"
-        ],
-        "extras": {}
-      },
-      {
-        "id": "91630354cb4fb1ac",
-        "ts": "2026-12-14T19:49:56Z",
-        "source": "news_layoffs",
-        "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb1hwcDRxbVZJZ2E5RGtoNDIzdDd6NlkzSldyMS1ScEJjX0Rqb0swUGlhNlBSSXFudnZGdHVONzc4QWstQjc2Ukk4cndQN1lwV0xoaml2OWxET3poaDFHN0c2OG9IS2xJV3JHR3VNRmhkOW5xU1ZTYy12YTFBQmR3VmVrSjFsZWtROXJuT1BhbVhGR3BLdUN3N21aSC1tX2tyYVozQ19aVnFsdw?oc=5",
-        "type": "layoff",
-        "company": {
-          "name": "Boeing",
-          "ticker": null,
-          "industry": null,
-          "sector": "Manufacturing",
-          "hq_region": null,
-          "size_band": "unknown"
-        },
-        "magnitude": 835.0,
-        "unit": "people",
-        "raw_text": "Boeing announces layoffs of 835 employees; including South County - Enumclaw Courier-Herald",
-        "tags": [
-          "layoff",
-          "manufacturing"
-        ],
-        "extras": {}
-      },
-      {
-        "id": "59ce0d22c8425128",
-        "ts": "2026-12-09T08:00:00Z",
-        "source": "news_layoffs",
-        "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ2ppai1SV040cW8zM2pxcGNub2s0cnc4U0JkNEh0UXozOUNaMGRDbEViN1lRNzVmTlNvZ3Z2djdDOHdEZjhzYVYyS1FRaU5naEhvZ0ZFZ21KZ0pPbDhIUzk1TFI0SFdUcDVDcklmSDVXaTNVdVcyS1lHd2N5bVFRQW80RW9xM0Zna1JQUXRtNGhBTUtGR09jaGJWT0xxV1BPdVdYdA?oc=5",
+        "id": "255a638d08e4e963",
+        "ts": "2026-12-09T12:15:01Z",
+        "source": "layoffs_fyi",
+        "source_url": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
         "type": "layoff",
         "company": {
           "name": "Spotify",
@@ -3484,52 +3499,6 @@
         "tags": [
           "layoff",
           "media"
-        ],
-        "extras": {}
-      },
-      {
-        "id": "d4995ac536d3517d",
-        "ts": "2026-12-19T17:03:13Z",
-        "source": "news_layoffs",
-        "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQUhsc0x5bEh3QlFjS2pGdWVyRGdnbTZld0hEWnFteHJrekNmV0wwb1pmc0ZFWTBCeXViTGluLUlSenhPMFRiVVNLRFhRdWZydlJ0SDVlRzZPbE9PZW1PR29vUUY5WGgzYTVUb2p2WTVqRGVkbjlWaXYwaFl3ZzJaMTRSbTRabU5wZ0JVa1lqMlFVbk54dUo2NlA5cXk4UQ?oc=5",
-        "type": "layoff",
-        "company": {
-          "name": "Spotify",
-          "ticker": null,
-          "industry": null,
-          "sector": "Media",
-          "hq_region": null,
-          "size_band": "unknown"
-        },
-        "magnitude": 400.0,
-        "unit": "people",
-        "raw_text": "Spotify Cuts 400 Jobs, Meta 8,000: Tech Layoffs Tracker",
-        "tags": [
-          "layoff",
-          "media"
-        ],
-        "extras": {}
-      },
-      {
-        "id": "457f2e509669d957",
-        "ts": "2026-12-02T08:00:00Z",
-        "source": "news_layoffs",
-        "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUElXVEl5d3Rmb0gxbnRqSkNQMlBLb3Z3RGFwbl9xSjB0eFFuTTE1VDFFMGtKSEJjSm1HZzRzVDRKWEstQlRxUWlPMlJ6U28xZXpvZ3F6UGlTaVVLR3VqNUJpLW16OFBpblpRdHF1YVJYWmNBR1Z0UXgwTmY4QmNOUUFpbkNQUmp1NTJvWVhJMmNlZGdseHZjdU9qbjdTX29mZTAwbmJpMkx2OE5ORHYybV9ERkNrWGItUy1rYTVkY3B1VHUyQ1otM2ZVVGF3azBwczg3RWt3R254WUVvWmNYWURwa2dwbFR6bTBF0gH_AUFVX3lxTE90bHRWQ0ZFWlVpVXJtYVRFSnJJQVdvVV9lTnZIbmFuS3dCTm5kVk51WEJub042WWhydGNpaDNTN0R6a3dJZ3BMb2JCT2dsc3d2cHZYWnEzbDk5V3pJTVgtSXhoSTVQTU43WXZqV1VoRmZvWUpSUUpqQmFScFBnTnktQm9OMkZCclJiQ19sdjgwY2FSVkFxMm9YdzZLVWRPWnRwMmRQRlNQQjktMFl0SmZQZC1IcHpTcHdneGJXY0pkUTZrcGVtTnNtX3U4NjczUmtralNITnhDUFFhNC1qWkYxWTVqcWdJVkQxZmlVNktuaHFWRzVCUjJ6b2ZPUG1DMA?oc=5",
-        "type": "layoff",
-        "company": {
-          "name": "Flock",
-          "ticker": null,
-          "industry": null,
-          "sector": "Other",
-          "hq_region": null,
-          "size_band": "unknown"
-        },
-        "magnitude": 400.0,
-        "unit": "people",
-        "raw_text": "Flock announces layoffs, nearly 400 positions gone, citing \u2018most challenging year\u2019 it\u2019s had - WSB-TV",
-        "tags": [
-          "layoff",
-          "other"
         ],
         "extras": {}
       },
@@ -3561,17 +3530,129 @@
           "city": "Waxahachie",
           "warn": true
         }
+      },
+      {
+        "id": "03da2e7efb61087a",
+        "ts": "2026-12-08T00:00:00Z",
+        "source": "state_warn",
+        "source_url": "https://data.texas.gov/d/8w53-c4f6",
+        "type": "layoff",
+        "company": {
+          "name": "Summit BHC Egypt, LLC-Great Oaks Recovery Center",
+          "ticker": null,
+          "industry": null,
+          "sector": "Other",
+          "hq_region": "TX",
+          "size_band": "unknown"
+        },
+        "magnitude": 53.0,
+        "unit": "people",
+        "raw_text": "Summit BHC Egypt, LLC-Great Oaks Recovery Center filed a WARN notice for 53 jobs in Egypt, TX.",
+        "tags": [
+          "layoff",
+          "warn",
+          "tx",
+          "other"
+        ],
+        "extras": {
+          "state": "TX",
+          "city": "Egypt",
+          "warn": true
+        }
+      },
+      {
+        "id": "add4754d8be10496",
+        "ts": "2026-11-23T00:00:00Z",
+        "source": "state_warn",
+        "source_url": "https://data.texas.gov/d/8w53-c4f6",
+        "type": "layoff",
+        "company": {
+          "name": "Interface Security Systems",
+          "ticker": null,
+          "industry": null,
+          "sector": "Technology",
+          "hq_region": "TX",
+          "size_band": "unknown"
+        },
+        "magnitude": 49.0,
+        "unit": "people",
+        "raw_text": "Interface Security Systems filed a WARN notice for 49 jobs in Plano, TX.",
+        "tags": [
+          "layoff",
+          "warn",
+          "tx",
+          "technology"
+        ],
+        "extras": {
+          "state": "TX",
+          "city": "Plano",
+          "warn": true
+        }
+      },
+      {
+        "id": "50be2d9d6a331a40",
+        "ts": "2026-12-04T00:00:00Z",
+        "source": "state_warn",
+        "source_url": "https://data.texas.gov/d/8w53-c4f6",
+        "type": "layoff",
+        "company": {
+          "name": "ExpressPoint Technology Services, Inc.",
+          "ticker": null,
+          "industry": null,
+          "sector": "Technology",
+          "hq_region": "TX",
+          "size_band": "unknown"
+        },
+        "magnitude": 27.0,
+        "unit": "people",
+        "raw_text": "ExpressPoint Technology Services, Inc. filed a WARN notice for 27 jobs in El Paso, TX.",
+        "tags": [
+          "layoff",
+          "warn",
+          "tx",
+          "technology"
+        ],
+        "extras": {
+          "state": "TX",
+          "city": "El Paso",
+          "warn": true
+        }
+      },
+      {
+        "id": "3fbe63b91d7e7e84",
+        "ts": "2026-11-23T00:00:00Z",
+        "source": "state_warn",
+        "source_url": "https://data.texas.gov/d/8w53-c4f6",
+        "type": "layoff",
+        "company": {
+          "name": "CPC Special Logistics South, LLC",
+          "ticker": null,
+          "industry": null,
+          "sector": "Logistics",
+          "hq_region": "TX",
+          "size_band": "unknown"
+        },
+        "magnitude": 17.0,
+        "unit": "people",
+        "raw_text": "CPC Special Logistics South, LLC filed a WARN notice for 17 jobs in Waxahachie, TX.",
+        "tags": [
+          "layoff",
+          "warn",
+          "tx",
+          "logistics"
+        ],
+        "extras": {
+          "state": "TX",
+          "city": "Waxahachie",
+          "warn": true
+        }
       }
     ],
     "by_sector_30d": {
-      "Other": 19,
-      "Healthcare": 7,
-      "Manufacturing": 4,
-      "Retail": 3,
-      "Technology": 3,
-      "Media": 2,
+      "Technology": 2,
       "Logistics": 2,
-      "Finance": 1
+      "Media": 1,
+      "Other": 1
     }
   }
 }
