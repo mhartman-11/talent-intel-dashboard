@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T22:49:19.367048Z",
+  "generated_at": "2026-12-23T05:12:25.666433Z",
   "next_ingest_at": null,
-  "total_events": 4062,
-  "events_7d": 1258,
+  "total_events": 4163,
+  "events_7d": 1211,
   "sources": [
     {
       "source": "greenhouse",
@@ -10,9 +10,9 @@
       "url": "https://boards-api.greenhouse.io",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-22T22:49:19.449129Z",
-      "last_attempted": "2026-12-22T22:49:19.449129Z",
-      "record_count": 3645,
+      "last_ok": "2026-12-23T05:12:25.781922Z",
+      "last_attempted": "2026-12-23T05:12:25.781922Z",
+      "record_count": 3644,
       "ok": true,
       "errors": [
         "DoorDash (doordash): GET https://boards-api.greenhouse.io/v1/boards/doordash/jobs failed: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/doordash/jobs?content=true'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
@@ -32,8 +32,8 @@
       "url": "https://api.lever.co/v0/postings",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-22T22:49:44.688481Z",
-      "last_attempted": "2026-12-22T22:49:44.688481Z",
+      "last_ok": "2026-12-23T05:12:53.843260Z",
+      "last_attempted": "2026-12-23T05:12:53.843260Z",
       "record_count": 0,
       "ok": true,
       "errors": [
@@ -49,8 +49,8 @@
       "url": "https://api.ashbyhq.com/posting-api",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-22T22:49:54.007852Z",
-      "last_attempted": "2026-12-22T22:49:54.007852Z",
+      "last_ok": "2026-12-23T05:13:03.041740Z",
+      "last_attempted": "2026-12-23T05:13:03.041740Z",
       "record_count": 181,
       "ok": true,
       "errors": [
@@ -64,8 +64,8 @@
       "url": "https://techcrunch.com/tag/layoffs/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-22T22:49:57.939998Z",
-      "last_attempted": "2026-12-22T22:49:57.939998Z",
+      "last_ok": "2026-12-23T05:13:06.962070Z",
+      "last_attempted": "2026-12-23T05:13:06.962070Z",
       "record_count": 1,
       "ok": true,
       "errors": []
@@ -76,9 +76,9 @@
       "url": "https://news.google.com/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-22T22:49:58.346364Z",
-      "last_attempted": "2026-12-22T22:49:58.346364Z",
-      "record_count": 50,
+      "last_ok": "2026-12-23T05:13:07.339854Z",
+      "last_attempted": "2026-12-23T05:13:07.339854Z",
+      "record_count": 54,
       "ok": true,
       "errors": []
     },
@@ -88,9 +88,9 @@
       "url": "https://data.texas.gov/d/8w53-c4f6",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-22T22:50:01.580439Z",
-      "last_attempted": "2026-12-22T22:50:01.580439Z",
-      "record_count": 72,
+      "last_ok": "2026-12-23T05:13:10.331333Z",
+      "last_attempted": "2026-12-23T05:13:10.331333Z",
+      "record_count": 70,
       "ok": true,
       "errors": []
     },
@@ -100,8 +100,8 @@
       "url": "https://techcrunch.com/category/venture/feed/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-22T22:50:03.401540Z",
-      "last_attempted": "2026-12-22T22:50:03.401540Z",
+      "last_ok": "2026-12-23T05:13:12.478695Z",
+      "last_attempted": "2026-12-23T05:13:12.478695Z",
       "record_count": 13,
       "ok": true,
       "errors": []
@@ -112,8 +112,8 @@
       "url": "https://efts.sec.gov/LATEST/search-index",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-22T22:50:03.532129Z",
-      "last_attempted": "2026-12-22T22:50:03.532129Z",
+      "last_ok": "2026-12-23T05:13:13.059848Z",
+      "last_attempted": "2026-12-23T05:13:13.059848Z",
       "record_count": 116,
       "ok": true,
       "errors": []
@@ -124,13 +124,11 @@
       "url": "https://www.bls.gov/oes/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": null,
-      "last_attempted": "2026-12-22T22:50:05.122376Z",
-      "record_count": 0,
-      "ok": false,
-      "errors": [
-        "BLS API: REQUEST_NOT_PROCESSED \u2014 Request could not be serviced, as the daily threshold for total number of requests allocated to the user with registration key  has been reached."
-      ]
+      "last_ok": "2026-12-23T05:13:18.069462Z",
+      "last_attempted": "2026-12-23T05:13:18.069462Z",
+      "record_count": 24,
+      "ok": true,
+      "errors": []
     },
     {
       "source": "comp",
@@ -138,13 +136,11 @@
       "url": "https://www.bls.gov/ces/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": null,
-      "last_attempted": "2026-12-22T22:50:05.333209Z",
-      "record_count": 0,
-      "ok": false,
-      "errors": [
-        "BLS API: ['Request could not be serviced, as the daily threshold for total number of requests allocated to the user with registration key  has been reached.']"
-      ]
+      "last_ok": "2026-12-23T05:13:18.692028Z",
+      "last_attempted": "2026-12-23T05:13:18.692028Z",
+      "record_count": 48,
+      "ok": true,
+      "errors": []
     },
     {
       "source": "fred",
@@ -152,571 +148,17 @@
       "url": "https://www.bls.gov/developers/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": null,
-      "last_attempted": "2026-12-22T22:50:05.438549Z",
-      "record_count": 0,
-      "ok": false,
-      "errors": [
-        "BLS API: ['Request could not be serviced, as the daily threshold for total number of requests allocated to the user with registration key  has been reached.']"
-      ]
+      "last_ok": "2026-12-23T05:13:18.967110Z",
+      "last_attempted": "2026-12-23T05:13:18.967110Z",
+      "record_count": 30,
+      "ok": true,
+      "errors": []
     }
   ],
   "recent_signals": [
     {
-      "id": "8268721f05a9b561",
-      "ts": "2026-12-22T17:49:01-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/mercury/jobs/6304825004",
-      "type": "posting",
-      "company": {
-        "name": "Mercury",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Mercury | VP of Engineering - Platform | San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "finance",
-        "CA",
-        "Engineering Management"
-      ],
-      "extras": {
-        "role": "VP of Engineering - Platform",
-        "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
-        "function": "Engineering Management",
-        "soc": "11-9041",
-        "seniority": "vp",
-        "stack": [
-          "go"
-        ]
-      }
-    },
-    {
-      "id": "85e587fa89629377",
-      "ts": "2026-12-22T17:46:23-05:00",
-      "source": "greenhouse",
-      "source_url": "https://stripe.com/jobs/search?gh_jid=8506653",
-      "type": "posting",
-      "company": {
-        "name": "Stripe",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Stripe | Forward-Deployed AI Accelerator (FDA) | Seattle, San Francisco, Remote",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "CA"
-      ],
-      "extras": {
-        "role": "Forward-Deployed AI Accelerator (FDA)",
-        "location": "Seattle, San Francisco, Remote",
-        "seniority": "mid"
-      }
-    },
-    {
-      "id": "17836faa8eebb057",
-      "ts": "2026-12-22T17:42:45-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8498826?gh_jid=8498826",
-      "type": "posting",
-      "company": {
-        "name": "Cloudflare",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Cloudflare | Contracts Specialist, Infrastructure Procurement | Hybrid",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology"
-      ],
-      "extras": {
-        "role": "Contracts Specialist, Infrastructure Procurement",
-        "location": "Hybrid",
-        "seniority": "mid"
-      }
-    },
-    {
-      "id": "6f403abe9ec4cc4b",
-      "ts": "2026-12-22T17:27:46-05:00",
-      "source": "greenhouse",
-      "source_url": "https://oscarhealth.com/careers/jobs?gh_jid=8510208",
-      "type": "posting",
-      "company": {
-        "name": "Oscar Health",
-        "ticker": null,
-        "industry": null,
-        "sector": "Healthcare",
-        "hq_region": "NY",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Oscar Health | Senior Director, Lucie Strategy & Marketplace Growth | New York, New York, United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "healthcare",
-        "NY",
-        "Engineering Management"
-      ],
-      "extras": {
-        "role": "Senior Director, Lucie Strategy & Marketplace Growth",
-        "location": "New York, New York, United States",
-        "function": "Engineering Management",
-        "soc": "11-9041",
-        "seniority": "director",
-        "salary_min": 240120.0,
-        "salary_max": 315157.0,
-        "remote": "hybrid"
-      }
-    },
-    {
-      "id": "ca59f9a2c86ff5b3",
-      "ts": "2026-12-22T17:21:03-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970",
-      "type": "posting",
-      "company": {
-        "name": "Robinhood",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Robinhood | Security Risk Management Intern (Summer 2027) | Menlo Park, CA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "finance",
-        "CA"
-      ],
-      "extras": {
-        "role": "Security Risk Management Intern (Summer 2027)",
-        "location": "Menlo Park, CA",
-        "seniority": "intern"
-      }
-    },
-    {
-      "id": "55123b45a83bf221",
-      "ts": "2026-12-22T17:00:27-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5517985008",
-      "type": "posting",
-      "company": {
-        "name": "Anthropic",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Anthropic | Commercial Counsel, Forward Deployed Engineering (FDE) | New York City, NY; San Francisco, CA; Seattle, WA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "CA"
-      ],
-      "extras": {
-        "role": "Commercial Counsel, Forward Deployed Engineering (FDE)",
-        "location": "New York City, NY; San Francisco, CA; Seattle, WA",
-        "seniority": "mid"
-      }
-    },
-    {
-      "id": "e49814a35e664cab",
-      "ts": "2026-12-22T16:57:46-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8508139?t=gh_src=&gh_jid=8508139",
-      "type": "posting",
-      "company": {
-        "name": "Robinhood",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": "CO",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Robinhood | Customer Experience Team Lead, Money | Denver, CO",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "finance",
-        "CO",
-        "Engineering Management"
-      ],
-      "extras": {
-        "role": "Customer Experience Team Lead, Money",
-        "location": "Denver, CO",
-        "function": "Engineering Management",
-        "soc": "11-9041",
-        "seniority": "lead"
-      }
-    },
-    {
-      "id": "fbcb13bd2f4aef54",
-      "ts": "2026-12-22T16:52:04-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8981301002",
-      "type": "posting",
-      "company": {
-        "name": "GitLab",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "GitLab | Counsel, Senior Compliance Specialist | Remote, Netherlands; Remote, United Kingdom",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology"
-      ],
-      "extras": {
-        "role": "Counsel, Senior Compliance Specialist",
-        "location": "Remote, Netherlands; Remote, United Kingdom",
-        "seniority": "senior",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "7e35adfb638a9aca",
-      "ts": "2026-12-22T16:27:14-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8247433?gh_jid=8247433",
-      "type": "posting",
-      "company": {
-        "name": "Cloudflare",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Cloudflare | Senior Customer Engineer, Named - New York City | Hybrid",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology"
-      ],
-      "extras": {
-        "role": "Senior Customer Engineer, Named - New York City",
-        "location": "Hybrid",
-        "seniority": "senior",
-        "stack": [
-          "go"
-        ]
-      }
-    },
-    {
-      "id": "f716fa3d5d49e7ca",
-      "ts": "2026-12-22T16:27:14-05:00",
-      "source": "greenhouse",
-      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8510090?gh_jid=8510090",
-      "type": "posting",
-      "company": {
-        "name": "Cloudflare",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Cloudflare | Senior Customer Engineer, Named - Northeast | Distributed",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology"
-      ],
-      "extras": {
-        "role": "Senior Customer Engineer, Named - Northeast",
-        "location": "Distributed",
-        "seniority": "senior",
-        "stack": [
-          "go"
-        ]
-      }
-    },
-    {
-      "id": "9224c64dd710e7ef",
-      "ts": "2026-12-22T15:51:20-05:00",
-      "source": "greenhouse",
-      "source_url": "https://oscarhealth.com/careers/jobs?gh_jid=8471265",
-      "type": "posting",
-      "company": {
-        "name": "Oscar Health",
-        "ticker": null,
-        "industry": null,
-        "sector": "Healthcare",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Oscar Health | Bilingual Registered Nurse - Oscar Virtual Care | Remote",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "healthcare"
-      ],
-      "extras": {
-        "role": "Bilingual Registered Nurse - Oscar Virtual Care",
-        "location": "Remote",
-        "seniority": "mid",
-        "salary_min": 72594.0,
-        "salary_max": 103000.0,
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "5a2eed4a87d98f24",
-      "ts": "2026-12-22T15:44:19-05:00",
-      "source": "greenhouse",
-      "source_url": "https://stripe.com/jobs/search?gh_jid=7982720",
-      "type": "posting",
-      "company": {
-        "name": "Stripe",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": "NY",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Stripe | Software Engineer, Secure Devices | New York, New York ",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "NY",
-        "Software Engineering"
-      ],
-      "extras": {
-        "role": "Software Engineer, Secure Devices",
-        "location": "New York, New York ",
-        "function": "Software Engineering",
-        "soc": "15-1252",
-        "seniority": "mid"
-      }
-    },
-    {
-      "id": "75410336cd0cd397",
-      "ts": "2026-12-22T15:18:52-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5515849008",
-      "type": "posting",
-      "company": {
-        "name": "Anthropic",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Anthropic | Lead Privacy Counsel | San Francisco, CA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "CA",
-        "Legal / Compliance"
-      ],
-      "extras": {
-        "role": "Lead Privacy Counsel",
-        "location": "San Francisco, CA",
-        "function": "Legal / Compliance",
-        "soc": "23-1011",
-        "seniority": "lead"
-      }
-    },
-    {
-      "id": "5545b9c05bd1659c",
-      "ts": "2026-12-22T15:17:51-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5517542008",
-      "type": "posting",
-      "company": {
-        "name": "Anthropic",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Anthropic | US Public Sector Compliance, Security GRC | San Francisco, CA | New York City, NY",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "CA",
-        "Engineering Management"
-      ],
-      "extras": {
-        "role": "US Public Sector Compliance, Security GRC",
-        "location": "San Francisco, CA | New York City, NY",
-        "function": "Engineering Management",
-        "soc": "11-9041",
-        "seniority": "mid"
-      }
-    },
-    {
-      "id": "e94defe1bf2df53b",
-      "ts": "2026-12-22T15:17:28-05:00",
-      "source": "greenhouse",
-      "source_url": "https://www.coinbase.com/careers/positions/8496999?gh_jid=8496999",
-      "type": "posting",
-      "company": {
-        "name": "Coinbase",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Coinbase | Staff Network Engineer - IT Ops Engineering | Remote - USA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "finance"
-      ],
-      "extras": {
-        "role": "Staff Network Engineer - IT Ops Engineering",
-        "location": "Remote - USA",
-        "seniority": "staff",
-        "remote": "remote"
-      }
-    },
-    {
-      "id": "c9a0dbdf85631b4c",
-      "ts": "2026-12-22T15:04:43-05:00",
-      "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8507363?gh_jid=8507363",
-      "type": "posting",
-      "company": {
-        "name": "Airbnb",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Airbnb | Senior Manager, Specialty Services | Montreal, Quebec, Canada",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology"
-      ],
-      "extras": {
-        "role": "Senior Manager, Specialty Services",
-        "location": "Montreal, Quebec, Canada",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "10bb95f035981938",
-      "ts": "2026-12-22T15:02:52-05:00",
-      "source": "greenhouse",
-      "source_url": "https://careers.airbnb.com/positions/8507143?gh_jid=8507143",
-      "type": "posting",
-      "company": {
-        "name": "Airbnb",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Airbnb | Senior Manager, Specialty Services | San Francisco, California, New York, New York",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "CA"
-      ],
-      "extras": {
-        "role": "Senior Manager, Specialty Services",
-        "location": "San Francisco, California, New York, New York",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "a3bdb76227a9d5cd",
-      "ts": "2026-12-22T15:01:25-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/gitlab/jobs/8995165002",
-      "type": "posting",
-      "company": {
-        "name": "GitLab",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "GitLab | Regional Sales Director, Federal Civilian | Remote, United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "technology",
-        "Engineering Management"
-      ],
-      "extras": {
-        "role": "Regional Sales Director, Federal Civilian",
-        "location": "Remote, United States",
-        "function": "Engineering Management",
-        "soc": "11-9041",
-        "seniority": "director"
-      }
-    },
-    {
       "id": "ad390231dfdf8589",
-      "ts": "2026-12-22T14:48:11-05:00",
+      "ts": "2026-12-23T00:08:23-05:00",
       "source": "greenhouse",
       "source_url": "https://careers.airbnb.com/positions/8507404?gh_jid=8507404",
       "type": "posting",
@@ -743,10 +185,42 @@
       }
     },
     {
-      "id": "144364b7918a00aa",
-      "ts": "2026-12-22T14:48:08-05:00",
+      "id": "b7462d00155eaeaa",
+      "ts": "2026-12-22T23:51:41-05:00",
       "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5503250008",
+      "source_url": "https://stripe.com/jobs/search?gh_jid=8348606",
+      "type": "posting",
+      "company": {
+        "name": "Stripe",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "IL",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Stripe | Sales Manager, Velocity Platforms, Hunter | Chicago, IL",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "IL",
+        "Sales"
+      ],
+      "extras": {
+        "role": "Sales Manager, Velocity Platforms, Hunter",
+        "location": "Chicago, IL",
+        "function": "Sales",
+        "soc": "41-3091",
+        "seniority": "manager"
+      }
+    },
+    {
+      "id": "474a7d40e1e4df9b",
+      "ts": "2026-12-22T22:48:14-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5518785008",
       "type": "posting",
       "company": {
         "name": "Anthropic",
@@ -758,19 +232,538 @@
       },
       "magnitude": null,
       "unit": "jobs",
-      "raw_text": "Anthropic | Community Marketing Manager | San Francisco, CA | New York City, NY",
+      "raw_text": "Anthropic | Head of Strategy & Operations, Hiring Programs | New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "Head of Strategy & Operations, Hiring Programs",
+        "location": "New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "6f732e7986446f96",
+      "ts": "2026-12-22T22:47:16-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8346036?t=gh_src=&gh_jid=8346036",
+      "type": "posting",
+      "company": {
+        "name": "Robinhood",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Robinhood | Senior Backend Engineer, Growth | Menlo Park, CA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance",
+        "CA",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Senior Backend Engineer, Growth",
+        "location": "Menlo Park, CA",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "e65ba3a4db5e8b54",
+      "ts": "2026-12-22T22:14:51-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5311159008",
+      "type": "posting",
+      "company": {
+        "name": "Anthropic",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Anthropic | Technical Safeguards Enforcement Analyst, Cyber Harm | Boston, MA; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "Technical Safeguards Enforcement Analyst, Cyber Harm",
+        "location": "Boston, MA; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "1b5290368f058333",
+      "ts": "2026-12-22T21:47:08-05:00",
+      "source": "greenhouse",
+      "source_url": "https://www.coinbase.com/careers/positions/8206668?gh_jid=8206668",
+      "type": "posting",
+      "company": {
+        "name": "Coinbase",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Coinbase | Senior Data Scientist, Product | Remote - UK",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance",
+        "Data / ML"
+      ],
+      "extras": {
+        "role": "Senior Data Scientist, Product",
+        "location": "Remote - UK",
+        "function": "Data / ML",
+        "soc": "15-2051",
+        "seniority": "senior",
+        "remote": "remote"
+      }
+    },
+    {
+      "id": "b3ba543a5763a795",
+      "ts": "2026-12-22T21:44:25-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5462893008",
+      "type": "posting",
+      "company": {
+        "name": "Anthropic",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Anthropic | Technical Safeguards Enforcement Analyst, Agentic Alignment | Boston, MA; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "Technical Safeguards Enforcement Analyst, Agentic Alignment",
+        "location": "Boston, MA; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "6a4e5b533484f4f3",
+      "ts": "2026-12-22T21:41:51-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5514581008",
+      "type": "posting",
+      "company": {
+        "name": "Anthropic",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Anthropic | Technical Enforcement Lead, Agentic Alignment & Frontier Technical Harms | Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "Technical Enforcement Lead, Agentic Alignment & Frontier Technical Harms",
+        "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+        "seniority": "lead"
+      }
+    },
+    {
+      "id": "4d5475cd4ef9331d",
+      "ts": "2026-12-22T20:28:24-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8992991002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Account Executive (Restaurants, CPG & Retail) | Chicago, IL, Los Angeles, CA, New York, NY",
       "tags": [
         "hiring",
         "greenhouse",
         "technology",
         "CA",
-        "Marketing"
+        "Sales"
       ],
       "extras": {
-        "role": "Community Marketing Manager",
-        "location": "San Francisco, CA | New York City, NY",
-        "function": "Marketing",
-        "soc": "11-2011",
+        "role": "Account Executive (Restaurants, CPG & Retail)",
+        "location": "Chicago, IL, Los Angeles, CA, New York, NY",
+        "function": "Sales",
+        "soc": "41-3091",
+        "seniority": "mid",
+        "stack": [
+          "go"
+        ]
+      }
+    },
+    {
+      "id": "7eb85849cdfc8071",
+      "ts": "2026-12-22T20:08:06-05:00",
+      "source": "greenhouse",
+      "source_url": "https://careers.airbnb.com/positions/8505589?gh_jid=8505589",
+      "type": "posting",
+      "company": {
+        "name": "Airbnb",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Airbnb | Senior Reputation Manager, Japan | Tokyo, Japan",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Senior Reputation Manager, Japan",
+        "location": "Tokyo, Japan",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "13bc52eb7fdfb3fc",
+      "ts": "2026-12-22T19:49:52-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8856460002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | IT Ops Engineer, Networking | San Francisco Bay Area",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "IT Ops Engineer, Networking",
+        "location": "San Francisco Bay Area",
+        "seniority": "mid",
+        "remote": "remote",
+        "stack": [
+          "go",
+          "rest"
+        ]
+      }
+    },
+    {
+      "id": "0fa40225296a434b",
+      "ts": "2026-12-22T19:45:07-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/discord/jobs/8989106002",
+      "type": "posting",
+      "company": {
+        "name": "Discord",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Discord | Senior IT Ops Engineer, Endpoints | San Francisco Bay Area",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "Senior IT Ops Engineer, Endpoints",
+        "location": "San Francisco Bay Area",
+        "seniority": "senior",
+        "stack": [
+          "rest"
+        ]
+      }
+    },
+    {
+      "id": "a1bfa2f676b5dd1e",
+      "ts": "2026-12-22T19:34:30-05:00",
+      "source": "greenhouse",
+      "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8473816",
+      "type": "posting",
+      "company": {
+        "name": "Pinterest",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Pinterest | Sr. Counsel, Securities & Governance | Los Angeles, CA, US; Remote, US",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology",
+        "CA"
+      ],
+      "extras": {
+        "role": "Sr. Counsel, Securities & Governance",
+        "location": "Los Angeles, CA, US; Remote, US",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "1b1bfa8ed026973b",
+      "ts": "2026-12-22T19:17:15-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8282760",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Analytics Engineer | Remote - United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "Data / ML"
+      ],
+      "extras": {
+        "role": "Analytics Engineer",
+        "location": "Remote - United States",
+        "function": "Data / ML",
+        "soc": "15-2051",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "7d2f34df8954a6cb",
+      "ts": "2026-12-22T19:17:15-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8444076",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Engineering Manager, Ad Formats Foundation | Remote - United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "Engineering Management"
+      ],
+      "extras": {
+        "role": "Engineering Manager, Ad Formats Foundation",
+        "location": "Remote - United States",
+        "function": "Engineering Management",
+        "soc": "11-9041",
+        "seniority": "manager"
+      }
+    },
+    {
+      "id": "415b1c1cee58f1f4",
+      "ts": "2026-12-22T19:17:15-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8293700",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Senior Client Partner, Mid-Market Sales (Signature Goods) | San Francisco, CA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "CA"
+      ],
+      "extras": {
+        "role": "Senior Client Partner, Mid-Market Sales (Signature Goods)",
+        "location": "San Francisco, CA",
+        "seniority": "senior",
+        "remote": "onsite"
+      }
+    },
+    {
+      "id": "5de5bf01e2476b3a",
+      "ts": "2026-12-22T19:17:15-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8282748",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Senior Staff Applied Scientist, Science Platform | Remote - United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "Data / ML"
+      ],
+      "extras": {
+        "role": "Senior Staff Applied Scientist, Science Platform",
+        "location": "Remote - United States",
+        "function": "Data / ML",
+        "soc": "15-2051",
+        "seniority": "staff"
+      }
+    },
+    {
+      "id": "f985b1113e072735",
+      "ts": "2026-12-22T19:17:15-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8486463",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Staff Engineer, Ads Recommendations and Forecasting | Remote - United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media"
+      ],
+      "extras": {
+        "role": "Staff Engineer, Ads Recommendations and Forecasting",
+        "location": "Remote - United States",
+        "seniority": "staff"
+      }
+    },
+    {
+      "id": "2393acde88b92626",
+      "ts": "2026-12-22T19:17:15-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8477534",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Staff Machine Learning Engineer, Ads | Remote - United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "Data / ML"
+      ],
+      "extras": {
+        "role": "Staff Machine Learning Engineer, Ads",
+        "location": "Remote - United States",
+        "function": "Data / ML",
+        "soc": "15-2051",
+        "seniority": "staff"
+      }
+    },
+    {
+      "id": "85dd06a6c1aa42c8",
+      "ts": "2026-12-22T19:17:14-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8329520",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Engineering Manager, Brand Safety & Verification | Remote - United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "Engineering Management"
+      ],
+      "extras": {
+        "role": "Engineering Manager, Brand Safety & Verification",
+        "location": "Remote - United States",
+        "function": "Engineering Management",
+        "soc": "11-9041",
         "seniority": "manager"
       }
     },
@@ -2172,13 +2165,13 @@
       "extras": {}
     },
     {
-      "id": "156604239988b000",
-      "ts": "2026-12-16T23:06:50Z",
+      "id": "69974d91f5ba4ca7",
+      "ts": "2026-12-16T17:30:00Z",
       "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLUEtdXdkc3RYXzFjMTdDM3kzRnJPVW1CMUdUbS1EcnlFd0VqaWpRSGNIYlV1SldveFVmcjdsUEhzQXI0WFpwSXlLTXpXNGhHVFk4SUEwN3lPSmZCbDZiX0NSVVJEUUVINUQ1aHlaNXJpLWlpLUwxVlVzVktWcmphb3FIUUw?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZk9rbkh6WjJ0VThhOTFqblhXMTlYODBvcWM5aG53NWhpdWFyQ1JsMXk0WWFVX2hfcFRFY2x3VkxkSmFEWUx4TG1vZ2NxZHdST2pWU3hWNUlyclhzUzhmMlMzd2trMXR2LTlOWHBpMmRGOXhJZF9DTV91YmJaek5VaU1XSUdKQ1pBNXloRWVR?oc=5",
       "type": "layoff",
       "company": {
-        "name": "United Coal Company",
+        "name": "GameMaker",
         "ticker": null,
         "industry": null,
         "sector": "Other",
@@ -2187,7 +2180,7 @@
       },
       "magnitude": null,
       "unit": null,
-      "raw_text": "United Coal Company announces closure, 309 laid off",
+      "raw_text": "GameMaker announces layoffs and restructuring",
       "tags": [
         "layoff",
         "other"
@@ -2219,10 +2212,10 @@
       "extras": {}
     },
     {
-      "id": "4f1eac912361f159",
-      "ts": "2026-12-15T16:56:22Z",
+      "id": "06671dde2ba78a20",
+      "ts": "2026-12-16T06:58:26Z",
       "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX25GMGdFd0ZpaVdrMUI3TUoyWXpVNTJ4NlVXYkdlMXByQUg5enl3QjFyMnZwcjFfdy1HVXVhUmlWTFVZOTFjcVBGd1pzUDFtcmxMQ19oSURoVWtJekY3bHZDWGZyRHdRN3BfRWNEeG9rYS1LeXg0S0F2Z3VhcWgyQjI4enJ0TVRja3BjUTYyMnlRc2VmTU0wVGYxWnh0V09YcFB2VldxT0pHMDFoVG5RNVVaVUZGa2ptUXQtdVprdUllRHpWTW5fZQ?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORWVMNGJqVlFMQWtrUVphbGpqYUJsRGNPcXBJNVRjRHE3VVVUVEhVOHRleEk5VllOZWljdmp0VkdMUWJGT1dIVHR0eGNlcGdNUGVhM250bG52X2dIdGw4eWpKY21HWXNacGxsRmV1RGpONjFGU0pCTG0wNjN5TTBWbXM5czlnWHBRdEVUbGloTjRhbGxPY3dFR1YzUFVPa3ptY2JCUmpnS09QdWNSVHZuZTA2Tm1LNm9nbG1XVzhjM21CZ2VpLTNYb1B1TVlFc2RRNll0cA?oc=5",
       "type": "layoff",
       "company": {
         "name": "Santander",
@@ -2234,7 +2227,30 @@
       },
       "magnitude": null,
       "unit": null,
-      "raw_text": "Santander cuts proposed layoffs number in Spain's tech unit - report",
+      "raw_text": "Santander cuts proposed layoffs at technology subsidiary to fewer than 2,000, UGT says",
+      "tags": [
+        "layoff",
+        "other"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "fc3ba7ac1475d893",
+      "ts": "2026-12-15T16:09:43Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORkM0NmxQLTR3RGN0MzRaQW50M0hDX2pLVkNXU25MdVpkbHlLczRwRzBWb3RxcF9POWNzQnlxa3l0ZXhJVjhITUk3aVllSmhMSDFRdWFTRHNUWUJWaUdRRVlPUHR3VENGbzF6TTUtZmRTc0VhM3phS0QyYVNxRDJCS3lxVkZVWldMM3dxX0JqMkd1TmJZMExERGxWbU1DQ2d0QWlnam0xVWNxVFlYM0R1R1dIV0ZWZ3piLWtFaFppSGw1dGtS?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Santander",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Santander reduces proposed job cuts at tech unit to below 2,000, union says",
       "tags": [
         "layoff",
         "other"
@@ -2288,29 +2304,6 @@
       "extras": {}
     },
     {
-      "id": "547f12b0596f9695",
-      "ts": "2026-12-10T08:00:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObXVwd05wNy1pdjVkV2gtaGp2QTNSN2M5eWpVSVFyU2hhOFpiUmdxdzNfOG95dUxmd19Qdl92eTJZM25CTlpxWlFvQnhvampENHFFcnRrdnJHM1gxS01MdVBPV2hLRkZ0Y3lqMVpkZVVQdW5pa1AyNGtRWDFod1NUUExIRndJVUdnY2loTy1QT3ZWaU1NMVhRSTBQWi12S0swN1E?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Two Companies",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Two Companies Announce 177 Layoffs Amid Permanent Tennessee Closure",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
       "id": "59ce0d22c8425128",
       "ts": "2026-12-09T08:00:00Z",
       "source": "news_layoffs",
@@ -2334,58 +2327,510 @@
       "extras": {}
     },
     {
-      "id": "f4f31bcaac61170c",
-      "ts": "2026-12-08T18:33:17Z",
+      "id": "27027cef217ece2a",
+      "ts": "2026-12-09T08:00:00Z",
       "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZUJJamFnMm1WX1dwT2t1NzR2WldoT3JQMzZkNjJhNDRMdHpOZVFTTVVZN0hUdlJFOGNybGNjVkVTbUZrYm93bTRqZHdYR1VYdFEtOEYxd2RNckpGdnFxbzlaeW96YkxHTGFEd1JLWnRabS1fVms1UHBmdmJhVEszd3NDMGdoYklPc3pUel9BWl9qR190TlgydFhiSTdJVzg2dm81YTdFZGhpLTJi?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS2ZvcnlHNF9mbWs5TzRHS054Ql9CclNVLUdOcmw2cXdzSl9lSTk3bWJIYjJZQXdNUFlseDVGOVYyMVRrYUx2N0tpZWwyNUdVdWZEZG1xU3VhRkRkYkdWYlFILVV5NXVPbWJTU1I0aHhlSUdIOW44WTVVUElxUG5PMnJMV3ptZlY5Z1k0RzhmdGlSWF9CVXgwS1BBWTV5UDlVMDdJeDhBZEFwZXVRdDllZHllTlU1UUE?oc=5",
       "type": "layoff",
       "company": {
-        "name": "Flock Safety",
+        "name": "Boeing's Aggressive Layoff Plan",
+        "ticker": null,
+        "industry": null,
+        "sector": "Manufacturing",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Boeing's Aggressive Layoff Plan Raises Wall Street Fears",
+      "tags": [
+        "layoff",
+        "manufacturing"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "c07270f1da4847a3",
+      "ts": "2026-11-01T00:00:00Z",
+      "source": "comp",
+      "source_url": "https://data.bls.gov/timeseries/CES5000000003",
+      "type": "comp",
+      "company": {
+        "name": "Information",
         "ticker": null,
         "industry": null,
         "sector": "Other",
         "hq_region": null,
         "size_band": "unknown"
       },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Flock Safety announces second round of mass layoffs amid massive pushback",
+      "magnitude": 55.58,
+      "unit": "USD/hr",
+      "raw_text": "Information: $55.58/hr avg earnings (Nov 2026)",
       "tags": [
-        "layoff",
-        "other"
+        "comp",
+        "bls_ces",
+        "ces5000000003"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "7190625a1acbbd9d",
+      "ts": "2026-11-01T00:00:00Z",
+      "source": "comp",
+      "source_url": "https://data.bls.gov/timeseries/CES5500000003",
+      "type": "comp",
+      "company": {
+        "name": "Financial Activities",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 49.92,
+      "unit": "USD/hr",
+      "raw_text": "Financial Activities: $49.92/hr avg earnings (Nov 2026)",
+      "tags": [
+        "comp",
+        "bls_ces",
+        "ces5500000003"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "23918c643a3fdc9c",
+      "ts": "2026-11-01T00:00:00Z",
+      "source": "comp",
+      "source_url": "https://data.bls.gov/timeseries/CES6000000003",
+      "type": "comp",
+      "company": {
+        "name": "Professional & Business Services",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 46.23,
+      "unit": "USD/hr",
+      "raw_text": "Professional & Business Services: $46.23/hr avg earnings (Nov 2026)",
+      "tags": [
+        "comp",
+        "bls_ces",
+        "ces6000000003"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "c2486896ed7efffc",
+      "ts": "2026-11-01T00:00:00Z",
+      "source": "comp",
+      "source_url": "https://data.bls.gov/timeseries/CES6500000003",
+      "type": "comp",
+      "company": {
+        "name": "Education & Health Services",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 36.94,
+      "unit": "USD/hr",
+      "raw_text": "Education & Health Services: $36.94/hr avg earnings (Nov 2026)",
+      "tags": [
+        "comp",
+        "bls_ces",
+        "ces6500000003"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "e547dcdabe7712c3",
+      "ts": "2026-11-01T00:00:00Z",
+      "source": "comp",
+      "source_url": "https://data.bls.gov/timeseries/CES3000000003",
+      "type": "comp",
+      "company": {
+        "name": "Manufacturing",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 37.33,
+      "unit": "USD/hr",
+      "raw_text": "Manufacturing: $37.33/hr avg earnings (Nov 2026)",
+      "tags": [
+        "comp",
+        "bls_ces",
+        "ces3000000003"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "61ff3bd4b6de655b",
+      "ts": "2026-11-01T00:00:00Z",
+      "source": "comp",
+      "source_url": "https://data.bls.gov/timeseries/CES4000000003",
+      "type": "comp",
+      "company": {
+        "name": "Trade, Transport & Utilities",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 32.25,
+      "unit": "USD/hr",
+      "raw_text": "Trade, Transport & Utilities: $32.25/hr avg earnings (Nov 2026)",
+      "tags": [
+        "comp",
+        "bls_ces",
+        "ces4000000003"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "24c40251c76f55ac",
+      "ts": "2026-11-01T00:00:00Z",
+      "source": "comp",
+      "source_url": "https://data.bls.gov/timeseries/CES7000000003",
+      "type": "comp",
+      "company": {
+        "name": "Leisure & Hospitality",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 23.96,
+      "unit": "USD/hr",
+      "raw_text": "Leisure & Hospitality: $23.96/hr avg earnings (Nov 2026)",
+      "tags": [
+        "comp",
+        "bls_ces",
+        "ces7000000003"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "65d5edfa6afbc678",
+      "ts": "2026-11-01T00:00:00Z",
+      "source": "comp",
+      "source_url": "https://data.bls.gov/timeseries/CES0500000003",
+      "type": "comp",
+      "company": {
+        "name": "All Private (US avg)",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 38.1,
+      "unit": "USD/hr",
+      "raw_text": "All Private (US avg): $38.10/hr avg earnings (Nov 2026)",
+      "tags": [
+        "comp",
+        "bls_ces",
+        "ces0500000003"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "390de8e4c485f202",
+      "ts": "2026-11-01T00:00:00Z",
+      "source": "fred",
+      "source_url": "https://fred.stlouisfed.org/series/LNS14000000",
+      "type": "macro",
+      "company": null,
+      "magnitude": 4.0,
+      "unit": "pp",
+      "raw_text": "US Unemployment Rate (%): 4.0",
+      "tags": [
+        "macro",
+        "fred",
+        "lns14000000"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "1968aaf197cce1f3",
+      "ts": "2026-11-01T00:00:00Z",
+      "source": "fred",
+      "source_url": "https://fred.stlouisfed.org/series/CES0500000003",
+      "type": "macro",
+      "company": null,
+      "magnitude": 38.1,
+      "unit": "USD/hr",
+      "raw_text": "Private Sector Avg Hourly Earnings ($): 38.1",
+      "tags": [
+        "macro",
+        "fred",
+        "ces0500000003"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "3e78eb8710c11559",
+      "ts": "2026-10-01T00:00:00Z",
+      "source": "comp",
+      "source_url": "https://data.bls.gov/timeseries/CES5000000003",
+      "type": "comp",
+      "company": {
+        "name": "Information",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 55.65,
+      "unit": "USD/hr",
+      "raw_text": "Information: $55.65/hr avg earnings (Oct 2026)",
+      "tags": [
+        "comp",
+        "bls_ces",
+        "ces5000000003"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "1442ed40fb5e70f0",
+      "ts": "2026-10-01T00:00:00Z",
+      "source": "comp",
+      "source_url": "https://data.bls.gov/timeseries/CES5500000003",
+      "type": "comp",
+      "company": {
+        "name": "Financial Activities",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 49.77,
+      "unit": "USD/hr",
+      "raw_text": "Financial Activities: $49.77/hr avg earnings (Oct 2026)",
+      "tags": [
+        "comp",
+        "bls_ces",
+        "ces5500000003"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "bd1a78576d7ebaf8",
+      "ts": "2026-10-01T00:00:00Z",
+      "source": "comp",
+      "source_url": "https://data.bls.gov/timeseries/CES6000000003",
+      "type": "comp",
+      "company": {
+        "name": "Professional & Business Services",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 46.16,
+      "unit": "USD/hr",
+      "raw_text": "Professional & Business Services: $46.16/hr avg earnings (Oct 2026)",
+      "tags": [
+        "comp",
+        "bls_ces",
+        "ces6000000003"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "693e73a935024e33",
+      "ts": "2026-10-01T00:00:00Z",
+      "source": "comp",
+      "source_url": "https://data.bls.gov/timeseries/CES6500000003",
+      "type": "comp",
+      "company": {
+        "name": "Education & Health Services",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 36.82,
+      "unit": "USD/hr",
+      "raw_text": "Education & Health Services: $36.82/hr avg earnings (Oct 2026)",
+      "tags": [
+        "comp",
+        "bls_ces",
+        "ces6500000003"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "fcdd458c143931f8",
+      "ts": "2026-10-01T00:00:00Z",
+      "source": "comp",
+      "source_url": "https://data.bls.gov/timeseries/CES3000000003",
+      "type": "comp",
+      "company": {
+        "name": "Manufacturing",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 37.29,
+      "unit": "USD/hr",
+      "raw_text": "Manufacturing: $37.29/hr avg earnings (Oct 2026)",
+      "tags": [
+        "comp",
+        "bls_ces",
+        "ces3000000003"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "0dc7ac7b958683ae",
+      "ts": "2026-10-01T00:00:00Z",
+      "source": "comp",
+      "source_url": "https://data.bls.gov/timeseries/CES4000000003",
+      "type": "comp",
+      "company": {
+        "name": "Trade, Transport & Utilities",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 32.21,
+      "unit": "USD/hr",
+      "raw_text": "Trade, Transport & Utilities: $32.21/hr avg earnings (Oct 2026)",
+      "tags": [
+        "comp",
+        "bls_ces",
+        "ces4000000003"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "7df729da258c0381",
+      "ts": "2026-10-01T00:00:00Z",
+      "source": "comp",
+      "source_url": "https://data.bls.gov/timeseries/CES7000000003",
+      "type": "comp",
+      "company": {
+        "name": "Leisure & Hospitality",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 23.92,
+      "unit": "USD/hr",
+      "raw_text": "Leisure & Hospitality: $23.92/hr avg earnings (Oct 2026)",
+      "tags": [
+        "comp",
+        "bls_ces",
+        "ces7000000003"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "41df15b815484a7f",
+      "ts": "2026-10-01T00:00:00Z",
+      "source": "comp",
+      "source_url": "https://data.bls.gov/timeseries/CES0500000003",
+      "type": "comp",
+      "company": {
+        "name": "All Private (US avg)",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 38.02,
+      "unit": "USD/hr",
+      "raw_text": "All Private (US avg): $38.02/hr avg earnings (Oct 2026)",
+      "tags": [
+        "comp",
+        "bls_ces",
+        "ces0500000003"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "a15fe269df276892",
+      "ts": "2026-10-01T00:00:00Z",
+      "source": "fred",
+      "source_url": "https://fred.stlouisfed.org/series/LNS14000000",
+      "type": "macro",
+      "company": null,
+      "magnitude": 4.1,
+      "unit": "pp",
+      "raw_text": "US Unemployment Rate (%): 4.1",
+      "tags": [
+        "macro",
+        "fred",
+        "lns14000000"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "220b7cfc6e8e1dde",
+      "ts": "2026-10-01T00:00:00Z",
+      "source": "fred",
+      "source_url": "https://fred.stlouisfed.org/series/JTS000000000000000JOR",
+      "type": "macro",
+      "company": null,
+      "magnitude": 4.6,
+      "unit": "pp",
+      "raw_text": "JOLTS: Job Openings Rate (%): 4.6",
+      "tags": [
+        "macro",
+        "fred",
+        "jts000000000000000jor"
       ],
       "extras": {}
     }
   ],
   "sector_matrix": {
-    "generated_at": "2026-12-22T22:49:19.367048Z",
+    "generated_at": "2026-12-23T05:12:25.666433Z",
     "cells": [
       {
         "sector": "Technology",
         "signal_type": "layoff",
         "count_7d": 1,
-        "count_30d": 3,
+        "count_30d": 2,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 0.3
+        "z_score": 0.53
       },
       {
         "sector": "Technology",
         "signal_type": "posting",
-        "count_7d": 831,
+        "count_7d": 797,
         "count_30d": 2740,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 7.58
+        "z_score": 6.24
       },
       {
         "sector": "Technology",
         "signal_type": "exec_move",
         "count_7d": 4,
-        "count_30d": 6,
+        "count_30d": 5,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 2.2
+        "z_score": 2.62
       },
       {
         "sector": "Technology",
@@ -2417,20 +2862,20 @@
       {
         "sector": "Finance",
         "signal_type": "posting",
-        "count_7d": 127,
+        "count_7d": 116,
         "count_30d": 349,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 5.05
+        "z_score": 3.83
       },
       {
         "sector": "Finance",
         "signal_type": "exec_move",
-        "count_7d": 6,
-        "count_30d": 11,
+        "count_7d": 5,
+        "count_30d": 12,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 2.14
+        "z_score": 1.31
       },
       {
         "sector": "Finance",
@@ -2454,19 +2899,19 @@
         "sector": "Healthcare",
         "signal_type": "layoff",
         "count_7d": 2,
-        "count_30d": 5,
+        "count_30d": 6,
         "magnitude_7d": 13000.0,
         "magnitude_30d": null,
-        "z_score": 0.77
+        "z_score": 0.51
       },
       {
         "sector": "Healthcare",
         "signal_type": "posting",
-        "count_7d": 32,
+        "count_7d": 31,
         "count_30d": 161,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": -0.91
+        "z_score": -1.07
       },
       {
         "sector": "Healthcare",
@@ -2544,10 +2989,10 @@
         "sector": "Manufacturing",
         "signal_type": "layoff",
         "count_7d": 1,
-        "count_30d": 3,
+        "count_30d": 4,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 0.3
+        "z_score": 0.07
       },
       {
         "sector": "Manufacturing",
@@ -2769,10 +3214,10 @@
         "sector": "Logistics",
         "signal_type": "layoff",
         "count_7d": 1,
-        "count_30d": 3,
+        "count_30d": 1,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 0.3
+        "z_score": 0.77
       },
       {
         "sector": "Logistics",
@@ -2903,14 +3348,14 @@
     ]
   },
   "layoff_pulse": {
-    "events_7d": 14,
-    "events_30d": 40,
-    "events_prev_30d": 11,
-    "companies_30d": 33,
-    "disclosed_jobs_30d": 17109,
-    "disclosed_events_30d": 14,
-    "warn_events_30d": 5,
-    "warn_events_total": 72,
+    "events_7d": 15,
+    "events_30d": 39,
+    "events_prev_30d": 14,
+    "companies_30d": 30,
+    "disclosed_jobs_30d": 16934,
+    "disclosed_events_30d": 12,
+    "warn_events_30d": 2,
+    "warn_events_total": 70,
     "top_events": [
       {
         "id": "98460080c3d4327c",
@@ -3074,44 +3519,38 @@
         "extras": {}
       },
       {
-        "id": "d4fe5c06c401c55a",
-        "ts": "2026-11-23T00:00:00Z",
-        "source": "state_warn",
-        "source_url": "https://data.texas.gov/d/8w53-c4f6",
+        "id": "d00488a8308e9e3c",
+        "ts": "2026-12-08T08:00:00Z",
+        "source": "news_layoffs",
+        "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVVhN1VVUXVCd01zQVd6ZEsySm1zQ1ExcThZMDB6RW5lMjNpUnl1V3h6R1Z4T1A4VWZPbG42RkxJUGJ5am81ZmxWaGREYmtNV1kteEJxdEYxNklzejZnTXA0Ymt3VHkzbkFRM01aRjRNT3BwTzBtdEN1XzRyOGpKdUExeDRGaXRiX1d1VWVmRkhHYnJRX1dhYVR2ZDN6NWZDZHJYMm83WQ?oc=5",
         "type": "layoff",
         "company": {
-          "name": "CPC Special Logistics West, LLC",
+          "name": "Manufacturer",
           "ticker": null,
           "industry": null,
-          "sector": "Logistics",
-          "hq_region": "TX",
+          "sector": "Manufacturing",
+          "hq_region": null,
           "size_band": "unknown"
         },
-        "magnitude": 153.0,
+        "magnitude": 131.0,
         "unit": "people",
-        "raw_text": "CPC Special Logistics West, LLC filed a WARN notice for 153 jobs in Waxahachie, TX.",
+        "raw_text": "Manufacturer to cut 131 jobs in Pierce County amid operational shift",
         "tags": [
           "layoff",
-          "warn",
-          "tx",
-          "logistics"
+          "manufacturing"
         ],
-        "extras": {
-          "state": "TX",
-          "city": "Waxahachie",
-          "warn": true
-        }
+        "extras": {}
       }
     ],
     "by_sector_30d": {
       "Other": 21,
-      "Healthcare": 5,
-      "Logistics": 3,
-      "Manufacturing": 3,
-      "Technology": 3,
+      "Healthcare": 6,
+      "Manufacturing": 4,
       "Media": 2,
       "Retail": 2,
-      "Finance": 1
+      "Technology": 2,
+      "Finance": 1,
+      "Logistics": 1
     }
   }
 }
