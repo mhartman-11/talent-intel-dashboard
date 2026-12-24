@@ -1,28 +1,51 @@
 {
   "stream": "layoffs",
-  "generated_at": "2026-12-24T16:03:48.813371+00:00",
-  "total": 107,
-  "showing": 107,
+  "generated_at": "2026-12-24T22:35:28.968136+00:00",
+  "total": 108,
+  "showing": 108,
   "source_counts": {
     "state_warn": 70,
-    "news_layoffs": 37
+    "news_layoffs": 38
   },
   "sector_counts": {
-    "Other": 55,
+    "Other": 56,
     "Logistics": 15,
+    "Manufacturing": 7,
     "Healthcare": 6,
-    "Manufacturing": 6,
     "Technology": 6,
     "Finance": 5,
     "Media": 3,
-    "Telecom": 3,
     "Retail": 2,
     "CPG": 2,
+    "Telecom": 2,
     "Hospitality": 2,
     "Energy": 1,
     "Education": 1
   },
   "events": [
+    {
+      "id": "0519e564ebc3b0ef",
+      "ts": "2026-12-24T00:11:09Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMFhfNlpDanlJVVFiX2FlOWotdUFRNUdVQmk3eWlGbWRzeDNLNlBKSUdtNkphMHEtUk1nTkN2RWxRbVVtWjJaMWJfV0ZFS2dNVVRCVjlTUGkycUNvdWtTUTlYS3BqV3JtQk5DYTE2TU1sdF95WEEzd0FmUVNvT2ZDeFpfcC1Ld9IBhgFBVV95cUxNdjRJZjg0RkpZbzlGTHdPWEF6WHFVOU1pRUk4dE1rcXdIWHlGcGlacnRyWEctc2U4UTNqMUdUQ3ZIbldrYmdyeHFHQzFTMmFsWHluNUFVV1FJRUlsZTBIaU5qTDVoMUFUcEQ0TFppZE5lM25DTzMwc05YU0s0LVh6cmVLYm1GUQ?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Volkswagen",
+        "ticker": null,
+        "industry": null,
+        "sector": "Manufacturing",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 100000.0,
+      "unit": "people",
+      "raw_text": "Volkswagen to cut 100,000 jobs by end of decade",
+      "tags": [
+        "layoff",
+        "manufacturing"
+      ],
+      "extras": {}
+    },
     {
       "id": "64552f0e5b504a25",
       "ts": "2026-12-23T20:00:00Z",
@@ -118,29 +141,6 @@
       "extras": {}
     },
     {
-      "id": "f0674f782a635d90",
-      "ts": "2026-12-22T09:30:53Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTm9vNFM5SnNyYjdISmVjSXhTZUhDSm5Vc3VYeWpSWkEtcTJYbXJSQjBaVlp4aE9ucjFMaFRwbnUzSTRGMXZNbjliT2dMdS1PcXRHaEtZdU13eWRrUy1uMm9WYlpvbzVJR0s2d2xZcXBpV3dOMTdmckRsQU9FV3RHS2tHMEpMRGp1WlY0MVVmMDJiejFpXzdTZFg3cU1lLU9KdXBv?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Verizon",
-        "ticker": null,
-        "industry": null,
-        "sector": "Telecom",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 3000.0,
-      "unit": "people",
-      "raw_text": "Verizon cuts 3,000 jobs and files WARN notice for 54 layoffs",
-      "tags": [
-        "layoff",
-        "telecom"
-      ],
-      "extras": {}
-    },
-    {
       "id": "87bddef332a3e03d",
       "ts": "2026-12-21T16:59:03Z",
       "source": "news_layoffs",
@@ -187,10 +187,10 @@
       "extras": {}
     },
     {
-      "id": "4a0c9dff7d7e453f",
-      "ts": "2026-12-20T17:52:35Z",
+      "id": "bd9e67724fc6f6da",
+      "ts": "2026-12-20T17:54:22Z",
       "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qYllVeU84ajBMMUlyaWFKdmlFMGxjeXkxalNvQnZOUFRwbUdhY2dGdkk4Y1hKMzFrMmU2LVZXcGlsR2owR2k0cHp0cUpBS01lZG9DLWxlS0oxNW1LT0c4RGt0SzhMVmFpdzRr?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KUEpHdWVFT3NqWENRbkRDQ2tfUlc4dmRuNzBGSE0xV240b09VaDhSbnZ1c0Uxa29EckFVT29lN0phYjFyTnNzanBTQ1Y5SlhsMVJoZDBuWDE1YURCZnhxWFQxaGh0OXJpOEZV?oc=5",
       "type": "layoff",
       "company": {
         "name": "Novo Nordisk",
@@ -790,6 +790,29 @@
         "city": "Egypt",
         "warn": true
       }
+    },
+    {
+      "id": "d8519070e82dbd39",
+      "ts": "2026-12-07T18:10:30Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQX1o0M0RpcmFCX0Q0ellhU2NqVGdQbjN0XzNhVVBFSkZONkJoWUxyLWtTRXczT2tucVdzOUtwUVYzY0E5U3pndHhuZEtlQkN1cWpLdVNBbmc2OEVFTW1SSXVVdlVaWlIyaXdqVmNRam5sbVZZRFF4M3dUakV4Zk5MMk10ZFVvdWtxTjhDVl9fc1ZrbVJGZmJ5SENQd1RXUXBRb0xVel81V0h5RGppbVdrWjl4ekhQclRncldWRWdQUnYyV1pYY3NxQmNnR242N3hMYlE?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Recent Workforce Reduction Announcements",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Recent Workforce Reduction Announcements Raise Need for Layoff Security Guidance",
+      "tags": [
+        "layoff",
+        "other"
+      ],
+      "extras": {}
     },
     {
       "id": "5b8d15cb252da5d5",
