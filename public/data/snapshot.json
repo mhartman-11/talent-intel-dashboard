@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-25T05:01:01.369453Z",
+  "generated_at": "2026-12-25T13:16:08.066340Z",
   "next_ingest_at": null,
-  "total_events": 4119,
-  "events_7d": 1044,
+  "total_events": 4181,
+  "events_7d": 1080,
   "sources": [
     {
       "source": "greenhouse",
@@ -10,9 +10,9 @@
       "url": "https://boards-api.greenhouse.io",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-25T05:01:01.463719Z",
-      "last_attempted": "2026-12-25T05:01:01.463719Z",
-      "record_count": 3655,
+      "last_ok": "2026-12-25T13:16:08.177885Z",
+      "last_attempted": "2026-12-25T13:16:08.177885Z",
+      "record_count": 3652,
       "ok": true,
       "errors": [
         "DoorDash (doordash): GET https://boards-api.greenhouse.io/v1/boards/doordash/jobs failed: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/doordash/jobs?content=true'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
@@ -32,8 +32,8 @@
       "url": "https://api.lever.co/v0/postings",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-25T05:01:30.700451Z",
-      "last_attempted": "2026-12-25T05:01:30.700451Z",
+      "last_ok": "2026-12-25T13:16:35.482638Z",
+      "last_attempted": "2026-12-25T13:16:35.482638Z",
       "record_count": 0,
       "ok": true,
       "errors": [
@@ -49,8 +49,8 @@
       "url": "https://api.ashbyhq.com/posting-api",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-25T05:01:43.715352Z",
-      "last_attempted": "2026-12-25T05:01:43.715352Z",
+      "last_ok": "2026-12-25T13:16:55.082463Z",
+      "last_attempted": "2026-12-25T13:16:55.082463Z",
       "record_count": 182,
       "ok": true,
       "errors": [
@@ -64,8 +64,8 @@
       "url": "https://techcrunch.com/tag/layoffs/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-25T05:01:47.829743Z",
-      "last_attempted": "2026-12-25T05:01:47.829743Z",
+      "last_ok": "2026-12-25T13:16:58.978243Z",
+      "last_attempted": "2026-12-25T13:16:58.978243Z",
       "record_count": 1,
       "ok": true,
       "errors": []
@@ -76,16 +76,11 @@
       "url": "https://news.google.com/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-25T05:01:48.357433Z",
-      "last_attempted": "2026-12-25T05:01:48.357433Z",
-      "record_count": 20,
+      "last_ok": "2026-12-25T13:16:59.315802Z",
+      "last_attempted": "2026-12-25T13:16:59.315802Z",
+      "record_count": 48,
       "ok": true,
-      "errors": [
-        "'tech layoffs': Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=tech+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-        "'bank layoffs': Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=bank+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-        "'retail layoffs': Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=retail+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-        "'company layoffs announced': Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=company+layoffs+announced+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
-      ]
+      "errors": []
     },
     {
       "source": "state_warn",
@@ -93,8 +88,8 @@
       "url": "https://data.texas.gov/d/8w53-c4f6",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-25T05:01:51.541375Z",
-      "last_attempted": "2026-12-25T05:01:51.541375Z",
+      "last_ok": "2026-12-25T13:17:02.327166Z",
+      "last_attempted": "2026-12-25T13:17:02.327166Z",
       "record_count": 70,
       "ok": true,
       "errors": []
@@ -105,8 +100,8 @@
       "url": "https://techcrunch.com/category/venture/feed/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-25T05:01:52.914060Z",
-      "last_attempted": "2026-12-25T05:01:52.914060Z",
+      "last_ok": "2026-12-25T13:17:03.651939Z",
+      "last_attempted": "2026-12-25T13:17:03.651939Z",
       "record_count": 13,
       "ok": true,
       "errors": []
@@ -117,13 +112,11 @@
       "url": "https://efts.sec.gov/LATEST/search-index",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-25T05:01:53.631419Z",
-      "last_attempted": "2026-12-25T05:01:53.631419Z",
-      "record_count": 80,
+      "last_ok": "2026-12-25T13:17:04.712662Z",
+      "last_attempted": "2026-12-25T13:17:04.712662Z",
+      "record_count": 126,
       "ok": true,
-      "errors": [
-        "EFTS Form D query: GET https://efts.sec.gov/LATEST/search-index failed: Server error '500 Internal Server Error' for url 'https://efts.sec.gov/LATEST/search-index?q=&forms=D&dateRange=custom&startdt=2026-11-25&enddt=2026-12-25'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
-      ]
+      "errors": []
     },
     {
       "source": "bls_oews",
@@ -131,8 +124,8 @@
       "url": "https://www.bls.gov/oes/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-25T05:01:55.757629Z",
-      "last_attempted": "2026-12-25T05:01:55.757629Z",
+      "last_ok": "2026-12-25T13:17:06.658601Z",
+      "last_attempted": "2026-12-25T13:17:06.658601Z",
       "record_count": 24,
       "ok": true,
       "errors": []
@@ -143,8 +136,8 @@
       "url": "https://www.bls.gov/ces/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-25T05:01:56.237574Z",
-      "last_attempted": "2026-12-25T05:01:56.237574Z",
+      "last_ok": "2026-12-25T13:17:07.101482Z",
+      "last_attempted": "2026-12-25T13:17:07.101482Z",
       "record_count": 48,
       "ok": true,
       "errors": []
@@ -155,14 +148,70 @@
       "url": "https://www.bls.gov/developers/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-25T05:01:56.461672Z",
-      "last_attempted": "2026-12-25T05:01:56.461672Z",
+      "last_ok": "2026-12-25T13:17:07.304945Z",
+      "last_attempted": "2026-12-25T13:17:07.304945Z",
       "record_count": 30,
       "ok": true,
       "errors": []
     }
   ],
   "recent_signals": [
+    {
+      "id": "e756aa9099609277",
+      "ts": "2026-12-25T08:14:08-05:00",
+      "source": "greenhouse",
+      "source_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510435",
+      "type": "posting",
+      "company": {
+        "name": "Pinterest",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Pinterest | Client Partner, Mid-Market Germany | Dublin, IE",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Client Partner, Mid-Market Germany",
+        "location": "Dublin, IE",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "7aa65b808c90d395",
+      "ts": "2026-12-25T03:02:03-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8512420?t=gh_src=&gh_jid=8512420",
+      "type": "posting",
+      "company": {
+        "name": "Robinhood",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Robinhood | Markets & Risk Operations Specialist | Singapore",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance"
+      ],
+      "extras": {
+        "role": "Markets & Risk Operations Specialist",
+        "location": "Singapore",
+        "seniority": "mid"
+      }
+    },
     {
       "id": "ceb4fa4ea8df77a0",
       "ts": "2026-12-24T19:15:23-05:00",
@@ -719,65 +768,6 @@
       }
     },
     {
-      "id": "f985b1113e072735",
-      "ts": "2026-12-24T19:14:26-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8486463",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Staff Engineer, Ads Recommendations and Forecasting | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media"
-      ],
-      "extras": {
-        "role": "Staff Engineer, Ads Recommendations and Forecasting",
-        "location": "Remote - United States",
-        "seniority": "staff"
-      }
-    },
-    {
-      "id": "2393acde88b92626",
-      "ts": "2026-12-24T19:14:26-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8477534",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Staff Machine Learning Engineer, Ads | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Data / ML"
-      ],
-      "extras": {
-        "role": "Staff Machine Learning Engineer, Ads",
-        "location": "Remote - United States",
-        "function": "Data / ML",
-        "soc": "15-2051",
-        "seniority": "staff"
-      }
-    },
-    {
       "id": "0519e564ebc3b0ef",
       "ts": "2026-12-24T00:11:09Z",
       "source": "news_layoffs",
@@ -797,6 +787,53 @@
       "tags": [
         "layoff",
         "manufacturing"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "64552f0e5b504a25",
+      "ts": "2026-12-23T20:00:00Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ONjk2VzJOd0hBWGJFdGNubUY0eGFEem4tQXBzbzJ0TUVjX2RUU3VfX3hITmlQNzhsVm5KbVBHODVMcGlnZWVmVHIxdTFVVVpleUJLY1VzVVZYeW10c2tSdzhTV3k?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Employers",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Employers Announced the Most November Layoffs Since 2022 - 10 Signs Your Job Could Be Next",
+      "tags": [
+        "layoff",
+        "other"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "f2cebbac7c2c2815",
+      "ts": "2026-12-23T16:20:30Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeDZ4V042cENuZ2dVS2U1VFB2bjU4ejN1Qm5qM3FaYndqTXlYZDllZ2xib004TkU1LW9WWmpkc3JVNkU0NHM4ZWU0dmRSRi1FNjhMNUFYTGtFeVRoZ2dpQmdIMHNPSHpCZ3gwQms3dTZyVUM5S2ZlbFVDcGVSM2hUU0FQbl9pRDZsV1QwZ0NwUmZyQlpYc2JUb1RobkxwUQ?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Los Angeles Based Apparel Company",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Los Angeles Based Apparel Company Announces 60 Permanent Layoffs",
+      "tags": [
+        "layoff",
+        "other",
+        "CA"
       ],
       "extras": {}
     },
@@ -1109,6 +1146,590 @@
       }
     },
     {
+      "id": "1181983fc58c6a6a",
+      "ts": "2026-12-23T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172039&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Henosis Technologies LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Henosis Technologies LLC filed a Form D securities offering with the SEC on 2026-12-23.",
+      "tags": [
+        "funding",
+        "form_d",
+        "technology"
+      ],
+      "extras": {
+        "adsh": "0002172039-26-000001",
+        "cik": "0002172039",
+        "file_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "a3a68ee42095075d",
+      "ts": "2026-12-23T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171993&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Go Vitalize Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Go Vitalize Inc. filed a Form D securities offering with the SEC on 2026-12-23.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171993-26-000001",
+        "cik": "0002171993",
+        "file_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "f475d75c12a33f2f",
+      "ts": "2026-12-23T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171946&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Wise Sovereign Technologies LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Wise Sovereign Technologies LLC filed a Form D securities offering with the SEC on 2026-12-23.",
+      "tags": [
+        "funding",
+        "form_d",
+        "technology"
+      ],
+      "extras": {
+        "adsh": "0002171946-26-000001",
+        "cik": "0002171946",
+        "file_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "cea7b039b9ce5811",
+      "ts": "2026-12-23T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171927&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "608 Azalea, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "608 Azalea, LLC filed a Form D securities offering with the SEC on 2026-12-23.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171927-26-000001",
+        "cik": "0002171927",
+        "file_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "c551dc10dcff4637",
+      "ts": "2026-12-23T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171800&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Cole West Development, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Cole West Development, LLC filed a Form D securities offering with the SEC on 2026-12-23.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171800-26-000001",
+        "cik": "0002171800",
+        "file_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "0d12dd06b7a99196",
+      "ts": "2026-12-23T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171782&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Thetic, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Thetic, Inc. filed a Form D securities offering with the SEC on 2026-12-23.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171782-26-000001",
+        "cik": "0002171782",
+        "file_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "46dd4a99785dade7",
+      "ts": "2026-12-23T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171764&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Buddy's Holdings LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Buddy's Holdings LLC filed a Form D securities offering with the SEC on 2026-12-23.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171764-26-000001",
+        "cik": "0002171764",
+        "file_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2ee994885a797b58",
+      "ts": "2026-12-23T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171751&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Imagen Wilmot Support Services, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Imagen Wilmot Support Services, LLC filed a Form D securities offering with the SEC on 2026-12-23.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171751-26-000001",
+        "cik": "0002171751",
+        "file_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6fb44ad95091f560",
+      "ts": "2026-12-23T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171747&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "CW Regent Street QOF, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "CW Regent Street QOF, LLC filed a Form D securities offering with the SEC on 2026-12-23.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171747-26-000001",
+        "cik": "0002171747",
+        "file_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "243aa33b95da61c3",
+      "ts": "2026-12-23T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171745&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Woodland Park Commercial Holdings, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Woodland Park Commercial Holdings, LLC filed a Form D securities offering with the SEC on 2026-12-23.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171745-26-000001",
+        "cik": "0002171745",
+        "file_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "32b1d4f8fc242c9e",
+      "ts": "2026-12-23T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171700&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Springphy AI, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Springphy AI, Inc. filed a Form D securities offering with the SEC on 2026-12-23.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171700-26-000001",
+        "cik": "0002171700",
+        "file_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "08e4660801c91452",
+      "ts": "2026-12-23T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171696&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Banner Etiwan Investor, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Banner Etiwan Investor, LLC filed a Form D securities offering with the SEC on 2026-12-23.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171696-26-000001",
+        "cik": "0002171696",
+        "file_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "791a8a6a41ecbf3b",
+      "ts": "2026-12-23T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171694&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "EVPWR Bplus LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "EVPWR Bplus LLC filed a Form D securities offering with the SEC on 2026-12-23.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171694-26-000001",
+        "cik": "0002171694",
+        "file_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "eeff580264c70879",
+      "ts": "2026-12-23T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171684&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "BindNow PF Holdco LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "BindNow PF Holdco LLC filed a Form D securities offering with the SEC on 2026-12-23.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171684-26-000007",
+        "cik": "0002171684",
+        "file_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "e1bb193f6ac441d1",
+      "ts": "2026-12-23T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171668&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "SP Logistics South RT, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Logistics",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "SP Logistics South RT, LLC filed a Form D securities offering with the SEC on 2026-12-23.",
+      "tags": [
+        "funding",
+        "form_d",
+        "logistics"
+      ],
+      "extras": {
+        "adsh": "0002171668-26-000001",
+        "cik": "0002171668",
+        "file_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "9273ded3a646f196",
+      "ts": "2026-12-23T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171665&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Western Drilling Acquisition, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Energy",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Western Drilling Acquisition, LLC filed a Form D securities offering with the SEC on 2026-12-23.",
+      "tags": [
+        "funding",
+        "form_d",
+        "energy"
+      ],
+      "extras": {
+        "adsh": "0002171665-26-000001",
+        "cik": "0002171665",
+        "file_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3df7a17f5ce37b82",
+      "ts": "2026-12-23T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171646&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "EGF 1, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "EGF 1, LLC filed a Form D securities offering with the SEC on 2026-12-23.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171646-26-000001",
+        "cik": "0002171646",
+        "file_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6b6c50b42cdf0984",
+      "ts": "2026-12-23T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171599&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Drop Shot Divas LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Drop Shot Divas LLC filed a Form D securities offering with the SEC on 2026-12-23.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171599-26-000001",
+        "cik": "0002171599",
+        "file_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "907a5c322ee75a51",
+      "ts": "2026-12-23T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171551&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "MIG REF II Blocker LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "MIG REF II Blocker LLC filed a Form D securities offering with the SEC on 2026-12-23.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171551-26-000001",
+        "cik": "0002171551",
+        "file_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "1580bb81b69a7612",
+      "ts": "2026-12-23T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171488&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Pauoa Way JVCo, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Pauoa Way JVCo, LLC filed a Form D securities offering with the SEC on 2026-12-23.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171488-26-000001",
+        "cik": "0002171488",
+        "file_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "e7fcfb2fe073b476",
+      "ts": "2026-12-22T16:50:10Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObmlKZUZqcy1lNVJ4dHg5N29WMXhlUUJuMTJWTGJWZWE1ckQtbmIzYlJybnJLYjZLSTItdnJpTG83SXFiakxCZjZ4NHdmTFJuVGE2OXV2a0EybW1ISWtUWDdSUDdUNlJ0eXNRaHcySkhoUF9GQmhMeUdiU0k0TzlsdFhaYnVKS0tpTldQWlZVN29fZw?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Tampa-Based Medical Device Company",
+        "ticker": null,
+        "industry": null,
+        "sector": "Healthcare",
+        "hq_region": "FL",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Tampa-Based Medical Device Company Announces 68 Layoffs",
+      "tags": [
+        "layoff",
+        "healthcare",
+        "FL"
+      ],
+      "extras": {}
+    },
+    {
       "id": "489126deb1ec7c48",
       "ts": "2026-12-22T09:35:17Z",
       "source": "news_layoffs",
@@ -1300,6 +1921,29 @@
       }
     },
     {
+      "id": "87bddef332a3e03d",
+      "ts": "2026-12-21T16:59:03Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNclhDRXpHbmtuVUVpcjdVUDExQ3FFaWl6Sk1KUU1pQU5HTGo3SXNaaDhvZDZUeERVMElvNFk0N2pBeXd6WUhYXzN4V29acEFRZDNfUEtqMGkwV29HQUZFSkxIMFJyVmkzQlk4UDNTbmpFOTg5NXR4WU9INGFRVUwwaFAzeTRyNGE3aURldEtQdTF2WkZZaWNmRFVuNWJNWVVRY28zNldjRGk?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Washington Roofing Company",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Washington Roofing Company Announces 108 Layoffs Amid Permanent Shutdown",
+      "tags": [
+        "layoff",
+        "other"
+      ],
+      "extras": {}
+    },
+    {
       "id": "3ef71a215a114648",
       "ts": "2026-12-21T08:00:00Z",
       "source": "news_layoffs",
@@ -1453,6 +2097,98 @@
       "extras": {}
     },
     {
+      "id": "49f1897afa174840",
+      "ts": "2026-12-18T18:44:48Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVUdmU0tJWWs4RUFKZU9YTWkzd0ZITWxqc3hGZ3JZN1pMLWozQmNhY3pmcnhfUjdOeVhQSkJudUUtUlpvQUNtRkxabHhDbGxSOXhDZ1gzTGkzNkZLWFllWVdFUkFrd3pBVTFFbzFKYmJfV0JnQzBuQm9kejB6Q0ViVk8tenFVdzlYbUs3Z21KNFUyeTZsNEJ1cmJ5Z21qZVZBN0ZkVUZlU241T01YWEw0?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Pennsylvania Logistics Company",
+        "ticker": null,
+        "industry": null,
+        "sector": "Logistics",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Pennsylvania Logistics Company Announces Layoffs Affecting 55 State Residents",
+      "tags": [
+        "layoff",
+        "logistics"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "6e0d1e0a7a2ce386",
+      "ts": "2026-12-18T18:20:50Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVjlyb0FlclFWUi0zaGlWZFJHOGVqcmJoZ290MWxCWlI4eFJrVGhfWFR4NS14YUhsWjMxel9TbHVVUVQ3cVdGTlRORjk1SWhSdmxfTHZESl9rQzMtakpjcGRXMUN0dlRUUVJZRkJYUWRMUzJuWm5qVk1KUU1KUXhSNkZtZk8zdFk1UHlIdkRoa1VGZGZxWmpxRGhnVXpGQ2R2d2g5VjBoXzNsUdIBrwFBVV95cUxQcmhONEwtTlJDNUpHSjF1RDdqLUFuMHJJa1Vwc1RlYUx6bzhnb0hjbTB5NGlCdkplbDFadm1uSk5XamNXWS1ZSmdzUjhSNGh1SGRvSGR1S3hLSU93MWJMRHlXdHRnUURSS2xLV3JBZG5Db1BYWkRCRE1XRUxyZWdaUHBiQU1YRkRFZHg5R2ZqX1FjdjJmWVU1UUU4c19ZVTZaYXp1WGpncEUtYlVSMmJz?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "GameMaker",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "GameMaker Announces Layoffs as It Restructures for a More Sustainable Future",
+      "tags": [
+        "layoff",
+        "other"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "4ebcc0afd3fbbe2c",
+      "ts": "2026-12-18T17:00:39Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR05vNkZUTldvSU5qMjEyREVsSEZuTFZ6WXc5SlNuVVJYZ0hyNUVadUhRMGRqT2ZtY2pfc2JOMnZRUlNHU2VibmUtdDNBc0plRk9MNEk0X2FHVDNXNldXcFBfVERwOVFrcUEwZFdKU3FBekRUcHNmUFZ1RllzTDNZUjJRNGlPaTZNaExFZ2xkTk1UMnI2RnhEM00zYnZlNkVBMDRN?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Companies Are",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Companies Are Cutting Jobs While Spending More on AI \u2014 Which Workers Are Exposed To AI Layoffs?",
+      "tags": [
+        "layoff",
+        "other"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "a24aa37f275b2f0d",
+      "ts": "2026-12-18T08:36:00Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUDdGUmI2ektSZkUyT1R0NGtPOFBadHRFTjl2WktJSkdyQi1QeXRWaWJ0MU5qUGp4OGJMQUg5Z2FQcDlyX3c0a3N0aDlBT1hwSVp5eElCd19uTVcxczQyN0ZmcFpmdTFVNlN1aDBvRGROZ2FCWmdHNXp4Q2ZqRkZrd25vSFhQU1I3M01VZw?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Qualcomm",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Qualcomm announces company-wide layoffs",
+      "tags": [
+        "layoff",
+        "technology"
+      ],
+      "extras": {}
+    },
+    {
       "id": "1688f3eb886ac328",
       "ts": "2026-12-17T17:42:59Z",
       "source": "news_layoffs",
@@ -1476,25 +2212,71 @@
       "extras": {}
     },
     {
-      "id": "9916f3a553625d85",
-      "ts": "2026-12-16T22:40:04Z",
-      "source": "org_moves",
-      "source_url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
-      "type": "funding",
+      "id": "afb1fad8697162e9",
+      "ts": "2026-12-17T12:55:00Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tNWZUcGk0NGg4dlR1d29QM1ppWkNPMU5RZFQteGdwRjZJOThuaFpITHJrelotT1VXOXFLNUpwUk1tR1RrakozR2V3aEpoZzROYmFmb0tmZmZONTBhUmY5dDJRWllvWndad3V3VE5wN2x3THJPNHc?oc=5",
+      "type": "layoff",
       "company": {
-        "name": "Unknown",
+        "name": "China's Jing Brand",
         "ticker": null,
         "industry": null,
-        "sector": "Finance",
+        "sector": "Other",
         "hq_region": null,
         "size_band": "unknown"
       },
-      "magnitude": 1500000000.0,
-      "unit": "USD",
-      "raw_text": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "China's Jing Brand Announces 4.5-Day Workweek From 2027, Annual Pay Raise of 6,000 Yuan for All Staff With No Layoffs",
       "tags": [
-        "funding",
-        "finance"
+        "layoff",
+        "other"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "8a668deadc54ef80",
+      "ts": "2026-12-17T11:04:09Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb3hXdUZhdVJFY3dtRUxMdHY3VmRqMlk5STEwSXJJWHp2YVNaZjBXX00wbWJiWV9iZVNqZFJkRU1tUm9OeWR4NnUxN0tWYWh0ZXNYbTQ1b09QZHZsX3hjM3hzOHR4cDdWbmNoY1ZJZ19nS2I5amJDNlVVODRKQ1BlZW84QkhfNEx3bEdKVmpVR3pOeDZVdTE2dmhGUDVtcUxUT1BvUGJfXzZrX2VpRVd6VlMyNGktc1YzMXNJWlQyZGdjRzM0eHFpdURNWE5UTV9pZzBZVHRlQkNKLWFycUE?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "GameMaker",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "GameMaker announces layoffs as it says it needs 'to change our business model and restructure the company'",
+      "tags": [
+        "layoff",
+        "other"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "6e72e62fde804ba0",
+      "ts": "2026-12-17T09:58:00Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqb3ZESDJSNm5nTExDdVN1LU1yRlphQ1NFUVB6TERWYm9zMVZyaDdscHRGTmd4VlJBTWhVNjVXUlp5UjV1MmlVczRIQXRYbzhLMWJ2RVZtSVRuTGo2UGV6UUFrNVdQdG8?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Deel",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Deel launches 'layoffs as a service,' raising questions about who it really protects",
+      "tags": [
+        "layoff",
+        "other"
       ],
       "extras": {}
     },
@@ -1523,70 +2305,24 @@
       "extras": {}
     },
     {
-      "id": "6aab9b65f7180473",
-      "ts": "2026-12-16T15:15:05Z",
-      "source": "org_moves",
-      "source_url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
-      "type": "funding",
+      "id": "fc3ba7ac1475d893",
+      "ts": "2026-12-15T08:00:00Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORkM0NmxQLTR3RGN0MzRaQW50M0hDX2pLVkNXU25MdVpkbHlLczRwRzBWb3RxcF9POWNzQnlxa3l0ZXhJVjhITUk3aVllSmhMSDFRdWFTRHNUWUJWaUdRRVlPUHR3VENGbzF6TTUtZmRTc0VhM3phS0QyYVNxRDJCS3lxVkZVWldMM3dxX0JqMkd1TmJZMExERGxWbU1DQ2d0QWlnam0xVWNxVFlYM0R1R1dIV0ZWZ3piLWtFaFppSGw1dGtS?oc=5",
+      "type": "layoff",
       "company": {
-        "name": "Unknown",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 56000000.0,
-      "unit": "USD",
-      "raw_text": "Orange Collective has a new playbook for AI-native venture capital",
-      "tags": [
-        "funding",
-        "finance"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "8fa8aeecb7e048f9",
-      "ts": "2026-12-16T00:30:00Z",
-      "source": "org_moves",
-      "source_url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
-      "type": "funding",
-      "company": {
-        "name": "Unknown",
+        "name": "Santander",
         "ticker": null,
         "industry": null,
         "sector": "Other",
         "hq_region": null,
         "size_band": "unknown"
       },
-      "magnitude": 335000000.0,
-      "unit": "USD",
-      "raw_text": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Santander reduces proposed job cuts at tech unit to below 2,000, union says",
       "tags": [
-        "funding",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "2e2577bea4a95da1",
-      "ts": "2026-12-15T18:44:04Z",
-      "source": "org_moves",
-      "source_url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
-      "type": "funding",
-      "company": {
-        "name": "Unknown",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 159000000000.0,
-      "unit": "USD",
-      "raw_text": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
-      "tags": [
-        "funding",
+        "layoff",
         "other"
       ],
       "extras": {}
@@ -1610,461 +2346,6 @@
       "raw_text": "Boeing announces layoffs of 835 employees; including South County - Enumclaw Courier-Herald",
       "tags": [
         "layoff",
-        "manufacturing"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "9e9975bf2adc9bd4",
-      "ts": "2026-12-10T22:56:36Z",
-      "source": "org_moves",
-      "source_url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
-      "type": "funding",
-      "company": {
-        "name": "Unknown",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "StrictlyVC\u2019s going to Google X: Join Astro Teller and Gideon Yu February 4",
-      "tags": [
-        "funding",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "d869dcf10d2a0f79",
-      "ts": "2026-12-10T08:00:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX3dySWFoaXV0Y0kwYm5kazlvTGpZX2c0ZFVzZnl2V3VMZzEzLV9wQ05GcWFYejRfYTlpOTRHZmNPX3RGSXAtMGNmSzh3Z0FpWnNoRlJuSDMtei1UR2ZBMlc5cG1GVXRKTExJMWJ2WTRsb3M1dl9wNTdxQUpKNWpyMnZwTEh0Ylhia1dpNVFscUwxMkdJTHdPNkVjSzU5Y2czMUowNlZJbFdyazNlcEUzS3ZmWWduTWNzVlE?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Aptly Match",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Aptly Match Launches Career-Matching Platform Founded After Layoff",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "a9104df8ebe8cfdb",
-      "ts": "2026-12-09T08:00:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdVREYTVUT0s4VVppY2d4TmppRlVKalNHV3ludlRtYXRYVUV6UVJ3SHNXb2NZWlBqVE0yWXBWazlHT2ZxdG5jaW04UEdoRXhYWmd4TUZ0MWMtUDlzSHBPVml2N3piYWs2NDczN3JvRWNBaFJVS0haZDktZnFGNC1xUmtSblNnQQ?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Spotify",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 400.0,
-      "unit": "people",
-      "raw_text": "Spotify cuts 400 jobs, considers further layoffs in 2027",
-      "tags": [
-        "layoff",
-        "media"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "6906b2d45e359547",
-      "ts": "2026-12-09T08:00:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdExqakxnUmtUcnF6dDVqeUQwRlZrdkJrSENZYklWNzA5Y0JYSmNJcG5ub0VTT1RnTm10MlowMkIwUllQV280YWNXSzQ2VU9UMjNIYkdid0xrTEtjbmgwVTcySHhqemM1ZnlWYVViMUd6LXJUODhpU2Y0UnpyUU9aell4NEl3QVhrZkJjcnI0YTBkeTls?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Boeing Prepares",
-        "ticker": null,
-        "industry": null,
-        "sector": "Manufacturing",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 2500.0,
-      "unit": "people",
-      "raw_text": "Boeing Prepares to Cut 2,500 Commercial Aircraft Jobs as 737 Production Challenges Continue",
-      "tags": [
-        "layoff",
-        "manufacturing"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "27027cef217ece2a",
-      "ts": "2026-12-09T08:00:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS2ZvcnlHNF9mbWs5TzRHS054Ql9CclNVLUdOcmw2cXdzSl9lSTk3bWJIYjJZQXdNUFlseDVGOVYyMVRrYUx2N0tpZWwyNUdVdWZEZG1xU3VhRkRkYkdWYlFILVV5NXVPbWJTU1I0aHhlSUdIOW44WTVVUElxUG5PMnJMV3ptZlY5Z1k0RzhmdGlSWF9CVXgwS1BBWTV5UDlVMDdJeDhBZEFwZXVRdDllZHllTlU1UUE?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Boeing's Aggressive Layoff Plan",
-        "ticker": null,
-        "industry": null,
-        "sector": "Manufacturing",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Boeing's Aggressive Layoff Plan Raises Wall Street Fears",
-      "tags": [
-        "layoff",
-        "manufacturing"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "3f78ded9af93ace1",
-      "ts": "2026-12-08T08:00:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR3JJOGVoRTFCdm4xVDZ4S1g0S2Jad2lYNFNhbjRDYUxmaXZPY1JCbXJzNThYdmZaLXB1dE1sSnlKNUprZlhveWptc2RISy1kNUdaQUN5Z1lFTzg5UmlrRi01TF8tV1FPc2dsazFVTlNER3YtNWV2ODlndDk4Qjc4R2lzR3Y3QmFTN2h4aEI3VVhLVWZ4eEVMVzF2OGo4LTd3bXRWQ0VmeWlRMlAzUWhFbk9mdHc1S0RXU0E?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Dartmouth Health CEO",
-        "ticker": null,
-        "industry": null,
-        "sector": "Healthcare",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Dartmouth Health CEO announces retirement amid operating loss and layoffs",
-      "tags": [
-        "layoff",
-        "healthcare"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "d00488a8308e9e3c",
-      "ts": "2026-12-08T08:00:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVVhN1VVUXVCd01zQVd6ZEsySm1zQ1ExcThZMDB6RW5lMjNpUnl1V3h6R1Z4T1A4VWZPbG42RkxJUGJ5am81ZmxWaGREYmtNV1kteEJxdEYxNklzejZnTXA0Ymt3VHkzbkFRM01aRjRNT3BwTzBtdEN1XzRyOGpKdUExeDRGaXRiX1d1VWVmRkhHYnJRX1dhYVR2ZDN6NWZDZHJYMm83WQ?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Manufacturer",
-        "ticker": null,
-        "industry": null,
-        "sector": "Manufacturing",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 131.0,
-      "unit": "people",
-      "raw_text": "Manufacturer to cut 131 jobs in Pierce County amid operational shift",
-      "tags": [
-        "layoff",
-        "manufacturing"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "03da2e7efb61087a",
-      "ts": "2026-12-08T00:00:00Z",
-      "source": "state_warn",
-      "source_url": "https://data.texas.gov/d/8w53-c4f6",
-      "type": "layoff",
-      "company": {
-        "name": "Summit BHC Egypt, LLC-Great Oaks Recovery Center",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": "TX",
-        "size_band": "unknown"
-      },
-      "magnitude": 53.0,
-      "unit": "people",
-      "raw_text": "Summit BHC Egypt, LLC-Great Oaks Recovery Center filed a WARN notice for 53 jobs in Egypt, TX.",
-      "tags": [
-        "layoff",
-        "warn",
-        "tx",
-        "other"
-      ],
-      "extras": {
-        "state": "TX",
-        "city": "Egypt",
-        "warn": true
-      }
-    },
-    {
-      "id": "5b8d15cb252da5d5",
-      "ts": "2026-12-04T23:30:15Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIMk00QnlkV0dPTU8wRDdOUGFhN2NubXd1bTRRcmQ4NmhPbVZoZ1I0ZUN3RURaa1kyY0kwZGY3dEJ4bUZMM2pIdzRLT0JGNTIxeG5QVk5ENzhfb2dIdmdMbjBNVG5kUllX?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Yahoo Finance",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Yahoo Finance Announces Layoffs Primarily in Product, Design and Engineering",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "edda6a2ed827b133",
-      "ts": "2026-12-04T20:04:18Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS20wM1A4czV0OXcyZkxjWFN4dmZTb3owTzNxNm54eTRoendwbkx1R1lSUVBHajFZa1MwT0lsSmQ0ZHo1dFUzZVNXdjB6T2dmMVo5d1VrZ0JfT2FwYVVzbTZvc00tbTNjUmoweEJHam9SMmFCTlpvWXJIXzVOM1RHSHJzekptMC1TdkNBSDVhbnA2OUFxazJoMk43ME8za00?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "MITER Brands",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "MITER Brands Announces Layoffs as Part of \u2018Strategic Realignment\u2019",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "21497e83162b4678",
-      "ts": "2026-12-04T08:00:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYTZjQVI3V0FHZ3ZaVVBCZzF4c2UzOXF1NnctcjhUa2JGQjdBSHExb0JESVZzVzFkdVJmalZnN3E5b2ZqM2h1T3NOWGFPU2JWdVd1SnRkaXJyYUpnV0RzZTNFT1kwX01JdFhHSnBlSk9UM3FPN3FnZWlUNFM1M29ZcGUzUmwxOTMxUDZZR1oydV9xaERVdUExdHhiSlNrLW4tLVlrWkw3amw3Qk1oVTlNc1VGaw?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Business Insider",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Business Insider to cut nearly half of staff in Singapore in global layoffs",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "bcf6aa5855bfd566",
-      "ts": "2026-12-04T00:38:56Z",
-      "source": "org_moves",
-      "source_url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-      "type": "funding",
-      "company": {
-        "name": "T. Rowe Price",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 880000000.0,
-      "unit": "USD",
-      "raw_text": "T. Rowe Price raises $880M for late-stage startups",
-      "tags": [
-        "funding",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "50be2d9d6a331a40",
-      "ts": "2026-12-04T00:00:00Z",
-      "source": "state_warn",
-      "source_url": "https://data.texas.gov/d/8w53-c4f6",
-      "type": "layoff",
-      "company": {
-        "name": "ExpressPoint Technology Services, Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Technology",
-        "hq_region": "TX",
-        "size_band": "unknown"
-      },
-      "magnitude": 27.0,
-      "unit": "people",
-      "raw_text": "ExpressPoint Technology Services, Inc. filed a WARN notice for 27 jobs in El Paso, TX.",
-      "tags": [
-        "layoff",
-        "warn",
-        "tx",
-        "technology"
-      ],
-      "extras": {
-        "state": "TX",
-        "city": "El Paso",
-        "warn": true
-      }
-    },
-    {
-      "id": "7f1cc90a9d78d174",
-      "ts": "2026-12-01T08:00:00Z",
-      "source": "org_moves",
-      "source_url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-      "type": "funding",
-      "company": {
-        "name": "Unknown",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 500000000.0,
-      "unit": "USD",
-      "raw_text": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
-      "tags": [
-        "funding",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "f1757c2d435c0b73",
-      "ts": "2026-12-01T06:00:00Z",
-      "source": "org_moves",
-      "source_url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
-      "type": "funding",
-      "company": {
-        "name": "Unknown",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 60000000.0,
-      "unit": "USD",
-      "raw_text": "Africa\u2019s LoftyInc Capital closes $60M fund to back early-stage startups",
-      "tags": [
-        "funding",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "ece572e639dfe902",
-      "ts": "2026-11-24T18:30:42Z",
-      "source": "org_moves",
-      "source_url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-      "type": "funding",
-      "company": {
-        "name": "Unknown",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-      "tags": [
-        "funding",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "fbf3d2b4325be3c9",
-      "ts": "2026-11-23T01:25:53Z",
-      "source": "org_moves",
-      "source_url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
-      "type": "funding",
-      "company": {
-        "name": "Unknown",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
-      "tags": [
-        "funding",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "d4fe5c06c401c55a",
-      "ts": "2026-11-23T00:00:00Z",
-      "source": "state_warn",
-      "source_url": "https://data.texas.gov/d/8w53-c4f6",
-      "type": "layoff",
-      "company": {
-        "name": "CPC Special Logistics West, LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Logistics",
-        "hq_region": "TX",
-        "size_band": "unknown"
-      },
-      "magnitude": 153.0,
-      "unit": "people",
-      "raw_text": "CPC Special Logistics West, LLC filed a WARN notice for 153 jobs in Waxahachie, TX.",
-      "tags": [
-        "layoff",
-        "warn",
-        "tx",
-        "logistics"
-      ],
-      "extras": {
-        "state": "TX",
-        "city": "Waxahachie",
-        "warn": true
-      }
-    },
-    {
-      "id": "66725a2e16780ce4",
-      "ts": "2026-11-18T21:36:40Z",
-      "source": "org_moves",
-      "source_url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/",
-      "type": "funding",
-      "company": {
-        "name": "Unknown",
-        "ticker": null,
-        "industry": null,
-        "sector": "Manufacturing",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "How Toyota is betting on a future beyond cars",
-      "tags": [
-        "funding",
         "manufacturing"
       ],
       "extras": {}
@@ -2520,209 +2801,28 @@
         "jts000000000000000jor"
       ],
       "extras": {}
-    },
-    {
-      "id": "d5ee2b0d357e4ff9",
-      "ts": "2026-10-01T00:00:00Z",
-      "source": "fred",
-      "source_url": "https://fred.stlouisfed.org/series/JTS000000000000000QUR",
-      "type": "macro",
-      "company": null,
-      "magnitude": 2.1,
-      "unit": "pp",
-      "raw_text": "JOLTS: Quits Rate (%): 2.1",
-      "tags": [
-        "macro",
-        "fred",
-        "jts000000000000000qur"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "e0b6c05f57aff5b0",
-      "ts": "2026-10-01T00:00:00Z",
-      "source": "fred",
-      "source_url": "https://fred.stlouisfed.org/series/JTS000000000000000LDR",
-      "type": "macro",
-      "company": null,
-      "magnitude": 1.0,
-      "unit": "pp",
-      "raw_text": "JOLTS: Layoffs & Discharges Rate (%): 1.0",
-      "tags": [
-        "macro",
-        "fred",
-        "jts000000000000000ldr"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "16cdc24063cf37d8",
-      "ts": "2026-10-01T00:00:00Z",
-      "source": "fred",
-      "source_url": "https://fred.stlouisfed.org/series/CES0500000003",
-      "type": "macro",
-      "company": null,
-      "magnitude": 38.02,
-      "unit": "USD/hr",
-      "raw_text": "Private Sector Avg Hourly Earnings ($): 38.02",
-      "tags": [
-        "macro",
-        "fred",
-        "ces0500000003"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "14dbcac20686aa6f",
-      "ts": "2026-09-01T00:00:00Z",
-      "source": "comp",
-      "source_url": "https://data.bls.gov/timeseries/CES5000000003",
-      "type": "comp",
-      "company": {
-        "name": "Information",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 55.93,
-      "unit": "USD/hr",
-      "raw_text": "Information: $55.93/hr avg earnings (Sep 2026)",
-      "tags": [
-        "comp",
-        "bls_ces",
-        "ces5000000003"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "308a59a4215a181d",
-      "ts": "2026-09-01T00:00:00Z",
-      "source": "comp",
-      "source_url": "https://data.bls.gov/timeseries/CES5500000003",
-      "type": "comp",
-      "company": {
-        "name": "Financial Activities",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 49.68,
-      "unit": "USD/hr",
-      "raw_text": "Financial Activities: $49.68/hr avg earnings (Sep 2026)",
-      "tags": [
-        "comp",
-        "bls_ces",
-        "ces5500000003"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "ff3e91b03d31d92c",
-      "ts": "2026-09-01T00:00:00Z",
-      "source": "comp",
-      "source_url": "https://data.bls.gov/timeseries/CES6000000003",
-      "type": "comp",
-      "company": {
-        "name": "Professional & Business Services",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 46.09,
-      "unit": "USD/hr",
-      "raw_text": "Professional & Business Services: $46.09/hr avg earnings (Sep 2026)",
-      "tags": [
-        "comp",
-        "bls_ces",
-        "ces6000000003"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "cf5b3bb8bad4db8c",
-      "ts": "2026-09-01T00:00:00Z",
-      "source": "comp",
-      "source_url": "https://data.bls.gov/timeseries/CES6500000003",
-      "type": "comp",
-      "company": {
-        "name": "Education & Health Services",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 36.66,
-      "unit": "USD/hr",
-      "raw_text": "Education & Health Services: $36.66/hr avg earnings (Sep 2026)",
-      "tags": [
-        "comp",
-        "bls_ces",
-        "ces6500000003"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "f2713062ba382fed",
-      "ts": "2026-09-01T00:00:00Z",
-      "source": "fred",
-      "source_url": "https://fred.stlouisfed.org/series/LNS14000000",
-      "type": "macro",
-      "company": null,
-      "magnitude": 4.2,
-      "unit": "pp",
-      "raw_text": "US Unemployment Rate (%): 4.2",
-      "tags": [
-        "macro",
-        "fred",
-        "lns14000000"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "53e46ae162b5396f",
-      "ts": "2026-09-01T00:00:00Z",
-      "source": "fred",
-      "source_url": "https://fred.stlouisfed.org/series/JTS000000000000000JOR",
-      "type": "macro",
-      "company": null,
-      "magnitude": 4.5,
-      "unit": "pp",
-      "raw_text": "JOLTS: Job Openings Rate (%): 4.5",
-      "tags": [
-        "macro",
-        "fred",
-        "jts000000000000000jor"
-      ],
-      "extras": {}
     }
   ],
   "sector_matrix": {
-    "generated_at": "2026-12-25T05:01:01.369453Z",
+    "generated_at": "2026-12-25T13:16:08.066340Z",
     "cells": [
       {
         "sector": "Technology",
         "signal_type": "layoff",
         "count_7d": 0,
-        "count_30d": 1,
+        "count_30d": 2,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": -0.23
+        "z_score": -0.47
       },
       {
         "sector": "Technology",
         "signal_type": "posting",
-        "count_7d": 743,
-        "count_30d": 2756,
+        "count_7d": 729,
+        "count_30d": 2753,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 3.94
+        "z_score": 3.42
       },
       {
         "sector": "Technology",
@@ -2736,11 +2836,11 @@
       {
         "sector": "Technology",
         "signal_type": "funding",
-        "count_7d": 0,
-        "count_30d": 0,
+        "count_7d": 5,
+        "count_30d": 5,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": null
+        "z_score": 3.55
       },
       {
         "sector": "Technology",
@@ -2755,19 +2855,19 @@
         "sector": "Finance",
         "signal_type": "layoff",
         "count_7d": 0,
-        "count_30d": 0,
+        "count_30d": 2,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": null
+        "z_score": -0.47
       },
       {
         "sector": "Finance",
         "signal_type": "posting",
-        "count_7d": 72,
+        "count_7d": 69,
         "count_30d": 338,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": -0.77
+        "z_score": -1.11
       },
       {
         "sector": "Finance",
@@ -2799,11 +2899,11 @@
       {
         "sector": "Healthcare",
         "signal_type": "layoff",
-        "count_7d": 2,
-        "count_30d": 3,
+        "count_7d": 3,
+        "count_30d": 4,
         "magnitude_7d": 13000.0,
         "magnitude_30d": null,
-        "z_score": 1.3
+        "z_score": 2.07
       },
       {
         "sector": "Healthcare",
@@ -2826,11 +2926,11 @@
       {
         "sector": "Healthcare",
         "signal_type": "funding",
-        "count_7d": 0,
-        "count_30d": 0,
+        "count_7d": 1,
+        "count_30d": 1,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": null
+        "z_score": 0.77
       },
       {
         "sector": "Healthcare",
@@ -2890,10 +2990,10 @@
         "sector": "Manufacturing",
         "signal_type": "layoff",
         "count_7d": 1,
-        "count_30d": 6,
+        "count_30d": 7,
         "magnitude_7d": 100000.0,
         "magnitude_30d": null,
-        "z_score": -0.34
+        "z_score": -0.5
       },
       {
         "sector": "Manufacturing",
@@ -2916,11 +3016,11 @@
       {
         "sector": "Manufacturing",
         "signal_type": "funding",
-        "count_7d": 0,
-        "count_30d": 0,
+        "count_7d": 2,
+        "count_30d": 2,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": null
+        "z_score": 1.53
       },
       {
         "sector": "Manufacturing",
@@ -3114,11 +3214,11 @@
       {
         "sector": "Logistics",
         "signal_type": "layoff",
-        "count_7d": 0,
-        "count_30d": 0,
+        "count_7d": 1,
+        "count_30d": 1,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": null
+        "z_score": 0.77
       },
       {
         "sector": "Logistics",
@@ -3141,11 +3241,11 @@
       {
         "sector": "Logistics",
         "signal_type": "funding",
-        "count_7d": 0,
-        "count_30d": 0,
+        "count_7d": 1,
+        "count_30d": 1,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": null
+        "z_score": 0.77
       },
       {
         "sector": "Logistics",
@@ -3186,11 +3286,11 @@
       {
         "sector": "Energy",
         "signal_type": "funding",
-        "count_7d": 0,
-        "count_30d": 0,
+        "count_7d": 1,
+        "count_30d": 1,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": null
+        "z_score": 0.77
       },
       {
         "sector": "Energy",
@@ -3249,12 +3349,12 @@
     ]
   },
   "layoff_pulse": {
-    "events_7d": 5,
-    "events_30d": 19,
+    "events_7d": 12,
+    "events_30d": 38,
     "events_prev_30d": 14,
-    "companies_30d": 18,
-    "disclosed_jobs_30d": 117096,
-    "disclosed_events_30d": 9,
+    "companies_30d": 34,
+    "disclosed_jobs_30d": 132696,
+    "disclosed_events_30d": 11,
     "warn_events_30d": 2,
     "warn_events_total": 70,
     "top_events": [
@@ -3275,6 +3375,29 @@
         "magnitude": 100000.0,
         "unit": "people",
         "raw_text": "Volkswagen to cut 100,000 jobs by end of decade",
+        "tags": [
+          "layoff",
+          "manufacturing"
+        ],
+        "extras": {}
+      },
+      {
+        "id": "073787538c0d0d32",
+        "ts": "2026-12-09T08:00:00Z",
+        "source": "news_layoffs",
+        "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWW5iVnNiTFZnTS1aRWtQRTQ1TjN1MC1mUzNfb2xFSWZFNTk4Nk40cDM5dW9id252MGozYWN2UnFzcXctSEtwU3lMVDF3VXJIMkhjSVM4ZTVNSmFoWS11bVdGRE9aOW0zdHcyN1dhMmJlNnNVcDZLTG9hTjV1MUZyYWJoZ0hKOUNxRGZUcTFFT3F0dG5wRk9KTXRJSHJQTVJQVFlGYTg4LXJIMzgwWU0zNUhNWU42blhJdzdhVGlubFJWS3VuZld6etIBzgFBVV95cUxPX19aZl9EN1BPcndaaU1va3hUVUQyOThBRS00QTJ4WjFuZnBxMzAwbmgxbEs3aU44WEZxSDVfYmFRc1lDaG1zZlVhZDFVbWoxUHByN0xDeW5Md19qRkZ5VGhvc2RCVWxGQkdEd1lXLWZoRjFBZWVMWnh6RWNmX29GT1oxbHlVN013Um11RTBjZWpreF91SkliWjFWbnFMTllHLXJOWkJ6ZHBvd1NvUHNxTFVUSmViNTdFNi1kdENJOW9LNFh6OFE2SG5xRVpfQQ?oc=5",
+        "type": "layoff",
+        "company": {
+          "name": "Volkswagen",
+          "ticker": null,
+          "industry": null,
+          "sector": "Manufacturing",
+          "hq_region": null,
+          "size_band": "unknown"
+        },
+        "magnitude": 15000.0,
+        "unit": "people",
+        "raw_text": "Volkswagen announces 15,000 job cuts in new restructuring drive; costs seen at \u20ac3.5 billion",
         "tags": [
           "layoff",
           "manufacturing"
@@ -3351,10 +3474,33 @@
         "extras": {}
       },
       {
-        "id": "a9104df8ebe8cfdb",
+        "id": "a17e5b23c498e8fa",
+        "ts": "2026-12-08T08:00:00Z",
+        "source": "news_layoffs",
+        "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWNYUW4xWnJrMTFHUlF0N1AzclNmSlNDblAyNmNwekhmMlhVV1lYLWZ4RlJYbEZxenhXS0xhblVqcFNtbjMtaE1aT00wSTRBRDZ6MElRNF9IbkFBWmxTMTB4cFp6N085eE1Db2UwVUNLM3JrSFROdFFfejkwcVVGRGpYNkRpNklUY0pqZm1hbkswSWZHMzI4aWJLODJEakJwZFlGSERWdW1md3l6RUtFR28wNDcyUQ?oc=5",
+        "type": "layoff",
+        "company": {
+          "name": "Citigroup",
+          "ticker": null,
+          "industry": null,
+          "sector": "Finance",
+          "hq_region": null,
+          "size_band": "unknown"
+        },
+        "magnitude": 600.0,
+        "unit": "people",
+        "raw_text": "Citigroup to Cut 600 Polish Service-Hub Jobs in Blow to Industry",
+        "tags": [
+          "layoff",
+          "finance"
+        ],
+        "extras": {}
+      },
+      {
+        "id": "59ce0d22c8425128",
         "ts": "2026-12-09T08:00:00Z",
         "source": "news_layoffs",
-        "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdVREYTVUT0s4VVppY2d4TmppRlVKalNHV3ludlRtYXRYVUV6UVJ3SHNXb2NZWlBqVE0yWXBWazlHT2ZxdG5jaW04UEdoRXhYWmd4TUZ0MWMtUDlzSHBPVml2N3piYWs2NDczN3JvRWNBaFJVS0haZDktZnFGNC1xUmtSblNnQQ?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ2ppai1SV040cW8zM2pxcGNub2s0cnc4U0JkNEh0UXozOUNaMGRDbEViN1lRNzVmTlNvZ3Z2djdDOHdEZjhzYVYyS1FRaU5naEhvZ0ZFZ21KZ0pPbDhIUzk1TFI0SFdUcDVDcklmSDVXaTNVdVcyS1lHd2N5bVFRQW80RW9xM0Zna1JQUXRtNGhBTUtGR09jaGJWT0xxV1BPdVdYdA?oc=5",
         "type": "layoff",
         "company": {
           "name": "Spotify",
@@ -3366,7 +3512,7 @@
         },
         "magnitude": 400.0,
         "unit": "people",
-        "raw_text": "Spotify cuts 400 jobs, considers further layoffs in 2027",
+        "raw_text": "Spotify lays off 400 people as part of broad restructuring exercise",
         "tags": [
           "layoff",
           "media"
@@ -3395,66 +3541,16 @@
           "other"
         ],
         "extras": {}
-      },
-      {
-        "id": "d00488a8308e9e3c",
-        "ts": "2026-12-08T08:00:00Z",
-        "source": "news_layoffs",
-        "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVVhN1VVUXVCd01zQVd6ZEsySm1zQ1ExcThZMDB6RW5lMjNpUnl1V3h6R1Z4T1A4VWZPbG42RkxJUGJ5am81ZmxWaGREYmtNV1kteEJxdEYxNklzejZnTXA0Ymt3VHkzbkFRM01aRjRNT3BwTzBtdEN1XzRyOGpKdUExeDRGaXRiX1d1VWVmRkhHYnJRX1dhYVR2ZDN6NWZDZHJYMm83WQ?oc=5",
-        "type": "layoff",
-        "company": {
-          "name": "Manufacturer",
-          "ticker": null,
-          "industry": null,
-          "sector": "Manufacturing",
-          "hq_region": null,
-          "size_band": "unknown"
-        },
-        "magnitude": 131.0,
-        "unit": "people",
-        "raw_text": "Manufacturer to cut 131 jobs in Pierce County amid operational shift",
-        "tags": [
-          "layoff",
-          "manufacturing"
-        ],
-        "extras": {}
-      },
-      {
-        "id": "03da2e7efb61087a",
-        "ts": "2026-12-08T00:00:00Z",
-        "source": "state_warn",
-        "source_url": "https://data.texas.gov/d/8w53-c4f6",
-        "type": "layoff",
-        "company": {
-          "name": "Summit BHC Egypt, LLC-Great Oaks Recovery Center",
-          "ticker": null,
-          "industry": null,
-          "sector": "Other",
-          "hq_region": "TX",
-          "size_band": "unknown"
-        },
-        "magnitude": 53.0,
-        "unit": "people",
-        "raw_text": "Summit BHC Egypt, LLC-Great Oaks Recovery Center filed a WARN notice for 53 jobs in Egypt, TX.",
-        "tags": [
-          "layoff",
-          "warn",
-          "tx",
-          "other"
-        ],
-        "extras": {
-          "state": "TX",
-          "city": "Egypt",
-          "warn": true
-        }
       }
     ],
     "by_sector_30d": {
-      "Other": 8,
-      "Manufacturing": 6,
-      "Healthcare": 3,
+      "Other": 21,
+      "Manufacturing": 7,
+      "Healthcare": 4,
+      "Finance": 2,
+      "Technology": 2,
       "Media": 1,
-      "Technology": 1
+      "Logistics": 1
     }
   }
 }
