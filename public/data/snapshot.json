@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T14:00:53.167926Z",
+  "generated_at": "2026-12-31T16:56:14.886776Z",
   "next_ingest_at": null,
-  "total_events": 4141,
-  "events_7d": 355,
+  "total_events": 4136,
+  "events_7d": 346,
   "sources": [
     {
       "source": "greenhouse",
@@ -10,9 +10,9 @@
       "url": "https://boards-api.greenhouse.io",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-31T14:00:53.319688Z",
-      "last_attempted": "2026-12-31T14:00:53.319688Z",
-      "record_count": 3632,
+      "last_ok": "2026-12-31T16:56:15.023660Z",
+      "last_attempted": "2026-12-31T16:56:15.023660Z",
+      "record_count": 3630,
       "ok": true,
       "errors": [
         "DoorDash (doordash): GET https://boards-api.greenhouse.io/v1/boards/doordash/jobs failed: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/doordash/jobs?content=true'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
@@ -32,8 +32,8 @@
       "url": "https://api.lever.co/v0/postings",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-31T14:01:20.806314Z",
-      "last_attempted": "2026-12-31T14:01:20.806314Z",
+      "last_ok": "2026-12-31T16:56:44.290743Z",
+      "last_attempted": "2026-12-31T16:56:44.290743Z",
       "record_count": 0,
       "ok": true,
       "errors": [
@@ -49,8 +49,8 @@
       "url": "https://api.ashbyhq.com/posting-api",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-31T14:01:54.745983Z",
-      "last_attempted": "2026-12-31T14:01:54.745983Z",
+      "last_ok": "2026-12-31T16:56:56.890235Z",
+      "last_attempted": "2026-12-31T16:56:56.890235Z",
       "record_count": 183,
       "ok": true,
       "errors": [
@@ -64,8 +64,8 @@
       "url": "https://techcrunch.com/tag/layoffs/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-31T14:01:58.600053Z",
-      "last_attempted": "2026-12-31T14:01:58.600053Z",
+      "last_ok": "2026-12-31T16:57:00.927048Z",
+      "last_attempted": "2026-12-31T16:57:00.927048Z",
       "record_count": 1,
       "ok": true,
       "errors": []
@@ -76,14 +76,11 @@
       "url": "https://news.google.com/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-31T14:01:58.918758Z",
-      "last_attempted": "2026-12-31T14:01:58.918758Z",
-      "record_count": 24,
+      "last_ok": "2026-12-31T16:57:01.307255Z",
+      "last_attempted": "2026-12-31T16:57:01.307255Z",
+      "record_count": 30,
       "ok": true,
-      "errors": [
-        "'manufacturing layoffs': Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=manufacturing+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-        "'media layoffs': Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=media+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
-      ]
+      "errors": []
     },
     {
       "source": "state_warn",
@@ -91,8 +88,8 @@
       "url": "https://data.texas.gov/d/8w53-c4f6",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-31T14:02:02.090850Z",
-      "last_attempted": "2026-12-31T14:02:02.090850Z",
+      "last_ok": "2026-12-31T16:57:04.289024Z",
+      "last_attempted": "2026-12-31T16:57:04.289024Z",
       "record_count": 66,
       "ok": true,
       "errors": []
@@ -103,8 +100,8 @@
       "url": "https://techcrunch.com/category/venture/feed/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-31T14:02:03.238852Z",
-      "last_attempted": "2026-12-31T14:02:03.238852Z",
+      "last_ok": "2026-12-31T16:57:05.608463Z",
+      "last_attempted": "2026-12-31T16:57:05.608463Z",
       "record_count": 12,
       "ok": true,
       "errors": []
@@ -115,9 +112,9 @@
       "url": "https://efts.sec.gov/LATEST/search-index",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-31T14:02:03.714712Z",
-      "last_attempted": "2026-12-31T14:02:03.714712Z",
-      "record_count": 123,
+      "last_ok": "2026-12-31T16:57:06.105356Z",
+      "last_attempted": "2026-12-31T16:57:06.105356Z",
+      "record_count": 116,
       "ok": true,
       "errors": []
     },
@@ -127,8 +124,8 @@
       "url": "https://www.bls.gov/oes/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-31T14:02:06.505681Z",
-      "last_attempted": "2026-12-31T14:02:06.505681Z",
+      "last_ok": "2026-12-31T16:57:07.575689Z",
+      "last_attempted": "2026-12-31T16:57:07.575689Z",
       "record_count": 24,
       "ok": true,
       "errors": []
@@ -139,8 +136,8 @@
       "url": "https://www.bls.gov/ces/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-31T14:02:06.791056Z",
-      "last_attempted": "2026-12-31T14:02:06.791056Z",
+      "last_ok": "2026-12-31T16:57:08.237947Z",
+      "last_attempted": "2026-12-31T16:57:08.237947Z",
       "record_count": 48,
       "ok": true,
       "errors": []
@@ -151,14 +148,102 @@
       "url": "https://www.bls.gov/developers/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-31T14:02:07.021847Z",
-      "last_attempted": "2026-12-31T14:02:07.021847Z",
+      "last_ok": "2026-12-31T16:57:08.421706Z",
+      "last_attempted": "2026-12-31T16:57:08.421706Z",
       "record_count": 30,
       "ok": true,
       "errors": []
     }
   ],
   "recent_signals": [
+    {
+      "id": "45167cc9b628ec95",
+      "ts": "2026-12-31T11:50:41-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/8248907?gh_jid=8248907",
+      "type": "posting",
+      "company": {
+        "name": "Cloudflare",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Cloudflare | Deal Intelligence Specialist | Hybrid",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Deal Intelligence Specialist",
+        "location": "Hybrid",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "b8dd26f1dabace8b",
+      "ts": "2026-12-31T11:01:55-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/robinhood/jobs/8447266?t=gh_src=&gh_jid=8447266",
+      "type": "posting",
+      "company": {
+        "name": "Robinhood",
+        "ticker": null,
+        "industry": null,
+        "sector": "Finance",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Robinhood | Chief Compliance Officer, RH Lithuania | Vilnius, Lithuania",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "finance",
+        "Legal / Compliance"
+      ],
+      "extras": {
+        "role": "Chief Compliance Officer, RH Lithuania",
+        "location": "Vilnius, Lithuania",
+        "function": "Legal / Compliance",
+        "soc": "23-1011",
+        "seniority": "c_level",
+        "remote": "remote"
+      }
+    },
+    {
+      "id": "52013d66c3d0d503",
+      "ts": "2026-12-31T09:56:18-05:00",
+      "source": "greenhouse",
+      "source_url": "https://boards.greenhouse.io/cloudflare/jobs/7504487?gh_jid=7504487",
+      "type": "posting",
+      "company": {
+        "name": "Cloudflare",
+        "ticker": null,
+        "industry": null,
+        "sector": "Technology",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Cloudflare | Business Development Representative - German Speaking | Hybrid",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "technology"
+      ],
+      "extras": {
+        "role": "Business Development Representative - German Speaking",
+        "location": "Hybrid",
+        "seniority": "mid"
+      }
+    },
     {
       "id": "ceb4fa4ea8df77a0",
       "ts": "2026-12-31T07:15:20-05:00",
@@ -684,98 +769,6 @@
       }
     },
     {
-      "id": "415b1c1cee58f1f4",
-      "ts": "2026-12-31T07:14:12-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8293700",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Client Partner, Mid-Market Sales (Signature Goods) | San Francisco, CA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "CA"
-      ],
-      "extras": {
-        "role": "Senior Client Partner, Mid-Market Sales (Signature Goods)",
-        "location": "San Francisco, CA",
-        "seniority": "senior",
-        "remote": "onsite"
-      }
-    },
-    {
-      "id": "a6fe4fc49c084ae8",
-      "ts": "2026-12-31T07:14:12-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8316020",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Product Manager, Ads Ranking | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Product"
-      ],
-      "extras": {
-        "role": "Senior Product Manager, Ads Ranking",
-        "location": "Remote - United States",
-        "function": "Product",
-        "soc": "11-2021",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "5de5bf01e2476b3a",
-      "ts": "2026-12-31T07:14:12-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8282748",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Staff Applied Scientist, Science Platform | Remote - United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "Data / ML"
-      ],
-      "extras": {
-        "role": "Senior Staff Applied Scientist, Science Platform",
-        "location": "Remote - United States",
-        "function": "Data / ML",
-        "soc": "15-2051",
-        "seniority": "staff"
-      }
-    },
-    {
       "id": "4377e39b796ff980",
       "ts": "2026-12-31T02:47:32Z",
       "source": "news_layoffs",
@@ -795,6 +788,29 @@
       "tags": [
         "layoff",
         "other"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "0519e564ebc3b0ef",
+      "ts": "2026-12-31T01:28:12Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMFhfNlpDanlJVVFiX2FlOWotdUFRNUdVQmk3eWlGbWRzeDNLNlBKSUdtNkphMHEtUk1nTkN2RWxRbVVtWjJaMWJfV0ZFS2dNVVRCVjlTUGkycUNvdWtTUTlYS3BqV3JtQk5DYTE2TU1sdF95WEEzd0FmUVNvT2ZDeFpfcC1Ld9IBhgFBVV95cUxNdjRJZjg0RkpZbzlGTHdPWEF6WHFVOU1pRUk4dE1rcXdIWHlGcGlacnRyWEctc2U4UTNqMUdUQ3ZIbldrYmdyeHFHQzFTMmFsWHluNUFVV1FJRUlsZTBIaU5qTDVoMUFUcEQ0TFppZE5lM25DTzMwc05YU0s0LVh6cmVLYm1GUQ?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Volkswagen",
+        "ticker": null,
+        "industry": null,
+        "sector": "Manufacturing",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 100000.0,
+      "unit": "people",
+      "raw_text": "Volkswagen to cut 100,000 jobs by end of decade",
+      "tags": [
+        "layoff",
+        "manufacturing"
       ],
       "extras": {}
     },
@@ -823,6 +839,90 @@
       "extras": {
         "adsh": "0001213900-26-134175",
         "cik": "0002076739",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2f5171d6360e1473",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172780&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "MW Acquisition Holdings, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "MW Acquisition Holdings, LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002172780-26-000001",
+        "cik": "0002172780",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "376eac86a0f995d8",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172614&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Rest & Roam RV Resort LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Hospitality",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Rest & Roam RV Resort LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "hospitality"
+      ],
+      "extras": {
+        "adsh": "0002172614-26-000001",
+        "cik": "0002172614",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2ae7ba6360ddf83d",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172608&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Claims Concierge Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Claims Concierge Inc. filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002172608-26-000001",
+        "cik": "0002172608",
         "file_date": "2026-12-31"
       }
     },
@@ -935,6 +1035,34 @@
       "extras": {
         "adsh": "0002172062-26-000001",
         "cik": "0002172062",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "c5f8f4ba8ad363b4",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172048&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "New Mountain Net Lease Partners III Corp",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "New Mountain Net Lease Partners III Corp filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002172048-26-000001",
+        "cik": "0002172048",
         "file_date": "2026-12-31"
       }
     },
@@ -1271,118 +1399,6 @@
       "extras": {
         "adsh": "0002168479-26-000001",
         "cik": "0002168479",
-        "file_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "56d84b3300a5702f",
-      "ts": "2026-12-31T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168298&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "ML Casa MUY Bonita, LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "ML Casa MUY Bonita, LLC filed a Form D securities offering with the SEC on 2026-12-31.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002168298-26-000001",
-        "cik": "0002168298",
-        "file_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "0905aea19a36d175",
-      "ts": "2026-12-31T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166531&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Gaingels Superfiber LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Gaingels Superfiber LLC filed a Form D securities offering with the SEC on 2026-12-31.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002166531-26-000001",
-        "cik": "0002166531",
-        "file_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "bb8c1b7890b9ea8c",
-      "ts": "2026-12-31T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2165189&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "TPG Liquid Credit Solutions Offshore",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "TPG Liquid Credit Solutions Offshore filed a Form D securities offering with the SEC on 2026-12-31.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002165189-26-000001",
-        "cik": "0002165189",
-        "file_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "230a36e275a3d4f2",
-      "ts": "2026-12-31T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2165188&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "TPG Liquid Credit Solutions Offshore",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "TPG Liquid Credit Solutions Offshore filed a Form D securities offering with the SEC on 2026-12-31.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002165188-26-000001",
-        "cik": "0002165188",
         "file_date": "2026-12-31"
       }
     },
@@ -1825,6 +1841,29 @@
       }
     },
     {
+      "id": "7ab594c3d9869e18",
+      "ts": "2026-12-28T09:37:49Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM2QyNEgwenpCOUVxdW5VVlFaWWhyelRYYi1zNmR2VWZKUkNSNG9XTDNoZnhfbFBNNWRpMmRhaHdsWWh1T29sRHNIZl85VVhBRDl5UFVEQUdBUHZ4elNZdXFzZ1lXakROYlhCenNKNkdzeVNlYl9BY3pROG91N2JOWElxeVl5VGdzVXUwM05CNFU1bTNsSlpHVnlNODRPRi10NnExem45VV8xeWwyOHYydjVJbXZlMzZmeDcxcmJWWQ?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "News Groups Plan To",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "News Groups Plan To Lay Off 9% Of Staff, Broader Media Layoffs Fall 12/28/2026",
+      "tags": [
+        "layoff",
+        "other"
+      ],
+      "extras": {}
+    },
+    {
       "id": "fd2ca9378f621e0f",
       "ts": "2026-12-28T00:00:00Z",
       "source": "sec_edgar",
@@ -2032,6 +2071,29 @@
         "layoff",
         "healthcare",
         "FL"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "8280388742d7d660",
+      "ts": "2026-12-22T08:00:00Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMk9FX2tscG9lQ1psVm9IcGVvWFdkNFRORjd6YVRnLVRna3JrM3lyVzB4bDJ6VzF2WkdlNmstN09FRlFiem9fVmpENjdtbkllYTM0ZzlfTmMwRnN6ZEVKSHNiWFNSYWpDMWQzQ2NLQVFGbzlaYVRfOVJiWXlXUC1OMzhEYlIxVHRnNDNwTkx5b2ZhM1J4a3BJdXBOczFlR0dNeGFSOVdfOUg?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Manufacturer",
+        "ticker": null,
+        "industry": null,
+        "sector": "Manufacturing",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Manufacturer announces 75 more layoffs at central Pa. plant",
+      "tags": [
+        "layoff",
+        "manufacturing"
       ],
       "extras": {}
     },
@@ -2282,76 +2344,6 @@
       "magnitude": null,
       "unit": null,
       "raw_text": "GameMaker announces layoffs as it says it needs 'to change our business model and restructure the company'",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "aee50b13a7fcb0dd",
-      "ts": "2026-12-16T08:00:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb3Baam9NQV9QYm1CNFAtOG53QXJxMGRmZTlfN2I3QzR5MjVDbE81TWhRV2EybEhuRkJmNzVacjQ3RmUyUXFlbEstdlVXNDE4c3NaU2ZKbXhPb3J1enBmVnAxVkVHRG1DTkNrRlJEQlZZRFIteW5jeWxKSjFKMXhKeTFZOXREaUtaTDFxeXF0NFRUWFg4Y0hj?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "These MN Companies",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": "MN",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "These MN Companies Announced The Biggest Layoffs Of 2026: List",
-      "tags": [
-        "layoff",
-        "other",
-        "MN"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "06671dde2ba78a20",
-      "ts": "2026-12-16T06:58:26Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORWVMNGJqVlFMQWtrUVphbGpqYUJsRGNPcXBJNVRjRHE3VVVUVEhVOHRleEk5VllOZWljdmp0VkdMUWJGT1dIVHR0eGNlcGdNUGVhM250bG52X2dIdGw4eWpKY21HWXNacGxsRmV1RGpONjFGU0pCTG0wNjN5TTBWbXM5czlnWHBRdEVUbGloTjRhbGxPY3dFR1YzUFVPa3ptY2JCUmpnS09QdWNSVHZuZTA2Tm1LNm9nbG1XVzhjM21CZ2VpLTNYb1B1TVlFc2RRNll0cA?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Santander",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Santander cuts proposed layoffs at technology subsidiary to fewer than 2,000, UGT says",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "39f98ec4079ec9d6",
-      "ts": "2026-12-15T08:00:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTUVrV19UYnFlSTRmSDBXQkdSVjZINVMxenhqcnVvQTdvaHl5OUI4Rlo4UEFPbUd0YTNyR1FqS0dZSmozN0ppbU1zNEdvRXdOckhZLVM3MVNSbFZ4enlaZ3A2cS1wcXA3UDYzd1NmZHlWWDlBaUVOTG9lcC1QQ2lSQVRLREY?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Santander",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Santander reduces proposed job cuts at tech unit to below 2,000, union says",
       "tags": [
         "layoff",
         "other"
@@ -2812,7 +2804,7 @@
     }
   ],
   "sector_matrix": {
-    "generated_at": "2026-12-31T14:00:53.167926Z",
+    "generated_at": "2026-12-31T16:56:14.886776Z",
     "cells": [
       {
         "sector": "Technology",
@@ -2826,11 +2818,11 @@
       {
         "sector": "Technology",
         "signal_type": "posting",
-        "count_7d": 131,
-        "count_30d": 2724,
+        "count_7d": 130,
+        "count_30d": 2723,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": -20.01
+        "z_score": -20.05
       },
       {
         "sector": "Technology",
@@ -2844,11 +2836,11 @@
       {
         "sector": "Technology",
         "signal_type": "funding",
-        "count_7d": 0,
-        "count_30d": 0,
+        "count_7d": 2,
+        "count_30d": 2,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": null
+        "z_score": 1.53
       },
       {
         "sector": "Technology",
@@ -2871,11 +2863,11 @@
       {
         "sector": "Finance",
         "signal_type": "posting",
-        "count_7d": 20,
-        "count_30d": 317,
+        "count_7d": 21,
+        "count_30d": 316,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": -6.27
+        "z_score": -6.14
       },
       {
         "sector": "Finance",
@@ -2889,11 +2881,11 @@
       {
         "sector": "Finance",
         "signal_type": "funding",
-        "count_7d": 1,
-        "count_30d": 3,
+        "count_7d": 0,
+        "count_30d": 2,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 0.3
+        "z_score": -0.47
       },
       {
         "sector": "Finance",
@@ -2916,11 +2908,11 @@
       {
         "sector": "Healthcare",
         "signal_type": "posting",
-        "count_7d": 54,
+        "count_7d": 52,
         "count_30d": 167,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 2.41
+        "z_score": 2.09
       },
       {
         "sector": "Healthcare",
@@ -2997,11 +2989,11 @@
       {
         "sector": "Manufacturing",
         "signal_type": "layoff",
-        "count_7d": 0,
-        "count_30d": 2,
-        "magnitude_7d": null,
+        "count_7d": 1,
+        "count_30d": 5,
+        "magnitude_7d": 100000.0,
         "magnitude_30d": null,
-        "z_score": -0.47
+        "z_score": -0.15
       },
       {
         "sector": "Manufacturing",
@@ -3096,11 +3088,11 @@
       {
         "sector": "Media",
         "signal_type": "posting",
-        "count_7d": 77,
+        "count_7d": 75,
         "count_30d": 167,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 6.09
+        "z_score": 5.77
       },
       {
         "sector": "Media",
@@ -3204,11 +3196,11 @@
       {
         "sector": "Hospitality",
         "signal_type": "funding",
-        "count_7d": 0,
-        "count_30d": 0,
+        "count_7d": 1,
+        "count_30d": 1,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": null
+        "z_score": 0.77
       },
       {
         "sector": "Hospitality",
@@ -3249,11 +3241,11 @@
       {
         "sector": "Logistics",
         "signal_type": "funding",
-        "count_7d": 1,
-        "count_30d": 1,
+        "count_7d": 0,
+        "count_30d": 0,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 0.77
+        "z_score": null
       },
       {
         "sector": "Logistics",
@@ -3357,15 +3349,38 @@
     ]
   },
   "layoff_pulse": {
-    "events_7d": 3,
-    "events_30d": 25,
+    "events_7d": 5,
+    "events_30d": 29,
     "events_prev_30d": 11,
-    "companies_30d": 22,
-    "disclosed_jobs_30d": 14565,
-    "disclosed_events_30d": 7,
+    "companies_30d": 25,
+    "disclosed_jobs_30d": 117065,
+    "disclosed_events_30d": 9,
     "warn_events_30d": 2,
     "warn_events_total": 66,
     "top_events": [
+      {
+        "id": "0519e564ebc3b0ef",
+        "ts": "2026-12-31T01:28:12Z",
+        "source": "news_layoffs",
+        "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMFhfNlpDanlJVVFiX2FlOWotdUFRNUdVQmk3eWlGbWRzeDNLNlBKSUdtNkphMHEtUk1nTkN2RWxRbVVtWjJaMWJfV0ZFS2dNVVRCVjlTUGkycUNvdWtTUTlYS3BqV3JtQk5DYTE2TU1sdF95WEEzd0FmUVNvT2ZDeFpfcC1Ld9IBhgFBVV95cUxNdjRJZjg0RkpZbzlGTHdPWEF6WHFVOU1pRUk4dE1rcXdIWHlGcGlacnRyWEctc2U4UTNqMUdUQ3ZIbldrYmdyeHFHQzFTMmFsWHluNUFVV1FJRUlsZTBIaU5qTDVoMUFUcEQ0TFppZE5lM25DTzMwc05YU0s0LVh6cmVLYm1GUQ?oc=5",
+        "type": "layoff",
+        "company": {
+          "name": "Volkswagen",
+          "ticker": null,
+          "industry": null,
+          "sector": "Manufacturing",
+          "hq_region": null,
+          "size_band": "unknown"
+        },
+        "magnitude": 100000.0,
+        "unit": "people",
+        "raw_text": "Volkswagen to cut 100,000 jobs by end of decade",
+        "tags": [
+          "layoff",
+          "manufacturing"
+        ],
+        "extras": {}
+      },
       {
         "id": "98460080c3d4327c",
         "ts": "2026-12-20T08:00:00Z",
@@ -3386,6 +3401,29 @@
         "tags": [
           "layoff",
           "healthcare"
+        ],
+        "extras": {}
+      },
+      {
+        "id": "411da5af13ce6c65",
+        "ts": "2026-12-11T08:00:00Z",
+        "source": "news_layoffs",
+        "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmhlSGFXeTZ5cG56X0U3UHE2cmxjdGZ0WlRVUWs2OHItQ2RscWhWNWRHaFZjYTdKQzFfanByNWFDOG9DRzVLUVlVWHN5dm9RaE40NzRMSE82S1NFTF9aTWtObmV5X2pjRk9HVmtfX0xnalUxQ1Rud09SS0o5X3ZGZ25sWGVybHlVeWFhM3hROTNPOGdCTTByM0ZoSVNVYjkyVlM1Z2ZOUWVUM2FxNXFuRXFjTlFPbnA1M24zUlBB0gHDAUFVX3lxTE56MGNacGRCdVdGM0VSc3dVYktDUHV2VVJXeFE3NTJHRjlkS0lid3J1QzB1bVBFSFlRMFJFZkEtU09pNUVxUWJ1OWt2ODZVNUpvZXlVNnpFa25vdWxNMFk3UURyeDRRaXJTN1JoTnpUT2dyWkdySjhJOTJLQzRCemQ4a3FCZVdvUW1tSFJoWUdoRWlsajNaRWY5cGlsYW9ZWE9pczN5QWdpRnlKUHdpY28yNHNmMlV1NU10V3dfOHVSb1Uxcw?oc=5",
+        "type": "layoff",
+        "company": {
+          "name": "Boeing",
+          "ticker": null,
+          "industry": null,
+          "sector": "Manufacturing",
+          "hq_region": null,
+          "size_band": "unknown"
+        },
+        "magnitude": 2500.0,
+        "unit": "people",
+        "raw_text": "Boeing to cut 2,500 jobs, nearly 500 employees receive layoff notices",
+        "tags": [
+          "layoff",
+          "manufacturing"
         ],
         "extras": {}
       },
@@ -3509,64 +3547,12 @@
           "city": "Egypt",
           "warn": true
         }
-      },
-      {
-        "id": "50be2d9d6a331a40",
-        "ts": "2026-12-04T00:00:00Z",
-        "source": "state_warn",
-        "source_url": "https://data.texas.gov/d/8w53-c4f6",
-        "type": "layoff",
-        "company": {
-          "name": "ExpressPoint Technology Services, Inc.",
-          "ticker": null,
-          "industry": null,
-          "sector": "Technology",
-          "hq_region": "TX",
-          "size_band": "unknown"
-        },
-        "magnitude": 27.0,
-        "unit": "people",
-        "raw_text": "ExpressPoint Technology Services, Inc. filed a WARN notice for 27 jobs in El Paso, TX.",
-        "tags": [
-          "layoff",
-          "warn",
-          "tx",
-          "technology"
-        ],
-        "extras": {
-          "state": "TX",
-          "city": "El Paso",
-          "warn": true
-        }
-      },
-      {
-        "id": "4377e39b796ff980",
-        "ts": "2026-12-31T02:47:32Z",
-        "source": "news_layoffs",
-        "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxajR6YnlNMmp3bzc3YnhvZGZsUEFGellSWFJWZThicXpmSUdvS2dTZlBUZldaWlRJT290Zk1MZ2JVQ3AxbEw2WXhRS2hrbkN3TkFDZkRGVmkzWmhUMTEydnAtNlE?oc=5",
-        "type": "layoff",
-        "company": {
-          "name": "Did AI Pick Who Was",
-          "ticker": null,
-          "industry": null,
-          "sector": "Other",
-          "hq_region": null,
-          "size_band": "unknown"
-        },
-        "magnitude": null,
-        "unit": null,
-        "raw_text": "Did AI Pick Who Was Laid Off at Meta? What a Judge Says",
-        "tags": [
-          "layoff",
-          "other"
-        ],
-        "extras": {}
       }
     ],
     "by_sector_30d": {
-      "Other": 15,
+      "Other": 16,
+      "Manufacturing": 5,
       "Healthcare": 3,
-      "Manufacturing": 2,
       "Technology": 2,
       "Media": 1,
       "Finance": 1,
