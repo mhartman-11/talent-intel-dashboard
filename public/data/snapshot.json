@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T05:29:24.415252Z",
+  "generated_at": "2026-12-31T14:00:53.167926Z",
   "next_ingest_at": null,
-  "total_events": 4147,
-  "events_7d": 354,
+  "total_events": 4141,
+  "events_7d": 355,
   "sources": [
     {
       "source": "greenhouse",
@@ -10,9 +10,9 @@
       "url": "https://boards-api.greenhouse.io",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-31T05:29:24.518450Z",
-      "last_attempted": "2026-12-31T05:29:24.518450Z",
-      "record_count": 3634,
+      "last_ok": "2026-12-31T14:00:53.319688Z",
+      "last_attempted": "2026-12-31T14:00:53.319688Z",
+      "record_count": 3632,
       "ok": true,
       "errors": [
         "DoorDash (doordash): GET https://boards-api.greenhouse.io/v1/boards/doordash/jobs failed: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/doordash/jobs?content=true'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
@@ -32,8 +32,8 @@
       "url": "https://api.lever.co/v0/postings",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-31T05:29:50.712115Z",
-      "last_attempted": "2026-12-31T05:29:50.712115Z",
+      "last_ok": "2026-12-31T14:01:20.806314Z",
+      "last_attempted": "2026-12-31T14:01:20.806314Z",
       "record_count": 0,
       "ok": true,
       "errors": [
@@ -49,8 +49,8 @@
       "url": "https://api.ashbyhq.com/posting-api",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-31T05:30:00.059111Z",
-      "last_attempted": "2026-12-31T05:30:00.059111Z",
+      "last_ok": "2026-12-31T14:01:54.745983Z",
+      "last_attempted": "2026-12-31T14:01:54.745983Z",
       "record_count": 183,
       "ok": true,
       "errors": [
@@ -64,8 +64,8 @@
       "url": "https://techcrunch.com/tag/layoffs/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-31T05:30:04.025290Z",
-      "last_attempted": "2026-12-31T05:30:04.025290Z",
+      "last_ok": "2026-12-31T14:01:58.600053Z",
+      "last_attempted": "2026-12-31T14:01:58.600053Z",
       "record_count": 1,
       "ok": true,
       "errors": []
@@ -76,11 +76,14 @@
       "url": "https://news.google.com/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-31T05:30:04.424909Z",
-      "last_attempted": "2026-12-31T05:30:04.424909Z",
-      "record_count": 32,
+      "last_ok": "2026-12-31T14:01:58.918758Z",
+      "last_attempted": "2026-12-31T14:01:58.918758Z",
+      "record_count": 24,
       "ok": true,
-      "errors": []
+      "errors": [
+        "'manufacturing layoffs': Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=manufacturing+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+        "'media layoffs': Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=media+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+      ]
     },
     {
       "source": "state_warn",
@@ -88,8 +91,8 @@
       "url": "https://data.texas.gov/d/8w53-c4f6",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-31T05:30:07.614699Z",
-      "last_attempted": "2026-12-31T05:30:07.614699Z",
+      "last_ok": "2026-12-31T14:02:02.090850Z",
+      "last_attempted": "2026-12-31T14:02:02.090850Z",
       "record_count": 66,
       "ok": true,
       "errors": []
@@ -100,8 +103,8 @@
       "url": "https://techcrunch.com/category/venture/feed/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-31T05:30:09.838190Z",
-      "last_attempted": "2026-12-31T05:30:09.838190Z",
+      "last_ok": "2026-12-31T14:02:03.238852Z",
+      "last_attempted": "2026-12-31T14:02:03.238852Z",
       "record_count": 12,
       "ok": true,
       "errors": []
@@ -112,9 +115,9 @@
       "url": "https://efts.sec.gov/LATEST/search-index",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-31T05:30:10.370985Z",
-      "last_attempted": "2026-12-31T05:30:10.370985Z",
-      "record_count": 120,
+      "last_ok": "2026-12-31T14:02:03.714712Z",
+      "last_attempted": "2026-12-31T14:02:03.714712Z",
+      "record_count": 123,
       "ok": true,
       "errors": []
     },
@@ -124,8 +127,8 @@
       "url": "https://www.bls.gov/oes/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-31T05:30:12.052810Z",
-      "last_attempted": "2026-12-31T05:30:12.052810Z",
+      "last_ok": "2026-12-31T14:02:06.505681Z",
+      "last_attempted": "2026-12-31T14:02:06.505681Z",
       "record_count": 24,
       "ok": true,
       "errors": []
@@ -136,8 +139,8 @@
       "url": "https://www.bls.gov/ces/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-31T05:30:12.545477Z",
-      "last_attempted": "2026-12-31T05:30:12.545477Z",
+      "last_ok": "2026-12-31T14:02:06.791056Z",
+      "last_attempted": "2026-12-31T14:02:06.791056Z",
       "record_count": 48,
       "ok": true,
       "errors": []
@@ -148,8 +151,8 @@
       "url": "https://www.bls.gov/developers/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-31T05:30:12.722904Z",
-      "last_attempted": "2026-12-31T05:30:12.722904Z",
+      "last_ok": "2026-12-31T14:02:07.021847Z",
+      "last_attempted": "2026-12-31T14:02:07.021847Z",
       "record_count": 30,
       "ok": true,
       "errors": []
@@ -157,434 +160,8 @@
   ],
   "recent_signals": [
     {
-      "id": "8ca839b3898a3762",
-      "ts": "2026-12-31T00:29:15-05:00",
-      "source": "greenhouse",
-      "source_url": "https://oscarhealth.com/careers/jobs?gh_jid=8522851",
-      "type": "posting",
-      "company": {
-        "name": "Oscar Health",
-        "ticker": null,
-        "industry": null,
-        "sector": "Healthcare",
-        "hq_region": "AZ",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Oscar Health | Call Center Support Representative | Tempe, Arizona, United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "healthcare",
-        "AZ"
-      ],
-      "extras": {
-        "role": "Call Center Support Representative",
-        "location": "Tempe, Arizona, United States",
-        "seniority": "mid",
-        "remote": "hybrid"
-      }
-    },
-    {
-      "id": "6ae8a2d74433c073",
-      "ts": "2026-12-31T00:02:33-05:00",
-      "source": "greenhouse",
-      "source_url": "https://oscarhealth.com/careers/jobs?gh_jid=8522850",
-      "type": "posting",
-      "company": {
-        "name": "Oscar Health",
-        "ticker": null,
-        "industry": null,
-        "sector": "Healthcare",
-        "hq_region": "AZ",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Oscar Health | Workplace Platform Builder | Tempe, Arizona, United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "healthcare",
-        "AZ"
-      ],
-      "extras": {
-        "role": "Workplace Platform Builder",
-        "location": "Tempe, Arizona, United States",
-        "seniority": "mid",
-        "salary_min": 99000.0,
-        "salary_max": 129900.0,
-        "remote": "hybrid"
-      }
-    },
-    {
-      "id": "956e7c1802e8550d",
-      "ts": "2026-12-30T23:59:59-05:00",
-      "source": "greenhouse",
-      "source_url": "https://oscarhealth.com/careers/jobs?gh_jid=8522797",
-      "type": "posting",
-      "company": {
-        "name": "Oscar Health",
-        "ticker": null,
-        "industry": null,
-        "sector": "Healthcare",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Oscar Health | Workplace Platform Builder | Minnesota, United States",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "healthcare"
-      ],
-      "extras": {
-        "role": "Workplace Platform Builder",
-        "location": "Minnesota, United States",
-        "seniority": "mid",
-        "salary_min": 99000.0,
-        "salary_max": 129900.0,
-        "remote": "hybrid"
-      }
-    },
-    {
-      "id": "4377e39b796ff980",
-      "ts": "2026-12-31T02:47:32Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxajR6YnlNMmp3bzc3YnhvZGZsUEFGellSWFJWZThicXpmSUdvS2dTZlBUZldaWlRJT290Zk1MZ2JVQ3AxbEw2WXhRS2hrbkN3TkFDZkRGVmkzWmhUMTEydnAtNlE?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Did AI Pick Who Was",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Did AI Pick Who Was Laid Off at Meta? What a Judge Says",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "c0191314292c44bc",
-      "ts": "2026-12-30T19:21:02-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8443418",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "NY",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Client Account Manager, Large Customer Sales (Media & Entertainment) | New York City, NY",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "NY",
-        "Customer Success"
-      ],
-      "extras": {
-        "role": "Client Account Manager, Large Customer Sales (Media & Entertainment)",
-        "location": "New York City, NY",
-        "function": "Customer Success",
-        "soc": "13-1161",
-        "seniority": "manager"
-      }
-    },
-    {
-      "id": "79b162bdd9749b7c",
-      "ts": "2026-12-30T19:21:02-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8465230",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Client Account Manager, Large Customer Sales (Pharma) | Chicago, IL; New York City, NY; San Francisco, CA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "CA",
-        "Customer Success"
-      ],
-      "extras": {
-        "role": "Client Account Manager, Large Customer Sales (Pharma)",
-        "location": "Chicago, IL; New York City, NY; San Francisco, CA",
-        "function": "Customer Success",
-        "soc": "13-1161",
-        "seniority": "manager"
-      }
-    },
-    {
-      "id": "516a9b392618d3c8",
-      "ts": "2026-12-30T19:21:02-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8465203",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Client Partner, Large Customer Sales (Pharma) | Chicago, IL; New York City, NY; San Francisco, CA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "CA"
-      ],
-      "extras": {
-        "role": "Senior Client Partner, Large Customer Sales (Pharma)",
-        "location": "Chicago, IL; New York City, NY; San Francisco, CA",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "d61601e44c204372",
-      "ts": "2026-12-30T19:21:01-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8337440",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "IL",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Client Account Manager, Large Customer Sales (Big Box Retail) | Chicago, IL",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "IL",
-        "Customer Success"
-      ],
-      "extras": {
-        "role": "Client Account Manager, Large Customer Sales (Big Box Retail)",
-        "location": "Chicago, IL",
-        "function": "Customer Success",
-        "soc": "13-1161",
-        "seniority": "manager",
-        "remote": "onsite"
-      }
-    },
-    {
-      "id": "32fa16ab88732840",
-      "ts": "2026-12-30T19:21:01-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8049518",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Client Account Manager, Large Customer Sales (Tech) | Los Angeles, CA; San Francisco, CA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "CA",
-        "Customer Success"
-      ],
-      "extras": {
-        "role": "Client Account Manager, Large Customer Sales (Tech)",
-        "location": "Los Angeles, CA; San Francisco, CA",
-        "function": "Customer Success",
-        "soc": "13-1161",
-        "seniority": "manager"
-      }
-    },
-    {
-      "id": "7fc9b14584d6a84a",
-      "ts": "2026-12-30T19:21:01-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8411910",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "NY",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Client Account Manager, Large Customer Sales (Financial Services) | New York City, NY",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "NY",
-        "Customer Success"
-      ],
-      "extras": {
-        "role": "Senior Client Account Manager, Large Customer Sales (Financial Services)",
-        "location": "New York City, NY",
-        "function": "Customer Success",
-        "soc": "13-1161",
-        "seniority": "senior"
-      }
-    },
-    {
-      "id": "1b93d3b73333b1f1",
-      "ts": "2026-12-30T19:21:01-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8407605",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "IL",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Client Partner, Large Customer Sales (Retail) | Chicago, IL",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "IL"
-      ],
-      "extras": {
-        "role": "Senior Client Partner, Large Customer Sales (Retail)",
-        "location": "Chicago, IL",
-        "seniority": "senior",
-        "remote": "onsite"
-      }
-    },
-    {
-      "id": "0556b04b0973b359",
-      "ts": "2026-12-30T19:21:01-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8414418",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Manager, Large Customer Sales (Pharma) | San Francisco, CA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "CA"
-      ],
-      "extras": {
-        "role": "Senior Manager, Large Customer Sales (Pharma)",
-        "location": "San Francisco, CA",
-        "seniority": "senior",
-        "remote": "onsite"
-      }
-    },
-    {
-      "id": "7d16a4479b51c8e2",
-      "ts": "2026-12-30T19:21:00-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8140121",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "NY",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Client Partner, Large Customer Sales (Big Box Retail) | New York City, NY",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "NY"
-      ],
-      "extras": {
-        "role": "Senior Client Partner, Large Customer Sales (Big Box Retail)",
-        "location": "New York City, NY",
-        "seniority": "senior",
-        "remote": "onsite"
-      }
-    },
-    {
-      "id": "c38803b664c1c7b0",
-      "ts": "2026-12-30T19:21:00-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8244090",
-      "type": "posting",
-      "company": {
-        "name": "Reddit",
-        "ticker": null,
-        "industry": null,
-        "sector": "Media",
-        "hq_region": "CA",
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Senior Client Partner, Large Customer Sales (Tech) | Los Angeles, CA; San Francisco, CA",
-      "tags": [
-        "hiring",
-        "greenhouse",
-        "media",
-        "CA"
-      ],
-      "extras": {
-        "role": "Senior Client Partner, Large Customer Sales (Tech)",
-        "location": "Los Angeles, CA; San Francisco, CA",
-        "seniority": "senior",
-        "remote": "onsite"
-      }
-    },
-    {
       "id": "ceb4fa4ea8df77a0",
-      "ts": "2026-12-30T19:20:58-05:00",
+      "ts": "2026-12-31T07:15:20-05:00",
       "source": "greenhouse",
       "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8444258",
       "type": "posting",
@@ -617,7 +194,7 @@
     },
     {
       "id": "a4cfd07cafc1179c",
-      "ts": "2026-12-30T19:20:58-05:00",
+      "ts": "2026-12-31T07:15:19-05:00",
       "source": "greenhouse",
       "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8396679",
       "type": "posting",
@@ -646,8 +223,318 @@
       }
     },
     {
+      "id": "d61601e44c204372",
+      "ts": "2026-12-31T07:14:37-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8337440",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": "IL",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Client Account Manager, Large Customer Sales (Big Box Retail) | Chicago, IL",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "IL",
+        "Customer Success"
+      ],
+      "extras": {
+        "role": "Client Account Manager, Large Customer Sales (Big Box Retail)",
+        "location": "Chicago, IL",
+        "function": "Customer Success",
+        "soc": "13-1161",
+        "seniority": "manager",
+        "remote": "onsite"
+      }
+    },
+    {
+      "id": "c0191314292c44bc",
+      "ts": "2026-12-31T07:14:37-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8443418",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": "NY",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Client Account Manager, Large Customer Sales (Media & Entertainment) | New York City, NY",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "NY",
+        "Customer Success"
+      ],
+      "extras": {
+        "role": "Client Account Manager, Large Customer Sales (Media & Entertainment)",
+        "location": "New York City, NY",
+        "function": "Customer Success",
+        "soc": "13-1161",
+        "seniority": "manager"
+      }
+    },
+    {
+      "id": "79b162bdd9749b7c",
+      "ts": "2026-12-31T07:14:37-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8465230",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Client Account Manager, Large Customer Sales (Pharma) | Chicago, IL; New York City, NY; San Francisco, CA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "CA",
+        "Customer Success"
+      ],
+      "extras": {
+        "role": "Client Account Manager, Large Customer Sales (Pharma)",
+        "location": "Chicago, IL; New York City, NY; San Francisco, CA",
+        "function": "Customer Success",
+        "soc": "13-1161",
+        "seniority": "manager"
+      }
+    },
+    {
+      "id": "32fa16ab88732840",
+      "ts": "2026-12-31T07:14:37-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8049518",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Client Account Manager, Large Customer Sales (Tech) | Los Angeles, CA; San Francisco, CA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "CA",
+        "Customer Success"
+      ],
+      "extras": {
+        "role": "Client Account Manager, Large Customer Sales (Tech)",
+        "location": "Los Angeles, CA; San Francisco, CA",
+        "function": "Customer Success",
+        "soc": "13-1161",
+        "seniority": "manager"
+      }
+    },
+    {
+      "id": "7fc9b14584d6a84a",
+      "ts": "2026-12-31T07:14:37-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8411910",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": "NY",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Senior Client Account Manager, Large Customer Sales (Financial Services) | New York City, NY",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "NY",
+        "Customer Success"
+      ],
+      "extras": {
+        "role": "Senior Client Account Manager, Large Customer Sales (Financial Services)",
+        "location": "New York City, NY",
+        "function": "Customer Success",
+        "soc": "13-1161",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "516a9b392618d3c8",
+      "ts": "2026-12-31T07:14:37-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8465203",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Senior Client Partner, Large Customer Sales (Pharma) | Chicago, IL; New York City, NY; San Francisco, CA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "CA"
+      ],
+      "extras": {
+        "role": "Senior Client Partner, Large Customer Sales (Pharma)",
+        "location": "Chicago, IL; New York City, NY; San Francisco, CA",
+        "seniority": "senior"
+      }
+    },
+    {
+      "id": "1b93d3b73333b1f1",
+      "ts": "2026-12-31T07:14:37-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8407605",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": "IL",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Senior Client Partner, Large Customer Sales (Retail) | Chicago, IL",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "IL"
+      ],
+      "extras": {
+        "role": "Senior Client Partner, Large Customer Sales (Retail)",
+        "location": "Chicago, IL",
+        "seniority": "senior",
+        "remote": "onsite"
+      }
+    },
+    {
+      "id": "c38803b664c1c7b0",
+      "ts": "2026-12-31T07:14:37-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8244090",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Senior Client Partner, Large Customer Sales (Tech) | Los Angeles, CA; San Francisco, CA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "CA"
+      ],
+      "extras": {
+        "role": "Senior Client Partner, Large Customer Sales (Tech)",
+        "location": "Los Angeles, CA; San Francisco, CA",
+        "seniority": "senior",
+        "remote": "onsite"
+      }
+    },
+    {
+      "id": "0556b04b0973b359",
+      "ts": "2026-12-31T07:14:37-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8414418",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": "CA",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Senior Manager, Large Customer Sales (Pharma) | San Francisco, CA",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "CA"
+      ],
+      "extras": {
+        "role": "Senior Manager, Large Customer Sales (Pharma)",
+        "location": "San Francisco, CA",
+        "seniority": "senior",
+        "remote": "onsite"
+      }
+    },
+    {
+      "id": "7d16a4479b51c8e2",
+      "ts": "2026-12-31T07:14:36-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8140121",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": "NY",
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Senior Client Partner, Large Customer Sales (Big Box Retail) | New York City, NY",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "NY"
+      ],
+      "extras": {
+        "role": "Senior Client Partner, Large Customer Sales (Big Box Retail)",
+        "location": "New York City, NY",
+        "seniority": "senior",
+        "remote": "onsite"
+      }
+    },
+    {
       "id": "7d2f34df8954a6cb",
-      "ts": "2026-12-30T19:20:13-05:00",
+      "ts": "2026-12-31T07:14:12-05:00",
       "source": "greenhouse",
       "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8444076",
       "type": "posting",
@@ -677,8 +564,39 @@
       }
     },
     {
+      "id": "85dd06a6c1aa42c8",
+      "ts": "2026-12-31T07:14:12-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8329520",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Engineering Manager, Brand Safety & Verification | Remote - United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "Engineering Management"
+      ],
+      "extras": {
+        "role": "Engineering Manager, Brand Safety & Verification",
+        "location": "Remote - United States",
+        "function": "Engineering Management",
+        "soc": "11-9041",
+        "seniority": "manager"
+      }
+    },
+    {
       "id": "e57508e88e0e474d",
-      "ts": "2026-12-30T19:20:13-05:00",
+      "ts": "2026-12-31T07:14:12-05:00",
       "source": "greenhouse",
       "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8477770",
       "type": "posting",
@@ -707,8 +625,67 @@
       }
     },
     {
+      "id": "6be0047c14a301e2",
+      "ts": "2026-12-31T07:14:12-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8415139",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Full-Stack Software Engineer, Signals | Remote - United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "Software Engineering"
+      ],
+      "extras": {
+        "role": "Full-Stack Software Engineer, Signals",
+        "location": "Remote - United States",
+        "function": "Software Engineering",
+        "soc": "15-1252",
+        "seniority": "mid"
+      }
+    },
+    {
+      "id": "55b707c567a0429e",
+      "ts": "2026-12-31T07:14:12-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8501777",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Senior Business Engineer - Ads | Remote - United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media"
+      ],
+      "extras": {
+        "role": "Senior Business Engineer - Ads",
+        "location": "Remote - United States",
+        "seniority": "senior"
+      }
+    },
+    {
       "id": "415b1c1cee58f1f4",
-      "ts": "2026-12-30T19:20:13-05:00",
+      "ts": "2026-12-31T07:14:12-05:00",
       "source": "greenhouse",
       "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8293700",
       "type": "posting",
@@ -737,8 +714,39 @@
       }
     },
     {
+      "id": "a6fe4fc49c084ae8",
+      "ts": "2026-12-31T07:14:12-05:00",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8316020",
+      "type": "posting",
+      "company": {
+        "name": "Reddit",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": "jobs",
+      "raw_text": "Reddit | Senior Product Manager, Ads Ranking | Remote - United States",
+      "tags": [
+        "hiring",
+        "greenhouse",
+        "media",
+        "Product"
+      ],
+      "extras": {
+        "role": "Senior Product Manager, Ads Ranking",
+        "location": "Remote - United States",
+        "function": "Product",
+        "soc": "11-2021",
+        "seniority": "senior"
+      }
+    },
+    {
       "id": "5de5bf01e2476b3a",
-      "ts": "2026-12-30T19:20:13-05:00",
+      "ts": "2026-12-31T07:14:12-05:00",
       "source": "greenhouse",
       "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8282748",
       "type": "posting",
@@ -768,31 +776,614 @@
       }
     },
     {
-      "id": "f985b1113e072735",
-      "ts": "2026-12-30T19:20:13-05:00",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/reddit/jobs/8486463",
-      "type": "posting",
+      "id": "4377e39b796ff980",
+      "ts": "2026-12-31T02:47:32Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxajR6YnlNMmp3bzc3YnhvZGZsUEFGellSWFJWZThicXpmSUdvS2dTZlBUZldaWlRJT290Zk1MZ2JVQ3AxbEw2WXhRS2hrbkN3TkFDZkRGVmkzWmhUMTEydnAtNlE?oc=5",
+      "type": "layoff",
       "company": {
-        "name": "Reddit",
+        "name": "Did AI Pick Who Was",
         "ticker": null,
         "industry": null,
-        "sector": "Media",
+        "sector": "Other",
         "hq_region": null,
         "size_band": "unknown"
       },
       "magnitude": null,
-      "unit": "jobs",
-      "raw_text": "Reddit | Staff Engineer, Ads Recommendations and Forecasting | Remote - United States",
+      "unit": null,
+      "raw_text": "Did AI Pick Who Was Laid Off at Meta? What a Judge Says",
       "tags": [
-        "hiring",
-        "greenhouse",
-        "media"
+        "layoff",
+        "other"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "2c5ca26cab66f146",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2076739&type=&dateb=&owner=include&count=40",
+      "type": "exec_move",
+      "company": {
+        "name": "SC II Acquisition Corp.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "SC II Acquisition Corp. reported an executive or board change in an 8-K filing on 2026-12-31.",
+      "tags": [
+        "exec_move",
+        "sec_8k",
+        "other"
       ],
       "extras": {
-        "role": "Staff Engineer, Ads Recommendations and Forecasting",
-        "location": "Remote - United States",
-        "seniority": "staff"
+        "adsh": "0001213900-26-134175",
+        "cik": "0002076739",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "9fcbef2a4e88dc1d",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172466&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Post Sabal Evergreen Heights Ci, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Post Sabal Evergreen Heights Ci, LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002172466-26-000001",
+        "cik": "0002172466",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "c23bc773a1f5e2f1",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172464&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "All Purpose AI Holdings, PBC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "All Purpose AI Holdings, PBC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002172464-26-000001",
+        "cik": "0002172464",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "07720bb2569ea57c",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172062&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "SDAG Partners, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "SDAG Partners, LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002172062-26-000002",
+        "cik": "0002172062",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2f907707eba90d7e",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172062&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "SDAG Partners, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "SDAG Partners, LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002172062-26-000001",
+        "cik": "0002172062",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "771385797007fdab",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171952&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "CC-Airport Gardens, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "CC-Airport Gardens, LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171952-26-000001",
+        "cik": "0002171952",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4bfa4147bf16ce42",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171690&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "FA 7480 Delaware LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "FA 7480 Delaware LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171690-26-000001",
+        "cik": "0002171690",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "e83437ece673dd35",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171443&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "MC Iowa 200 Investors LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "MC Iowa 200 Investors LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171443-26-000001",
+        "cik": "0002171443",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8246aa74a7c38c05",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171442&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "MC Industrial Park Investors LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "MC Industrial Park Investors LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171442-26-000001",
+        "cik": "0002171442",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6c019c7e178d2580",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171440&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "MC Oakcrest 2 Investors LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "MC Oakcrest 2 Investors LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171440-26-000001",
+        "cik": "0002171440",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "64ed8603b0e9cd3e",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171437&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "MC HG 99 Investors LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "MC HG 99 Investors LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171437-26-000001",
+        "cik": "0002171437",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3339aff50358d66f",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171436&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "MC Iowa 319 Investors LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "MC Iowa 319 Investors LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002171436-26-000001",
+        "cik": "0002171436",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "26481d9e816ffe30",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170790&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Explorer Dolly Musical LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Explorer Dolly Musical LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002170790-26-000001",
+        "cik": "0002170790",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4ed6286ff5a7b93b",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169445&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Gaingels Arbor Energy LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Energy",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Gaingels Arbor Energy LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "energy"
+      ],
+      "extras": {
+        "adsh": "0002169445-26-000001",
+        "cik": "0002169445",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "c42306ab9e2fb8a9",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168992&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Catalina Wine Mixer SD 2024 LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Catalina Wine Mixer SD 2024 LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002168992-26-000001",
+        "cik": "0002168992",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "0e1b735b71444fdd",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168908&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "KnowData AI, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "KnowData AI, Inc. filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002168908-26-000001",
+        "cik": "0002168908",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "1abe0c83d2a72f73",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168479&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Gaingels Trossen LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Gaingels Trossen LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002168479-26-000001",
+        "cik": "0002168479",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "56d84b3300a5702f",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168298&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "ML Casa MUY Bonita, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "ML Casa MUY Bonita, LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002168298-26-000001",
+        "cik": "0002168298",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "0905aea19a36d175",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2166531&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Gaingels Superfiber LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Gaingels Superfiber LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002166531-26-000001",
+        "cik": "0002166531",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "bb8c1b7890b9ea8c",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2165189&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "TPG Liquid Credit Solutions Offshore",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "TPG Liquid Credit Solutions Offshore filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002165189-26-000001",
+        "cik": "0002165189",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "230a36e275a3d4f2",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2165188&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "TPG Liquid Credit Solutions Offshore",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "TPG Liquid Credit Solutions Offshore filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002165188-26-000001",
+        "cik": "0002165188",
+        "file_date": "2026-12-31"
       }
     },
     {
@@ -1043,566 +1634,6 @@
       }
     },
     {
-      "id": "2f86aed4e5443585",
-      "ts": "2026-12-30T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172722&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "WWP Member LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "WWP Member LLC filed a Form D securities offering with the SEC on 2026-12-30.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002172722-26-000001",
-        "cik": "0002172722",
-        "file_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "458902e3215141c8",
-      "ts": "2026-12-30T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172716&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Ethos Medical, Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Healthcare",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Ethos Medical, Inc. filed a Form D securities offering with the SEC on 2026-12-30.",
-      "tags": [
-        "funding",
-        "form_d",
-        "healthcare"
-      ],
-      "extras": {
-        "adsh": "0002172716-26-000001",
-        "cik": "0002172716",
-        "file_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "393393b7b6e23a3b",
-      "ts": "2026-12-30T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172687&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "MP-Pixel Co-Invest LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "MP-Pixel Co-Invest LLC filed a Form D securities offering with the SEC on 2026-12-30.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002172687-26-000001",
-        "cik": "0002172687",
-        "file_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "0a3cf4a6df401e5e",
-      "ts": "2026-12-30T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172653&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "TPH Advisory Partners LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "TPH Advisory Partners LLC filed a Form D securities offering with the SEC on 2026-12-30.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002172653-26-000001",
-        "cik": "0002172653",
-        "file_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "098f1c007c9e6dea",
-      "ts": "2026-12-30T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172642&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "MW Associates I, LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "MW Associates I, LLC filed a Form D securities offering with the SEC on 2026-12-30.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002172642-26-000001",
-        "cik": "0002172642",
-        "file_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "2a8a4387bb8d5c6e",
-      "ts": "2026-12-30T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172632&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "OurCrowd",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "OurCrowd filed a Form D securities offering with the SEC on 2026-12-30.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002172632-26-000001",
-        "cik": "0002172632",
-        "file_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "f92081cde384def6",
-      "ts": "2026-12-30T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172629&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "She's Independent Syndicate 17 LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "She's Independent Syndicate 17 LLC filed a Form D securities offering with the SEC on 2026-12-30.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002172629-26-000001",
-        "cik": "0002172629",
-        "file_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "34bc64a4e5ad3ff6",
-      "ts": "2026-12-30T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172624&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "OurCrowd",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "OurCrowd filed a Form D securities offering with the SEC on 2026-12-30.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002172624-26-000001",
-        "cik": "0002172624",
-        "file_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "0c21665c574263de",
-      "ts": "2026-12-30T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172621&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Iron Mountain Data Centers Virginia 9, LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Iron Mountain Data Centers Virginia 9, LLC filed a Form D securities offering with the SEC on 2026-12-30.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002172621-26-000001",
-        "cik": "0002172621",
-        "file_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "942b2e7a06cd21a0",
-      "ts": "2026-12-30T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172612&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "NitinX, Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "NitinX, Inc. filed a Form D securities offering with the SEC on 2026-12-30.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002172612-26-000002",
-        "cik": "0002172612",
-        "file_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "2d452b164deafc3d",
-      "ts": "2026-12-30T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172612&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "NitinX, Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "NitinX, Inc. filed a Form D securities offering with the SEC on 2026-12-30.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002172612-26-000001",
-        "cik": "0002172612",
-        "file_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "cb94b3992179028f",
-      "ts": "2026-12-30T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172611&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Didati Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Didati Inc. filed a Form D securities offering with the SEC on 2026-12-30.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002172611-26-000001",
-        "cik": "0002172611",
-        "file_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "9f0baa83934f2d5f",
-      "ts": "2026-12-30T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172557&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Johnson Warehouse - Kansas, LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Logistics",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Johnson Warehouse - Kansas, LLC filed a Form D securities offering with the SEC on 2026-12-30.",
-      "tags": [
-        "funding",
-        "form_d",
-        "logistics"
-      ],
-      "extras": {
-        "adsh": "0002172557-26-000001",
-        "cik": "0002172557",
-        "file_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "3fefc48ade81aa95",
-      "ts": "2026-12-30T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172556&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "HVG Manhattan Four Associates, LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "HVG Manhattan Four Associates, LLC filed a Form D securities offering with the SEC on 2026-12-30.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002172556-26-000001",
-        "cik": "0002172556",
-        "file_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "5a35af86829b37ef",
-      "ts": "2026-12-30T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172546&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Sidocel, Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Sidocel, Inc. filed a Form D securities offering with the SEC on 2026-12-30.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002172546-26-000001",
-        "cik": "0002172546",
-        "file_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "97953883fb62cf29",
-      "ts": "2026-12-30T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172513&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Edison Lithium Corp.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Edison Lithium Corp. filed a Form D securities offering with the SEC on 2026-12-30.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002172513-26-000001",
-        "cik": "0002172513",
-        "file_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "cdd9f37ef373aa82",
-      "ts": "2026-12-30T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172479&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Mochi Love, Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Mochi Love, Inc. filed a Form D securities offering with the SEC on 2026-12-30.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002172479-26-000001",
-        "cik": "0002172479",
-        "file_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "a174a7b1a4796c21",
-      "ts": "2026-12-30T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172465&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Scalafai, Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Scalafai, Inc. filed a Form D securities offering with the SEC on 2026-12-30.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002172465-26-000001",
-        "cik": "0002172465",
-        "file_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "2a739750b3a323f0",
-      "ts": "2026-12-30T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172450&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Long Angle Investments LLC - BO Project Crossover CI 2026",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Long Angle Investments LLC - BO Project Crossover CI 2026 filed a Form D securities offering with the SEC on 2026-12-30.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002172450-26-000001",
-        "cik": "0002172450",
-        "file_date": "2026-12-30"
-      }
-    },
-    {
-      "id": "e526e466d496f939",
-      "ts": "2026-12-30T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172447&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "ITH / Umhd LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "ITH / Umhd LLC filed a Form D securities offering with the SEC on 2026-12-30.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002172447-26-000001",
-        "cik": "0002172447",
-        "file_date": "2026-12-30"
-      }
-    },
-    {
       "id": "3e678f8bcd106ffa",
       "ts": "2026-12-29T10:00:00Z",
       "source": "news_layoffs",
@@ -1794,29 +1825,6 @@
       }
     },
     {
-      "id": "7ab594c3d9869e18",
-      "ts": "2026-12-28T09:37:49Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM2QyNEgwenpCOUVxdW5VVlFaWWhyelRYYi1zNmR2VWZKUkNSNG9XTDNoZnhfbFBNNWRpMmRhaHdsWWh1T29sRHNIZl85VVhBRDl5UFVEQUdBUHZ4elNZdXFzZ1lXakROYlhCenNKNkdzeVNlYl9BY3pROG91N2JOWElxeVl5VGdzVXUwM05CNFU1bTNsSlpHVnlNODRPRi10NnExem45VV8xeWwyOHYydjVJbXZlMzZmeDcxcmJWWQ?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "News Groups Plan To",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "News Groups Plan To Lay Off 9% Of Staff, Broader Media Layoffs Fall 12/28/2026",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
       "id": "fd2ca9378f621e0f",
       "ts": "2026-12-28T00:00:00Z",
       "source": "sec_edgar",
@@ -1957,34 +1965,6 @@
       }
     },
     {
-      "id": "31a23a15e9734686",
-      "ts": "2026-12-28T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1319183&type=&dateb=&owner=include&count=40",
-      "type": "exec_move",
-      "company": {
-        "name": "First Trust Mortgage Income Fund",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "First Trust Mortgage Income Fund reported an executive or board change in an 8-K filing on 2026-12-28.",
-      "tags": [
-        "exec_move",
-        "sec_8k",
-        "finance"
-      ],
-      "extras": {
-        "adsh": "0001445546-26-009812",
-        "cik": "0001319183",
-        "file_date": "2026-12-28"
-      }
-    },
-    {
       "id": "64552f0e5b504a25",
       "ts": "2026-12-23T20:00:00Z",
       "source": "news_layoffs",
@@ -2032,52 +2012,6 @@
       "extras": {}
     },
     {
-      "id": "8280388742d7d660",
-      "ts": "2026-12-22T15:28:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMk9FX2tscG9lQ1psVm9IcGVvWFdkNFRORjd6YVRnLVRna3JrM3lyVzB4bDJ6VzF2WkdlNmstN09FRlFiem9fVmpENjdtbkllYTM0ZzlfTmMwRnN6ZEVKSHNiWFNSYWpDMWQzQ2NLQVFGbzlaYVRfOVJiWXlXUC1OMzhEYlIxVHRnNDNwTkx5b2ZhM1J4a3BJdXBOczFlR0dNeGFSOVdfOUg?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Manufacturer",
-        "ticker": null,
-        "industry": null,
-        "sector": "Manufacturing",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Manufacturer announces 75 more layoffs at central Pa. plant",
-      "tags": [
-        "layoff",
-        "manufacturing"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "489126deb1ec7c48",
-      "ts": "2026-12-22T09:35:17Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQU1VBVWlaTG1rNzE2X0VNOUs1akJQekxOd1pFNWZob1ZsTG4zTlgyalp6ekxlOXBEWk81bHFGSFdtb2p1X0pIdjZhR1JYLWNGNERtRnNQTVBpWGxrdGhlRFA1LXZkMktubTZyZGxrUmZtWUtnTHpDeWR6bmNvTU9oUlExS2VST0FkNVlKcUduUFN1Yjd1dXhUM05xdmNrOFFDTy1OZ2JMcEtIQWRTcFZNNTdydWdZaS13ODB6R1oxOFBpY1ZUNGl30gHHAUFVX3lxTFBTVUFVaVpMbWs3MTZfRU05SzVqQlB6TE53WkU1ZmhvVmxMbjNOWDJqWnp6TGU5cERaTzVscUZIV21vanVfSkh2NmFHUlgtY0Y0RG1Gc1BNUGlYbGt0aGVEUDUtdmQyS25tNnJkbGtSZm1ZS2dMekN5ZHpuY29NT2hSUTFLZVJPQWQ1WUpxR25QU3ViN3V1eFQzTnF2Y2s4UUNPLU5nYkxwS0hBZFNwVk01N3J1Z1lpLXc4MHpHWjE4UGljVlQ0aXc?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Dentsu",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Dentsu cuts jobs in Americas weeks after completing 3,400-role reduction",
-      "tags": [
-        "layoff",
-        "other"
-      ],
-      "extras": {}
-    },
-    {
       "id": "e7fcfb2fe073b476",
       "ts": "2026-12-22T08:00:00Z",
       "source": "news_layoffs",
@@ -2098,6 +2032,29 @@
         "layoff",
         "healthcare",
         "FL"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "3ef71a215a114648",
+      "ts": "2026-12-21T08:00:00Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRGdDcHhNd2FBLUFPSXVuSGxIRVJ1Y095QkpoTHhWS2JBZTRQaDYtSFltbEM5UjI5Tm8xTVVFbENINlpKb1Z2NXhIQU4zU1ppVFI2QkQ1dkg0dzhzZDVLRHplaHZDSm82dzZiajh0UE1pUDVqV1R2TGFVcEs4Ui03WVhOUlB5XzdmMDY4bWZreDZEMHBCNEJSbmZlcFdKNDF4R3psZ1FHTlgzUQ?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Wyandot USA",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 150.0,
+      "unit": "people",
+      "raw_text": "Wyandot USA announces Dec. 31 Marion layoffs affecting 150 workers",
+      "tags": [
+        "layoff",
+        "other"
       ],
       "extras": {}
     },
@@ -2287,7 +2244,7 @@
     },
     {
       "id": "1688f3eb886ac328",
-      "ts": "2026-12-17T17:42:59Z",
+      "ts": "2026-12-17T08:00:00Z",
       "source": "news_layoffs",
       "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdGkySjVFUmtESkkzXzhfMU9zRWdQT1Q5WVBqMlhhQ2dYRzYteW5vbmZXREhJTWVTWlZYOUVvdHI3SUUzT2Fhc2VyNzhUUE5mY0J6c3YybTBGcnY5MXo2cVMxeUpxbWhoWi0xUUNIQ0pDU1VpOU1vQzR0OVV0eHVYR2w2ZmJtUmNycGJxTkd3?oc=5",
       "type": "layoff",
@@ -2352,6 +2309,52 @@
         "layoff",
         "other",
         "MN"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "06671dde2ba78a20",
+      "ts": "2026-12-16T06:58:26Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORWVMNGJqVlFMQWtrUVphbGpqYUJsRGNPcXBJNVRjRHE3VVVUVEhVOHRleEk5VllOZWljdmp0VkdMUWJGT1dIVHR0eGNlcGdNUGVhM250bG52X2dIdGw4eWpKY21HWXNacGxsRmV1RGpONjFGU0pCTG0wNjN5TTBWbXM5czlnWHBRdEVUbGloTjRhbGxPY3dFR1YzUFVPa3ptY2JCUmpnS09QdWNSVHZuZTA2Tm1LNm9nbG1XVzhjM21CZ2VpLTNYb1B1TVlFc2RRNll0cA?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Santander",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Santander cuts proposed layoffs at technology subsidiary to fewer than 2,000, UGT says",
+      "tags": [
+        "layoff",
+        "other"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "39f98ec4079ec9d6",
+      "ts": "2026-12-15T08:00:00Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTUVrV19UYnFlSTRmSDBXQkdSVjZINVMxenhqcnVvQTdvaHl5OUI4Rlo4UEFPbUd0YTNyR1FqS0dZSmozN0ppbU1zNEdvRXdOckhZLVM3MVNSbFZ4enlaZ3A2cS1wcXA3UDYzd1NmZHlWWDlBaUVOTG9lcC1QQ2lSQVRLREY?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Santander",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Santander reduces proposed job cuts at tech unit to below 2,000, union says",
+      "tags": [
+        "layoff",
+        "other"
       ],
       "extras": {}
     },
@@ -2809,7 +2812,7 @@
     }
   ],
   "sector_matrix": {
-    "generated_at": "2026-12-31T05:29:24.415252Z",
+    "generated_at": "2026-12-31T14:00:53.167926Z",
     "cells": [
       {
         "sector": "Technology",
@@ -2823,11 +2826,11 @@
       {
         "sector": "Technology",
         "signal_type": "posting",
-        "count_7d": 134,
-        "count_30d": 2729,
+        "count_7d": 131,
+        "count_30d": 2724,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": -19.92
+        "z_score": -20.01
       },
       {
         "sector": "Technology",
@@ -2841,11 +2844,11 @@
       {
         "sector": "Technology",
         "signal_type": "funding",
-        "count_7d": 1,
-        "count_30d": 1,
+        "count_7d": 0,
+        "count_30d": 0,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 0.77
+        "z_score": null
       },
       {
         "sector": "Technology",
@@ -2869,10 +2872,10 @@
         "sector": "Finance",
         "signal_type": "posting",
         "count_7d": 20,
-        "count_30d": 331,
+        "count_30d": 317,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": -6.51
+        "z_score": -6.27
       },
       {
         "sector": "Finance",
@@ -2886,11 +2889,11 @@
       {
         "sector": "Finance",
         "signal_type": "funding",
-        "count_7d": 0,
-        "count_30d": 2,
+        "count_7d": 1,
+        "count_30d": 3,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": -0.47
+        "z_score": 0.3
       },
       {
         "sector": "Finance",
@@ -2913,11 +2916,11 @@
       {
         "sector": "Healthcare",
         "signal_type": "posting",
-        "count_7d": 53,
-        "count_30d": 166,
+        "count_7d": 54,
+        "count_30d": 167,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 2.29
+        "z_score": 2.41
       },
       {
         "sector": "Healthcare",
@@ -2976,11 +2979,11 @@
       {
         "sector": "CPG",
         "signal_type": "funding",
-        "count_7d": 1,
-        "count_30d": 1,
+        "count_7d": 0,
+        "count_30d": 0,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 0.77
+        "z_score": null
       },
       {
         "sector": "CPG",
@@ -2995,10 +2998,10 @@
         "sector": "Manufacturing",
         "signal_type": "layoff",
         "count_7d": 0,
-        "count_30d": 4,
+        "count_30d": 2,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": -0.93
+        "z_score": -0.47
       },
       {
         "sector": "Manufacturing",
@@ -3021,11 +3024,11 @@
       {
         "sector": "Manufacturing",
         "signal_type": "funding",
-        "count_7d": 0,
-        "count_30d": 0,
+        "count_7d": 1,
+        "count_30d": 1,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": null
+        "z_score": 0.77
       },
       {
         "sector": "Manufacturing",
@@ -3085,10 +3088,10 @@
         "sector": "Media",
         "signal_type": "layoff",
         "count_7d": 0,
-        "count_30d": 2,
+        "count_30d": 1,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": -0.47
+        "z_score": -0.23
       },
       {
         "sector": "Media",
@@ -3291,11 +3294,11 @@
       {
         "sector": "Energy",
         "signal_type": "funding",
-        "count_7d": 0,
-        "count_30d": 0,
+        "count_7d": 1,
+        "count_30d": 1,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": null
+        "z_score": 0.77
       },
       {
         "sector": "Energy",
@@ -3354,12 +3357,12 @@
     ]
   },
   "layoff_pulse": {
-    "events_7d": 4,
-    "events_30d": 32,
+    "events_7d": 3,
+    "events_30d": 25,
     "events_prev_30d": 11,
-    "companies_30d": 27,
-    "disclosed_jobs_30d": 17515,
-    "disclosed_events_30d": 9,
+    "companies_30d": 22,
+    "disclosed_jobs_30d": 14565,
+    "disclosed_events_30d": 7,
     "warn_events_30d": 2,
     "warn_events_total": 66,
     "top_events": [
@@ -3383,29 +3386,6 @@
         "tags": [
           "layoff",
           "healthcare"
-        ],
-        "extras": {}
-      },
-      {
-        "id": "411da5af13ce6c65",
-        "ts": "2026-12-11T08:00:00Z",
-        "source": "news_layoffs",
-        "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmhlSGFXeTZ5cG56X0U3UHE2cmxjdGZ0WlRVUWs2OHItQ2RscWhWNWRHaFZjYTdKQzFfanByNWFDOG9DRzVLUVlVWHN5dm9RaE40NzRMSE82S1NFTF9aTWtObmV5X2pjRk9HVmtfX0xnalUxQ1Rud09SS0o5X3ZGZ25sWGVybHlVeWFhM3hROTNPOGdCTTByM0ZoSVNVYjkyVlM1Z2ZOUWVUM2FxNXFuRXFjTlFPbnA1M24zUlBB0gHDAUFVX3lxTE56MGNacGRCdVdGM0VSc3dVYktDUHV2VVJXeFE3NTJHRjlkS0lid3J1QzB1bVBFSFlRMFJFZkEtU09pNUVxUWJ1OWt2ODZVNUpvZXlVNnpFa25vdWxNMFk3UURyeDRRaXJTN1JoTnpUT2dyWkdySjhJOTJLQzRCemQ4a3FCZVdvUW1tSFJoWUdoRWlsajNaRWY5cGlsYW9ZWE9pczN5QWdpRnlKUHdpY28yNHNmMlV1NU10V3dfOHVSb1Uxcw?oc=5",
-        "type": "layoff",
-        "company": {
-          "name": "Boeing",
-          "ticker": null,
-          "industry": null,
-          "sector": "Manufacturing",
-          "hq_region": null,
-          "size_band": "unknown"
-        },
-        "magnitude": 2500.0,
-        "unit": "people",
-        "raw_text": "Boeing to cut 2,500 jobs, nearly 500 employees receive layoff notices",
-        "tags": [
-          "layoff",
-          "manufacturing"
         ],
         "extras": {}
       },
@@ -3456,45 +3436,22 @@
         "extras": {}
       },
       {
-        "id": "5a27e1e5883ee655",
-        "ts": "2026-12-10T08:00:00Z",
+        "id": "3ef71a215a114648",
+        "ts": "2026-12-21T08:00:00Z",
         "source": "news_layoffs",
-        "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxZnNiRXp1Qk1sUHEyVGM5anA1RDNYSnN6WEtBbERLWFFqc0dxOEhQTjljTHB4NHZZWkJTQTZVaW5FaXd2Z09lS1h6ZVdFWE0wdzFWTnVIQ3F3VlpjNU9R?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRGdDcHhNd2FBLUFPSXVuSGxIRVJ1Y095QkpoTHhWS2JBZTRQaDYtSFltbEM5UjI5Tm8xTVVFbENINlpKb1Z2NXhIQU4zU1ppVFI2QkQ1dkg0dzhzZDVLRHplaHZDSm82dzZiajh0UE1pUDVqV1R2TGFVcEs4Ui03WVhOUlB5XzdmMDY4bWZreDZEMHBCNEJSbmZlcFdKNDF4R3psZ1FHTlgzUQ?oc=5",
         "type": "layoff",
         "company": {
-          "name": "Spotify",
-          "ticker": null,
-          "industry": null,
-          "sector": "Media",
-          "hq_region": null,
-          "size_band": "unknown"
-        },
-        "magnitude": 400.0,
-        "unit": "people",
-        "raw_text": "Spotify Cuts 400 Jobs and Weighs More Layoffs in 2027",
-        "tags": [
-          "layoff",
-          "media"
-        ],
-        "extras": {}
-      },
-      {
-        "id": "f877d8534b34b6c7",
-        "ts": "2026-12-10T08:00:00Z",
-        "source": "news_layoffs",
-        "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYamhnNk05TXBKdjRZSFRqSVZvcXpDY3U5VGZLRkUwOGJVS3BkNFFMMEpySHA0c2Z6alZUX3lxWDlrbm9mdThOWTVTZnFHY1U5a0RQZDlrM2JKTmw2Q3pCckVJanBZeDBGNGxv?oc=5",
-        "type": "layoff",
-        "company": {
-          "name": "Moon Active",
+          "name": "Wyandot USA",
           "ticker": null,
           "industry": null,
           "sector": "Other",
           "hq_region": null,
           "size_band": "unknown"
         },
-        "magnitude": 200.0,
+        "magnitude": 150.0,
         "unit": "people",
-        "raw_text": "Moon Active Cuts Approximately 200 Jobs in Its Third Layoff Round of 2026",
+        "raw_text": "Wyandot USA announces Dec. 31 Marion layoffs affecting 150 workers",
         "tags": [
           "layoff",
           "other"
@@ -3552,14 +3509,66 @@
           "city": "Egypt",
           "warn": true
         }
+      },
+      {
+        "id": "50be2d9d6a331a40",
+        "ts": "2026-12-04T00:00:00Z",
+        "source": "state_warn",
+        "source_url": "https://data.texas.gov/d/8w53-c4f6",
+        "type": "layoff",
+        "company": {
+          "name": "ExpressPoint Technology Services, Inc.",
+          "ticker": null,
+          "industry": null,
+          "sector": "Technology",
+          "hq_region": "TX",
+          "size_band": "unknown"
+        },
+        "magnitude": 27.0,
+        "unit": "people",
+        "raw_text": "ExpressPoint Technology Services, Inc. filed a WARN notice for 27 jobs in El Paso, TX.",
+        "tags": [
+          "layoff",
+          "warn",
+          "tx",
+          "technology"
+        ],
+        "extras": {
+          "state": "TX",
+          "city": "El Paso",
+          "warn": true
+        }
+      },
+      {
+        "id": "4377e39b796ff980",
+        "ts": "2026-12-31T02:47:32Z",
+        "source": "news_layoffs",
+        "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxajR6YnlNMmp3bzc3YnhvZGZsUEFGellSWFJWZThicXpmSUdvS2dTZlBUZldaWlRJT290Zk1MZ2JVQ3AxbEw2WXhRS2hrbkN3TkFDZkRGVmkzWmhUMTEydnAtNlE?oc=5",
+        "type": "layoff",
+        "company": {
+          "name": "Did AI Pick Who Was",
+          "ticker": null,
+          "industry": null,
+          "sector": "Other",
+          "hq_region": null,
+          "size_band": "unknown"
+        },
+        "magnitude": null,
+        "unit": null,
+        "raw_text": "Did AI Pick Who Was Laid Off at Meta? What a Judge Says",
+        "tags": [
+          "layoff",
+          "other"
+        ],
+        "extras": {}
       }
     ],
     "by_sector_30d": {
-      "Other": 19,
-      "Manufacturing": 4,
+      "Other": 15,
       "Healthcare": 3,
-      "Media": 2,
+      "Manufacturing": 2,
       "Technology": 2,
+      "Media": 1,
       "Finance": 1,
       "Logistics": 1
     }
