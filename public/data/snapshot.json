@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T23:15:12.830658Z",
+  "generated_at": "2027-01-01T05:50:12.279688Z",
   "next_ingest_at": null,
-  "total_events": 4131,
-  "events_7d": 353,
+  "total_events": 4138,
+  "events_7d": 364,
   "sources": [
     {
       "source": "greenhouse",
@@ -10,8 +10,8 @@
       "url": "https://boards-api.greenhouse.io",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-31T23:15:12.925967Z",
-      "last_attempted": "2026-12-31T23:15:12.925967Z",
+      "last_ok": "2027-01-01T05:50:12.408966Z",
+      "last_attempted": "2027-01-01T05:50:12.408966Z",
       "record_count": 3627,
       "ok": true,
       "errors": [
@@ -32,8 +32,8 @@
       "url": "https://api.lever.co/v0/postings",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-31T23:15:37.876940Z",
-      "last_attempted": "2026-12-31T23:15:37.876940Z",
+      "last_ok": "2027-01-01T05:50:39.793670Z",
+      "last_attempted": "2027-01-01T05:50:39.793670Z",
       "record_count": 0,
       "ok": true,
       "errors": [
@@ -49,8 +49,8 @@
       "url": "https://api.ashbyhq.com/posting-api",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-31T23:15:47.261226Z",
-      "last_attempted": "2026-12-31T23:15:47.261226Z",
+      "last_ok": "2027-01-01T05:50:51.845049Z",
+      "last_attempted": "2027-01-01T05:50:51.845049Z",
       "record_count": 186,
       "ok": true,
       "errors": [
@@ -64,8 +64,8 @@
       "url": "https://techcrunch.com/tag/layoffs/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-31T23:15:51.123042Z",
-      "last_attempted": "2026-12-31T23:15:51.123042Z",
+      "last_ok": "2027-01-01T05:50:55.652968Z",
+      "last_attempted": "2027-01-01T05:50:55.652968Z",
       "record_count": 1,
       "ok": true,
       "errors": []
@@ -76,11 +76,14 @@
       "url": "https://news.google.com/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-31T23:15:51.545611Z",
-      "last_attempted": "2026-12-31T23:15:51.545611Z",
-      "record_count": 25,
+      "last_ok": "2027-01-01T05:50:56.224114Z",
+      "last_attempted": "2027-01-01T05:50:56.224114Z",
+      "record_count": 22,
       "ok": true,
-      "errors": []
+      "errors": [
+        "'healthcare layoffs': Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=healthcare+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+        "'manufacturing layoffs': Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=manufacturing+layoffs+when%3A21d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+      ]
     },
     {
       "source": "state_warn",
@@ -88,8 +91,8 @@
       "url": "https://data.texas.gov/d/8w53-c4f6",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-31T23:15:54.288589Z",
-      "last_attempted": "2026-12-31T23:15:54.288589Z",
+      "last_ok": "2027-01-01T05:50:59.123359Z",
+      "last_attempted": "2027-01-01T05:50:59.123359Z",
       "record_count": 66,
       "ok": true,
       "errors": []
@@ -100,8 +103,8 @@
       "url": "https://techcrunch.com/category/venture/feed/",
       "tos_posture": "public_rss",
       "cadence_hours": 6,
-      "last_ok": "2026-12-31T23:15:55.346521Z",
-      "last_attempted": "2026-12-31T23:15:55.346521Z",
+      "last_ok": "2027-01-01T05:51:00.404692Z",
+      "last_attempted": "2027-01-01T05:51:00.404692Z",
       "record_count": 12,
       "ok": true,
       "errors": []
@@ -112,9 +115,9 @@
       "url": "https://efts.sec.gov/LATEST/search-index",
       "tos_posture": "public_api",
       "cadence_hours": 6,
-      "last_ok": "2026-12-31T23:15:55.879831Z",
-      "last_attempted": "2026-12-31T23:15:55.879831Z",
-      "record_count": 116,
+      "last_ok": "2027-01-01T05:51:00.980755Z",
+      "last_attempted": "2027-01-01T05:51:00.980755Z",
+      "record_count": 125,
       "ok": true,
       "errors": []
     },
@@ -124,8 +127,8 @@
       "url": "https://www.bls.gov/oes/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-31T23:15:57.601769Z",
-      "last_attempted": "2026-12-31T23:15:57.601769Z",
+      "last_ok": "2027-01-01T05:51:02.477264Z",
+      "last_attempted": "2027-01-01T05:51:02.477264Z",
       "record_count": 24,
       "ok": true,
       "errors": []
@@ -136,8 +139,8 @@
       "url": "https://www.bls.gov/ces/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-31T23:15:57.977008Z",
-      "last_attempted": "2026-12-31T23:15:57.977008Z",
+      "last_ok": "2027-01-01T05:51:02.819872Z",
+      "last_attempted": "2027-01-01T05:51:02.819872Z",
       "record_count": 48,
       "ok": true,
       "errors": []
@@ -148,8 +151,8 @@
       "url": "https://www.bls.gov/developers/",
       "tos_posture": "public_api",
       "cadence_hours": 24,
-      "last_ok": "2026-12-31T23:15:58.222846Z",
-      "last_attempted": "2026-12-31T23:15:58.222846Z",
+      "last_ok": "2027-01-01T05:51:03.026340Z",
+      "last_attempted": "2027-01-01T05:51:03.026340Z",
       "record_count": 30,
       "ok": true,
       "errors": []
@@ -825,29 +828,6 @@
       "extras": {}
     },
     {
-      "id": "0519e564ebc3b0ef",
-      "ts": "2026-12-31T01:28:12Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMFhfNlpDanlJVVFiX2FlOWotdUFRNUdVQmk3eWlGbWRzeDNLNlBKSUdtNkphMHEtUk1nTkN2RWxRbVVtWjJaMWJfV0ZFS2dNVVRCVjlTUGkycUNvdWtTUTlYS3BqV3JtQk5DYTE2TU1sdF95WEEzd0FmUVNvT2ZDeFpfcC1Ld9IBhgFBVV95cUxNdjRJZjg0RkpZbzlGTHdPWEF6WHFVOU1pRUk4dE1rcXdIWHlGcGlacnRyWEctc2U4UTNqMUdUQ3ZIbldrYmdyeHFHQzFTMmFsWHluNUFVV1FJRUlsZTBIaU5qTDVoMUFUcEQ0TFppZE5lM25DTzMwc05YU0s0LVh6cmVLYm1GUQ?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Volkswagen",
-        "ticker": null,
-        "industry": null,
-        "sector": "Manufacturing",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": 100000.0,
-      "unit": "people",
-      "raw_text": "Volkswagen to cut 100,000 jobs by end of decade",
-      "tags": [
-        "layoff",
-        "manufacturing"
-      ],
-      "extras": {}
-    },
-    {
       "id": "3349c685f49a1519",
       "ts": "2026-12-31T00:00:00Z",
       "source": "sec_edgar",
@@ -1044,6 +1024,202 @@
       }
     },
     {
+      "id": "d86f6ec847f927fc",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1534133&type=&dateb=&owner=include&count=40",
+      "type": "exec_move",
+      "company": {
+        "name": "CalciMedica, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "CalciMedica, Inc. reported an executive or board change in an 8-K filing on 2026-12-31.",
+      "tags": [
+        "exec_move",
+        "sec_8k",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0001193125-26-516364",
+        "cik": "0001534133",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8e9597fc9f2d0fa9",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172942&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "weaive, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "weaive, Inc. filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002172942-26-000001",
+        "cik": "0002172942",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "e9ab0a4f758c2151",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172921&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Oaken Investment Vehicle LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Oaken Investment Vehicle LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002172921-26-000001",
+        "cik": "0002172921",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "34403b21e8ad6ef4",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172909&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Petra 30Th ST Industrial, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Petra 30Th ST Industrial, LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002172909-26-000001",
+        "cik": "0002172909",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "bebd8f240dad3302",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172843&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Crowdfunz 628 LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Crowdfunz 628 LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002172843-26-000001",
+        "cik": "0002172843",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "e033e3c351b3a3bf",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172832&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Back Nine TXSE, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Back Nine TXSE, LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002172832-26-000001",
+        "cik": "0002172832",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "d7b6e6d4af0b97b4",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172796&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "37Spruce Co-Invest, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "37Spruce Co-Invest, LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002172796-26-000001",
+        "cik": "0002172796",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
       "id": "2f5171d6360e1473",
       "ts": "2026-12-31T00:00:00Z",
       "source": "sec_edgar",
@@ -1068,6 +1244,118 @@
       "extras": {
         "adsh": "0002172780-26-000001",
         "cik": "0002172780",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "40977fa4be5689ac",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172757&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "NYSC Dental Investments, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Healthcare",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "NYSC Dental Investments, LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "healthcare"
+      ],
+      "extras": {
+        "adsh": "0002172757-26-000001",
+        "cik": "0002172757",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "0a01ea343ec33513",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172746&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Parity Sports Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Parity Sports Inc. filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002172746-26-000001",
+        "cik": "0002172746",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7ae289a4687e5793",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172655&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Gavinex Biopharma, Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Gavinex Biopharma, Inc. filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002172655-26-000001",
+        "cik": "0002172655",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "180e10bac498adc6",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172626&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "Scylos Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Scylos Inc. filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002172626-26-000001",
+        "cik": "0002172626",
         "file_date": "2026-12-31"
       }
     },
@@ -1128,6 +1416,62 @@
       }
     },
     {
+      "id": "de3e87b180edf05b",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172603&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "ESS Norman Group, LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "ESS Norman Group, LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002172603-26-000001",
+        "cik": "0002172603",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "65b375dfd3e54924",
+      "ts": "2026-12-31T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172498&type=&dateb=&owner=include&count=40",
+      "type": "funding",
+      "company": {
+        "name": "MOBC Hoops LLC",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "MOBC Hoops LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "tags": [
+        "funding",
+        "form_d",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0002172498-26-000001",
+        "cik": "0002172498",
+        "file_date": "2026-12-31"
+      }
+    },
+    {
       "id": "9fcbef2a4e88dc1d",
       "ts": "2026-12-31T00:00:00Z",
       "source": "sec_edgar",
@@ -1184,13 +1528,13 @@
       }
     },
     {
-      "id": "07720bb2569ea57c",
+      "id": "927c7e8b706a4200",
       "ts": "2026-12-31T00:00:00Z",
       "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172062&type=&dateb=&owner=include&count=40",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172422&type=&dateb=&owner=include&count=40",
       "type": "funding",
       "company": {
-        "name": "SDAG Partners, LLC",
+        "name": "Alefitt, Inc.",
         "ticker": null,
         "industry": null,
         "sector": "Other",
@@ -1199,26 +1543,26 @@
       },
       "magnitude": null,
       "unit": null,
-      "raw_text": "SDAG Partners, LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "raw_text": "Alefitt, Inc. filed a Form D securities offering with the SEC on 2026-12-31.",
       "tags": [
         "funding",
         "form_d",
         "other"
       ],
       "extras": {
-        "adsh": "0002172062-26-000002",
-        "cik": "0002172062",
+        "adsh": "0002172422-26-000001",
+        "cik": "0002172422",
         "file_date": "2026-12-31"
       }
     },
     {
-      "id": "2f907707eba90d7e",
+      "id": "3b58aad5f0a70030",
       "ts": "2026-12-31T00:00:00Z",
       "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172062&type=&dateb=&owner=include&count=40",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172184&type=&dateb=&owner=include&count=40",
       "type": "funding",
       "company": {
-        "name": "SDAG Partners, LLC",
+        "name": "Avarna Strategies LLC",
         "ticker": null,
         "industry": null,
         "sector": "Other",
@@ -1227,26 +1571,26 @@
       },
       "magnitude": null,
       "unit": null,
-      "raw_text": "SDAG Partners, LLC filed a Form D securities offering with the SEC on 2026-12-31.",
+      "raw_text": "Avarna Strategies LLC filed a Form D securities offering with the SEC on 2026-12-31.",
       "tags": [
         "funding",
         "form_d",
         "other"
       ],
       "extras": {
-        "adsh": "0002172062-26-000001",
-        "cik": "0002172062",
+        "adsh": "0002172184-26-000001",
+        "cik": "0002172184",
         "file_date": "2026-12-31"
       }
     },
     {
-      "id": "c5f8f4ba8ad363b4",
+      "id": "97b054395b2aebb6",
       "ts": "2026-12-31T00:00:00Z",
       "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172048&type=&dateb=&owner=include&count=40",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2172164&type=&dateb=&owner=include&count=40",
       "type": "funding",
       "company": {
-        "name": "New Mountain Net Lease Partners III Corp",
+        "name": "TEB Investors LLC",
         "ticker": null,
         "industry": null,
         "sector": "Other",
@@ -1255,351 +1599,15 @@
       },
       "magnitude": null,
       "unit": null,
-      "raw_text": "New Mountain Net Lease Partners III Corp filed a Form D securities offering with the SEC on 2026-12-31.",
+      "raw_text": "TEB Investors LLC filed a Form D securities offering with the SEC on 2026-12-31.",
       "tags": [
         "funding",
         "form_d",
         "other"
       ],
       "extras": {
-        "adsh": "0002172048-26-000001",
-        "cik": "0002172048",
-        "file_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "771385797007fdab",
-      "ts": "2026-12-31T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171952&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "CC-Airport Gardens, LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "CC-Airport Gardens, LLC filed a Form D securities offering with the SEC on 2026-12-31.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002171952-26-000001",
-        "cik": "0002171952",
-        "file_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "4bfa4147bf16ce42",
-      "ts": "2026-12-31T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171690&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "FA 7480 Delaware LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "FA 7480 Delaware LLC filed a Form D securities offering with the SEC on 2026-12-31.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002171690-26-000001",
-        "cik": "0002171690",
-        "file_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "e83437ece673dd35",
-      "ts": "2026-12-31T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171443&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "MC Iowa 200 Investors LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "MC Iowa 200 Investors LLC filed a Form D securities offering with the SEC on 2026-12-31.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002171443-26-000001",
-        "cik": "0002171443",
-        "file_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "8246aa74a7c38c05",
-      "ts": "2026-12-31T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171442&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "MC Industrial Park Investors LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "MC Industrial Park Investors LLC filed a Form D securities offering with the SEC on 2026-12-31.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002171442-26-000001",
-        "cik": "0002171442",
-        "file_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "6c019c7e178d2580",
-      "ts": "2026-12-31T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171440&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "MC Oakcrest 2 Investors LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "MC Oakcrest 2 Investors LLC filed a Form D securities offering with the SEC on 2026-12-31.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002171440-26-000001",
-        "cik": "0002171440",
-        "file_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "64ed8603b0e9cd3e",
-      "ts": "2026-12-31T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171437&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "MC HG 99 Investors LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "MC HG 99 Investors LLC filed a Form D securities offering with the SEC on 2026-12-31.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002171437-26-000001",
-        "cik": "0002171437",
-        "file_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "3339aff50358d66f",
-      "ts": "2026-12-31T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2171436&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "MC Iowa 319 Investors LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "MC Iowa 319 Investors LLC filed a Form D securities offering with the SEC on 2026-12-31.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002171436-26-000001",
-        "cik": "0002171436",
-        "file_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "26481d9e816ffe30",
-      "ts": "2026-12-31T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2170790&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Explorer Dolly Musical LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Explorer Dolly Musical LLC filed a Form D securities offering with the SEC on 2026-12-31.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002170790-26-000001",
-        "cik": "0002170790",
-        "file_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "4ed6286ff5a7b93b",
-      "ts": "2026-12-31T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2169445&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Gaingels Arbor Energy LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Energy",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Gaingels Arbor Energy LLC filed a Form D securities offering with the SEC on 2026-12-31.",
-      "tags": [
-        "funding",
-        "form_d",
-        "energy"
-      ],
-      "extras": {
-        "adsh": "0002169445-26-000001",
-        "cik": "0002169445",
-        "file_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "c42306ab9e2fb8a9",
-      "ts": "2026-12-31T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168992&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Catalina Wine Mixer SD 2024 LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Catalina Wine Mixer SD 2024 LLC filed a Form D securities offering with the SEC on 2026-12-31.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002168992-26-000001",
-        "cik": "0002168992",
-        "file_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "0e1b735b71444fdd",
-      "ts": "2026-12-31T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168908&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "KnowData AI, Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "KnowData AI, Inc. filed a Form D securities offering with the SEC on 2026-12-31.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002168908-26-000001",
-        "cik": "0002168908",
-        "file_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "1abe0c83d2a72f73",
-      "ts": "2026-12-31T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2168479&type=&dateb=&owner=include&count=40",
-      "type": "funding",
-      "company": {
-        "name": "Gaingels Trossen LLC",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Gaingels Trossen LLC filed a Form D securities offering with the SEC on 2026-12-31.",
-      "tags": [
-        "funding",
-        "form_d",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0002168479-26-000001",
-        "cik": "0002168479",
+        "adsh": "0002172164-26-000001",
+        "cik": "0002172164",
         "file_date": "2026-12-31"
       }
     },
@@ -1800,6 +1808,34 @@
       }
     },
     {
+      "id": "71cf669c4c2cdaca",
+      "ts": "2026-12-30T00:00:00Z",
+      "source": "sec_edgar",
+      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1124804&type=&dateb=&owner=include&count=40",
+      "type": "exec_move",
+      "company": {
+        "name": "Veradigm Inc.",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Veradigm Inc. reported an executive or board change in an 8-K filing on 2026-12-30.",
+      "tags": [
+        "exec_move",
+        "sec_8k",
+        "other"
+      ],
+      "extras": {
+        "adsh": "0001628280-26-081498",
+        "cik": "0001124804",
+        "file_date": "2026-12-30"
+      }
+    },
+    {
       "id": "f35e9da998a67584",
       "ts": "2026-12-29T00:00:00Z",
       "source": "sec_edgar",
@@ -1912,62 +1948,6 @@
       }
     },
     {
-      "id": "89c61588965d77d9",
-      "ts": "2026-12-29T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1316944&type=&dateb=&owner=include&count=40",
-      "type": "exec_move",
-      "company": {
-        "name": "Federal Home Loan Bank of San Francisco",
-        "ticker": null,
-        "industry": null,
-        "sector": "Finance",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Federal Home Loan Bank of San Francisco reported an executive or board change in an 8-K filing on 2026-12-29.",
-      "tags": [
-        "exec_move",
-        "sec_8k",
-        "finance"
-      ],
-      "extras": {
-        "adsh": "0001316944-26-000214",
-        "cik": "0001316944",
-        "file_date": "2026-12-29"
-      }
-    },
-    {
-      "id": "812ed271cb341ee1",
-      "ts": "2026-12-29T00:00:00Z",
-      "source": "sec_edgar",
-      "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1740604&type=&dateb=&owner=include&count=40",
-      "type": "exec_move",
-      "company": {
-        "name": "Bitgo Holdings, Inc.",
-        "ticker": null,
-        "industry": null,
-        "sector": "Other",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Bitgo Holdings, Inc. reported an executive or board change in an 8-K filing on 2026-12-29.",
-      "tags": [
-        "exec_move",
-        "sec_8k",
-        "other"
-      ],
-      "extras": {
-        "adsh": "0001740604-26-000075",
-        "cik": "0001740604",
-        "file_date": "2026-12-29"
-      }
-    },
-    {
       "id": "64552f0e5b504a25",
       "ts": "2026-12-23T20:00:00Z",
       "source": "news_layoffs",
@@ -2035,29 +2015,6 @@
         "layoff",
         "healthcare",
         "FL"
-      ],
-      "extras": {}
-    },
-    {
-      "id": "8280388742d7d660",
-      "ts": "2026-12-22T08:00:00Z",
-      "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMk9FX2tscG9lQ1psVm9IcGVvWFdkNFRORjd6YVRnLVRna3JrM3lyVzB4bDJ6VzF2WkdlNmstN09FRlFiem9fVmpENjdtbkllYTM0ZzlfTmMwRnN6ZEVKSHNiWFNSYWpDMWQzQ2NLQVFGbzlaYVRfOVJiWXlXUC1OMzhEYlIxVHRnNDNwTkx5b2ZhM1J4a3BJdXBOczFlR0dNeGFSOVdfOUg?oc=5",
-      "type": "layoff",
-      "company": {
-        "name": "Manufacturer",
-        "ticker": null,
-        "industry": null,
-        "sector": "Manufacturing",
-        "hq_region": null,
-        "size_band": "unknown"
-      },
-      "magnitude": null,
-      "unit": null,
-      "raw_text": "Manufacturer announces 75 more layoffs at central Pa. plant",
-      "tags": [
-        "layoff",
-        "manufacturing"
       ],
       "extras": {}
     },
@@ -2246,6 +2203,29 @@
       "extras": {}
     },
     {
+      "id": "6e72e62fde804ba0",
+      "ts": "2026-12-17T08:00:00Z",
+      "source": "news_layoffs",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqb3ZESDJSNm5nTExDdVN1LU1yRlphQ1NFUVB6TERWYm9zMVZyaDdscHRGTmd4VlJBTWhVNjVXUlp5UjV1MmlVczRIQXRYbzhLMWJ2RVZtSVRuTGo2UGV6UUFrNVdQdG8?oc=5",
+      "type": "layoff",
+      "company": {
+        "name": "Deel",
+        "ticker": null,
+        "industry": null,
+        "sector": "Other",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": null,
+      "unit": null,
+      "raw_text": "Deel launches 'layoffs as a service,' raising questions about who it really protects",
+      "tags": [
+        "layoff",
+        "other"
+      ],
+      "extras": {}
+    },
+    {
       "id": "1688f3eb886ac328",
       "ts": "2026-12-17T08:00:00Z",
       "source": "news_layoffs",
@@ -2316,10 +2296,10 @@
       "extras": {}
     },
     {
-      "id": "39f98ec4079ec9d6",
+      "id": "8120b0b894fc969c",
       "ts": "2026-12-15T08:00:00Z",
       "source": "news_layoffs",
-      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTUVrV19UYnFlSTRmSDBXQkdSVjZINVMxenhqcnVvQTdvaHl5OUI4Rlo4UEFPbUd0YTNyR1FqS0dZSmozN0ppbU1zNEdvRXdOckhZLVM3MVNSbFZ4enlaZ3A2cS1wcXA3UDYzd1NmZHlWWDlBaUVOTG9lcC1QQ2lSQVRLREY?oc=5",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYWdaVWwxSlZfOTlKN3pCdWdNcUZQOGFYT3lTT1Bhc0FmVVRiWTBGbFhGdDN1dFduekR5YWpuRmVLakZ2b3NmbmdGZ21zU3VIWU5HV09VWmpIQ3VlMkliWlBHNUM0REpNVEZPRER2dXhTVUFkTnVxeWQxS1lwekh2VXRtS2l2ZFNSZ0ZWaGRDMlRsenpyNVpHUmhicUw2YmM?oc=5",
       "type": "layoff",
       "company": {
         "name": "Santander",
@@ -2331,7 +2311,7 @@
       },
       "magnitude": null,
       "unit": null,
-      "raw_text": "Santander reduces proposed job cuts at tech unit to below 2,000, union says",
+      "raw_text": "Santander Reduces Planned Tech Unit Job Cuts to Below 2,000 in Spain",
       "tags": [
         "layoff",
         "other"
@@ -2381,6 +2361,29 @@
       "tags": [
         "layoff",
         "finance"
+      ],
+      "extras": {}
+    },
+    {
+      "id": "255a638d08e4e963",
+      "ts": "2026-12-09T12:15:01Z",
+      "source": "layoffs_fyi",
+      "source_url": "https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/",
+      "type": "layoff",
+      "company": {
+        "name": "Spotify",
+        "ticker": null,
+        "industry": null,
+        "sector": "Media",
+        "hq_region": null,
+        "size_band": "unknown"
+      },
+      "magnitude": 400.0,
+      "unit": "people",
+      "raw_text": "Spotify lays off 400 people as part of broad restructuring exercise",
+      "tags": [
+        "layoff",
+        "media"
       ],
       "extras": {}
     },
@@ -2838,7 +2841,7 @@
     }
   ],
   "sector_matrix": {
-    "generated_at": "2026-12-31T23:15:12.830658Z",
+    "generated_at": "2027-01-01T05:50:12.279688Z",
     "cells": [
       {
         "sector": "Technology",
@@ -2853,28 +2856,28 @@
         "sector": "Technology",
         "signal_type": "posting",
         "count_7d": 133,
-        "count_30d": 2726,
+        "count_30d": 2725,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": -19.95
+        "z_score": -19.94
       },
       {
         "sector": "Technology",
         "signal_type": "exec_move",
         "count_7d": 1,
-        "count_30d": 5,
+        "count_30d": 3,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": -0.15
+        "z_score": 0.3
       },
       {
         "sector": "Technology",
         "signal_type": "funding",
-        "count_7d": 2,
-        "count_30d": 2,
+        "count_7d": 0,
+        "count_30d": 0,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 1.53
+        "z_score": null
       },
       {
         "sector": "Technology",
@@ -2898,10 +2901,10 @@
         "sector": "Finance",
         "signal_type": "posting",
         "count_7d": 24,
-        "count_30d": 306,
+        "count_30d": 302,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": -5.61
+        "z_score": -5.54
       },
       {
         "sector": "Finance",
@@ -2951,11 +2954,11 @@
       {
         "sector": "Healthcare",
         "signal_type": "exec_move",
-        "count_7d": 1,
-        "count_30d": 5,
+        "count_7d": 2,
+        "count_30d": 6,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": -0.15
+        "z_score": 0.51
       },
       {
         "sector": "Healthcare",
@@ -3023,11 +3026,11 @@
       {
         "sector": "Manufacturing",
         "signal_type": "layoff",
-        "count_7d": 1,
-        "count_30d": 5,
-        "magnitude_7d": 100000.0,
+        "count_7d": 0,
+        "count_30d": 2,
+        "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": -0.15
+        "z_score": -0.47
       },
       {
         "sector": "Manufacturing",
@@ -3042,19 +3045,19 @@
         "sector": "Manufacturing",
         "signal_type": "exec_move",
         "count_7d": 0,
-        "count_30d": 1,
+        "count_30d": 0,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": -0.23
+        "z_score": null
       },
       {
         "sector": "Manufacturing",
         "signal_type": "funding",
-        "count_7d": 1,
-        "count_30d": 1,
+        "count_7d": 0,
+        "count_30d": 0,
         "magnitude_7d": null,
         "magnitude_30d": null,
-        "z_score": 0.77
+        "z_score": null
       },
       {
         "sector": "Manufacturing",
@@ -3383,38 +3386,15 @@
     ]
   },
   "layoff_pulse": {
-    "events_7d": 2,
-    "events_30d": 24,
+    "events_7d": 1,
+    "events_30d": 22,
     "events_prev_30d": 11,
-    "companies_30d": 21,
-    "disclosed_jobs_30d": 116815,
-    "disclosed_events_30d": 7,
+    "companies_30d": 20,
+    "disclosed_jobs_30d": 14315,
+    "disclosed_events_30d": 5,
     "warn_events_30d": 2,
     "warn_events_total": 66,
     "top_events": [
-      {
-        "id": "0519e564ebc3b0ef",
-        "ts": "2026-12-31T01:28:12Z",
-        "source": "news_layoffs",
-        "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMFhfNlpDanlJVVFiX2FlOWotdUFRNUdVQmk3eWlGbWRzeDNLNlBKSUdtNkphMHEtUk1nTkN2RWxRbVVtWjJaMWJfV0ZFS2dNVVRCVjlTUGkycUNvdWtTUTlYS3BqV3JtQk5DYTE2TU1sdF95WEEzd0FmUVNvT2ZDeFpfcC1Ld9IBhgFBVV95cUxNdjRJZjg0RkpZbzlGTHdPWEF6WHFVOU1pRUk4dE1rcXdIWHlGcGlacnRyWEctc2U4UTNqMUdUQ3ZIbldrYmdyeHFHQzFTMmFsWHluNUFVV1FJRUlsZTBIaU5qTDVoMUFUcEQ0TFppZE5lM25DTzMwc05YU0s0LVh6cmVLYm1GUQ?oc=5",
-        "type": "layoff",
-        "company": {
-          "name": "Volkswagen",
-          "ticker": null,
-          "industry": null,
-          "sector": "Manufacturing",
-          "hq_region": null,
-          "size_band": "unknown"
-        },
-        "magnitude": 100000.0,
-        "unit": "people",
-        "raw_text": "Volkswagen to cut 100,000 jobs by end of decade",
-        "tags": [
-          "layoff",
-          "manufacturing"
-        ],
-        "extras": {}
-      },
       {
         "id": "98460080c3d4327c",
         "ts": "2026-12-20T08:00:00Z",
@@ -3435,29 +3415,6 @@
         "tags": [
           "layoff",
           "healthcare"
-        ],
-        "extras": {}
-      },
-      {
-        "id": "411da5af13ce6c65",
-        "ts": "2026-12-11T08:00:00Z",
-        "source": "news_layoffs",
-        "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmhlSGFXeTZ5cG56X0U3UHE2cmxjdGZ0WlRVUWs2OHItQ2RscWhWNWRHaFZjYTdKQzFfanByNWFDOG9DRzVLUVlVWHN5dm9RaE40NzRMSE82S1NFTF9aTWtObmV5X2pjRk9HVmtfX0xnalUxQ1Rud09SS0o5X3ZGZ25sWGVybHlVeWFhM3hROTNPOGdCTTByM0ZoSVNVYjkyVlM1Z2ZOUWVUM2FxNXFuRXFjTlFPbnA1M24zUlBB0gHDAUFVX3lxTE56MGNacGRCdVdGM0VSc3dVYktDUHV2VVJXeFE3NTJHRjlkS0lid3J1QzB1bVBFSFlRMFJFZkEtU09pNUVxUWJ1OWt2ODZVNUpvZXlVNnpFa25vdWxNMFk3UURyeDRRaXJTN1JoTnpUT2dyWkdySjhJOTJLQzRCemQ4a3FCZVdvUW1tSFJoWUdoRWlsajNaRWY5cGlsYW9ZWE9pczN5QWdpRnlKUHdpY28yNHNmMlV1NU10V3dfOHVSb1Uxcw?oc=5",
-        "type": "layoff",
-        "company": {
-          "name": "Boeing",
-          "ticker": null,
-          "industry": null,
-          "sector": "Manufacturing",
-          "hq_region": null,
-          "size_band": "unknown"
-        },
-        "magnitude": 2500.0,
-        "unit": "people",
-        "raw_text": "Boeing to cut 2,500 jobs, nearly 500 employees receive layoff notices",
-        "tags": [
-          "layoff",
-          "manufacturing"
         ],
         "extras": {}
       },
@@ -3587,12 +3544,59 @@
           "other"
         ],
         "extras": {}
+      },
+      {
+        "id": "64552f0e5b504a25",
+        "ts": "2026-12-23T20:00:00Z",
+        "source": "news_layoffs",
+        "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ONjk2VzJOd0hBWGJFdGNubUY0eGFEem4tQXBzbzJ0TUVjX2RUU3VfX3hITmlQNzhsVm5KbVBHODVMcGlnZWVmVHIxdTFVVVpleUJLY1VzVVZYeW10c2tSdzhTV3k?oc=5",
+        "type": "layoff",
+        "company": {
+          "name": "Employers",
+          "ticker": null,
+          "industry": null,
+          "sector": "Other",
+          "hq_region": null,
+          "size_band": "unknown"
+        },
+        "magnitude": null,
+        "unit": null,
+        "raw_text": "Employers Announced the Most November Layoffs Since 2022 - 10 Signs Your Job Could Be Next",
+        "tags": [
+          "layoff",
+          "other"
+        ],
+        "extras": {}
+      },
+      {
+        "id": "f2cebbac7c2c2815",
+        "ts": "2026-12-23T16:20:30Z",
+        "source": "news_layoffs",
+        "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeDZ4V042cENuZ2dVS2U1VFB2bjU4ejN1Qm5qM3FaYndqTXlYZDllZ2xib004TkU1LW9WWmpkc3JVNkU0NHM4ZWU0dmRSRi1FNjhMNUFYTGtFeVRoZ2dpQmdIMHNPSHpCZ3gwQms3dTZyVUM5S2ZlbFVDcGVSM2hUU0FQbl9pRDZsV1QwZ0NwUmZyQlpYc2JUb1RobkxwUQ?oc=5",
+        "type": "layoff",
+        "company": {
+          "name": "Los Angeles Based Apparel Company",
+          "ticker": null,
+          "industry": null,
+          "sector": "Other",
+          "hq_region": "CA",
+          "size_band": "unknown"
+        },
+        "magnitude": null,
+        "unit": null,
+        "raw_text": "Los Angeles Based Apparel Company Announces 60 Permanent Layoffs",
+        "tags": [
+          "layoff",
+          "other",
+          "CA"
+        ],
+        "extras": {}
       }
     ],
     "by_sector_30d": {
-      "Other": 11,
-      "Manufacturing": 5,
+      "Other": 12,
       "Healthcare": 3,
+      "Manufacturing": 2,
       "Technology": 2,
       "Media": 1,
       "Finance": 1,
